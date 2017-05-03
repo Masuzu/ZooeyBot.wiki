@@ -1,0 +1,32 @@
+# Requirements
+
+The list may seem a bit long but you only have to do it once!
+
+## Prerequisites
+
+- Chrome browser version of the game: http://game.granbluefantasy.jp
+- Download and install [Visual C++ Redistributable for Visual Studio 2015](https://www.microsoft.com/en-us/download/details.aspx?id=48145). Make sure to download the 32-bit version (`vc_redist.x86.exe`).
+- Make sure to set your browser zoom to 100% and your Windows scaling to 100% as well ([Windows 7](https://imgur.com/OrxMvL0), [Windows 10](http://www.pcworld.com/article/2953978/displays/use-windows-10s-individual-display-scaling-to-perfect-your-multi-monitor-setup.html)).
+
+## Installing the Zooey Bot Chrome Extension
+
+Navigate to [chrome://extensions/](chrome://extensions/) in your Chrome browser, then tick the _Developer mode_ checkbox:
+![](https://i.imgur.com/0OKAWuq.png)
+
+Then click on the _Load unpacked extension_ button and select the folder `zooey-bot-extension`.
+
+To use the slime-blasting mode (co-op farming using two different accounts on the same computer), please also install the `zooey-bot-slave-extension`, then tick the _Allow in incognito_ checkbox.
+![](https://i.imgur.com/8AZN4pA.png)
+
+Contrary to Chrome store extensions which can be tracked by ID (such as Viramate or AnCheera), Zooey Bot has no fixed ID: its ID will be different across all the users and can be easily regenerated on demand. Zooey Bot does not inject any Javascript code or HTML contents tampering with the original GBF webpage. Besides, you can regenerate at any time a new ID for the Zooey Bot Chrome extension using the (TODO) tool and reloading the extension:
+![](https://i.imgur.com/QiZOJle.png)
+
+
+## Additional configuration settings
+
+Set your [Browser Version Settings](http://game.granbluefantasy.jp/#setting/pc) as following:
+![](https://poker-bot.azurewebsites.net/Content/Requirements/BrowserSettings.png)
+
+Set your [Gameplay Settings](http://game.granbluefantasy.jp/#setting/game) as following:
+![](https://poker-bot.azurewebsites.net/Content/Requirements/GameplaySettings.png)
+This step is especially important for Zooey not to get stuck when farming quests with skippable scenes.
