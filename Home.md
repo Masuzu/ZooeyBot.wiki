@@ -15,6 +15,10 @@ Zooey Bot consists in an executable program and a Chrome Extension. Contrary to 
 
 # Resources
 
-Setup and installation
-FAQ
-Lua scripts
+[Setup and installation](https://github.com/Masuzu/ZooeyBot/wiki/Setup-and-installation)
+
+[Frequently Asked Questions](https://github.com/Masuzu/ZooeyBot/wiki/FAQ)
+
+[Lua scripts](https://github.com/Masuzu/ZooeyBot/wiki/Lua-scripts)
+
+[Slave mode (slime-blasting)](https://github.com/Masuzu/ZooeyBot/wiki/Slave-mode-(slime-basting))
