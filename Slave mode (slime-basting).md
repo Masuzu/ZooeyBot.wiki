@@ -1,0 +1,38 @@
+# Slave mode (slime blasting)
+
+## [Demo (without Viramate)](https://www.youtube.com/watch?v=GKHdazIbK_8)
+
+Viramate is also supported and will make the runs slightly faster thanks to the skill hotkeys feature it provides.
+
+## Why slime blasting?
+
+Slime blasting is the most time efficient way to rank up and level up in Granblue Fantasy, either involving four people to spread the AP cost outside of half AP events, or just two people during half AP events. For instance, it is possible to level up a character to rank 100 in around 8 hours with this method. Players tend to favour slime blasting with only two people during half AP events as you end up compensating for the AP potions used with the drops, and mainly because it is much faster to do so since you do not have to wait for 3 other people to press the "Ready" button. The most important thing when slime-blasting is to try and minimize the time spent outside of the raid battle (setting the quest, waiting for the result page, waiting for other people to be ready). Some people even leave their crew during half AP events to create a new crew, just for the sake of having RP crew buffs active.
+
+## Getting started 
+
+### Prerequisites
+
+The slave mode feature will require you to use two different accounts: one "slave" account which will host the co-op quest of your choice and pay for all the AP cost, and your main account which will tag along. In case you did not know, using Chrome Incognito mode allows you to use simultaneously two different accounts on the same computer.
+
+Edit your `ZooeyBot.ini` file and:
+1. Set to true the configuration parameter `Active` under the `SlaveMode` section.
+2. Set the `SlavePlayerId` to the profile ID of your slave account.
+3. Retrieve the quest ID of the co-op quest you would like to repeat and update the parameter `QuestId` accordingly. You can get a quest ID using ChromeDevtools as following: `TODO`.
+
+### Define the combat behaviour of your slave and main account
+
+By default, both accounts will auto attack to death their foes, which is not very convenient on some stages such as the slime one (H2-1). You can define the combat behaviour of the main account by providing a path to the Lua script to use (configuration file parameter `MainAccountLuaScript`) and of the slave account by updating the configuration parameter `SlaveAccountLuaScript`. Note that all the paths are relative to the location of the `ZooeyBot.exe` executable file.
+
+An example for slime blasting with two sword masters is provided as an example in `Scripts/slime_blasting_sword_master.lua`. This script simply tells your main character (assuming it is a sword master) to use his first skill and end the current turn.
+
+See [Scripting Zooey with Lua](https://github.com/Masuzu/ZooeyBot/wiki/Lua-scripts) for more details.
+
+### Getting down to business
+
+1. Close all the Chrome DevTools windows
+2. Run `ZooeyBot.exe`
+3. Select the Chrome window where you run your slave account, press F12 to open the Chrome DevTools window and start the Zooey bot slave extension on this same Chrome window
+4. Select the Chrome window where you run your main account, press F12 to open the Chrome DevTools window and start the Zooey bot extension on this Chrome window
+5. Press ENTER to initiate Zooey bot calibration then follow the instructions displayed in the console window.
+
+It may look a bit long at first but once you get the hang of it, it will be a breeze.

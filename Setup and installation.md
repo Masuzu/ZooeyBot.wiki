@@ -1,4 +1,4 @@
-# Requirements
+# Setup and installation
 
 The list may seem a bit long but you only have to do it once!
 
