@@ -5,7 +5,7 @@ You can overwrite the behaviour of Zooey during battles using your own Lua scrip
 You will find some examples in the `Scripts` directory.
 
 ## Referencing characters
-You can reference your characters by name using the syntax following syntax `characters["Orchid"]`. This also works with Unicode characters: you would use `characters["????"]` if you were using the Japanese language settings. We will use Orchid for illustrative purposes in the other sections below.
+You can reference your characters by name using the syntax following syntax `characters["Orchid"]`. This also works with Unicode characters: you would use `characters["オーキス"]` if you were using the Japanese language settings. We will use Orchid for illustrative purposes in the other sections below.
 
 You can also reference characters by position: `character_1` refers to the character at the first position and `character_4` to the one at the fourth position. You can't reference characters in your back row.
 
@@ -27,10 +27,19 @@ The current battle/stage index can be accessed via the variable `battle`: you ca
 The current turn of the current battle can be retrieved via the variable `turn`. It is an integer starting from 1 and which will be incremented at each turn, or reset when the stage changes or when the battle ends.
 
 ## Using skills
+
 `characters["Orchid"]:UseSkill(<skill_index>)`/`character_2:UseSkill(<skill_index>)`. The skill index should be an integer number between 1 and 4 included. If you try to use a skill while it is on cooldown, the command will be ignored.
 
 ## Charge attack
+
 You can enable or disable charge attacks using `EnableChargeAttack` and `DisableChargeAttack`.
 
 ## Using summons
+
 `Summon(<summon index as an integer number>)`. The summon index should be an integer number between 1 and 6 included. If you try to use a summon while it is on cooldown, the command will be ignored.
+
+## SlaveMode specific command
+
+As you will notice, Zooey ends each turn by pressing on the attack button. When you "slime blast" with a sword master, you usually just use your main character first skill and do not attack, as just doing so is enough to clear the stage. In order to reproduce the same thing with Zooey, you can use the command `SkipAttack()` to avoid pressing the attack button.
+
+Note that if you use `SkipAttack` at each turn, then your skill won't come off cooldown!

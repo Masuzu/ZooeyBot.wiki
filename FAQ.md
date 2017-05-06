@@ -4,13 +4,21 @@
 
 Press F1 to stop Zooey. This defaut hotkey can be configured in the file `ZooeyBot.ini` by overriding the parameter `ExitKey`.
 
-When you use the **regular mode** or **event mode**, Zooey will stop automatically after `TODO` milliseconds are elapsed (if Zooey is in a battle when the timer is triggered, Zooey will first complete the battle before stopping), or after `MaxNumAPPotionsToUse` are consumed.
+When you use the **regular mode** or **event mode**, Zooey will stop automatically after `TimeLimitInSeconds` milliseconds are elapsed (if Zooey is in a battle when the timer is triggered, Zooey will first complete the battle before stopping), or after `MaxNumPotionsToUse` are consumed. Zooey will also detect when the captcha screen appears and stop.
 
 When you use the **slave mode** (aka slime blasting mode), Zooey will stop after the room closes.
+
+## I get an unregistered error message!
+
+When you run Zooey Bot, a text file `serial_number.txt` will be created in the same folder as the executable file. Please make sure that its contents matches the serial number on your [management page](https://poker-bot.azurewebsites.net/ZooeyBot/en/Manage). If it does not, update your serial number on [this page](https://poker-bot.azurewebsites.net/en/Manage/ChangeSerialNumber).
 
 ## How can I configure Zooey?
 
 All the user-defined configuration parameters of Zooey can be found in the configuration file `ZooeyBot.ini`. All you need is a text editor to open and edit this file.
+
+## How can I activate the event mode?
+
+Please check the `EventMode` section of the configuration file. Make sure to set the correct values for the `EventRaidUrl` and `NightmareModeUrl` parameters.
 
 ## How can I make Zooey farm a story quest or free quest?
 
@@ -34,11 +42,17 @@ You can test your scripts using the trial battle mode (set the configuration par
 ## My Lua scripts are ignored!
 
 Make sure that you updated the relevant configuration variable:
-- `LuaScript` for the regular mode and trial battle mode
-- `MainAccountLuaScript` and `SlaveAccountLuaScript` for the slime blasting mode
-- `EventQuestLuaScript` and `NightmareModeLuaScript` for the event mode
+- `LuaScript` under the `Combat` section for the basic mode and trial battle mode
+- `MainAccountLuaScript` and `SlaveLuaScript` under the `SlaveMode` section for the slime blasting mode
+- `EventRaidScript` and `NightmareModeScript` under the `EventMode` section for the event mode
+
+If you reference characters by name in your Lua scripts, make sure that you set the language setting `Language` to the value (`en` or `jp`) matching your game. Names are case-sensitive.
 
 Script paths are relative to the location of the `ZooeyBot.exe` executable file.
+
+## Zooey is not using skills or summons but my Lua scripts are valid! (Viramate user)
+
+Make sure that you set to true to configuration parameter `UseViramate` in the `ZooeyBot.ini` file.
 
 ## Zooey is starting not to respond after an hour
 
@@ -54,3 +68,13 @@ Make sure to:
 3. Select the Chrome window where you run your slave account, press F12 to open the Chrome DevTools window and start the Zooey bot slave extension on this same Chrome window
 4. Select the Chrome window where you run your main account, press F12 to open the Chrome DevTools window and start the Zooey bot extension on this Chrome window
 5. Press ENTER to initiate Zooey bot calibration then follow the instructions displayed in the console window.
+
+## Why Viramate or (insert here any other extension name which can be found on the Chrome store) can be easily detected?
+
+By design from Google, the only way to know whether a Chrome extension is used is to know its ID. As stated above, Chrome Web Store extensions have a fixed ID from the first day they are released on the store. Zooey is not available on the Chrome Web Store and is installed by loading it manually. Therefore, regenerating its ID on demand and at any time makes it untrackable.
+
+## Why tampering with frame per seconds and other similar hacks can be easily detected?
+
+Just to give you some context, this allowed players to increase the speed of the animations by a significant amount, resulting in faster turns and thus much more damage dealt than regular players. This was achieved by *modifying* some of the Javascript variables on the GBF webpage. Detecting that a variable has an impossible value in your webpage is easy, isn't it? Bingo!
+
+**Zooey does not mess with any of the elements of the HTML page, neither does it try to modify any of the Javascript variables on the GBF webpage.**

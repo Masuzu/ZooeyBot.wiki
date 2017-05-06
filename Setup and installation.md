@@ -6,7 +6,13 @@ The list may seem a bit long but you only have to do it once!
 
 - Chrome browser version of the game: http://game.granbluefantasy.jp
 - Download and install [Visual C++ Redistributable for Visual Studio 2015](https://www.microsoft.com/en-us/download/details.aspx?id=48145). Make sure to download the 32-bit version (`vc_redist.x86.exe`).
+- Download and install [Microsoft .NET Framework 4.5.2](https://www.microsoft.com/en-us/download/details.aspx?id=42642). Usually it is already installed.
 - Make sure to set your browser zoom to 100% and your Windows scaling to 100% as well ([Windows 7](https://imgur.com/OrxMvL0), [Windows 10](http://www.pcworld.com/article/2953978/displays/use-windows-10s-individual-display-scaling-to-perfect-your-multi-monitor-setup.html)).
+
+After making sure that you satisfied the prerequisites, you will need to register a new account on the [download website](https://poker-bot.azurewebsites.net/en/Account/Register). This will grant you access to the [Zooey Bot management page](https://poker-bot.azurewebsites.net/ZooeyBot/en/Manage), where you can get a new licence as well as the download link. Use the serial number generator provided on that same page (direct download [here](https://poker-bot.azurewebsites.net/en/Account/GBFPokerBotSerialNumberGenerator)) to obtain a serial number for your computer.
+
+**Extract** the downloaded file and proceed as described below.
+
 
 ## Installing the Zooey Bot Chrome Extension
 
@@ -30,3 +36,9 @@ Set your [Browser Version Settings](http://game.granbluefantasy.jp/#setting/pc) 
 Set your [Gameplay Settings](http://game.granbluefantasy.jp/#setting/game) as following:
 ![](https://poker-bot.azurewebsites.net/Content/Requirements/GameplaySettings.png)
 This step is especially important for Zooey not to get stuck when farming quests with skippable scenes.
+
+## First run
+
+When you run `ZooeyBot.exe` for the first time, you will be asked to download your `key.txt` file. You can also get a direct download link to your key file [here](https://poker-bot.azurewebsites.net/en/Manage/DownloadKey). Please note that to download your key file, you will need to be [logged in](https://poker-bot.azurewebsites.net/en/Account/Login).
+
+The messages displayed in the console should guide you through the rest of the setup. Make sure that your Chrome DevTools console does not cover the game screen: here is an example of a [good screen layout](https://i.imgur.com/t0OXw6c.png).

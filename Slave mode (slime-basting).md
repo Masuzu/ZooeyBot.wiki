@@ -15,9 +15,9 @@ Slime blasting is the most time efficient way to rank up and level up in Granblu
 The slave mode feature will require you to use two different accounts: one "slave" account which will host the co-op quest of your choice and pay for all the AP cost, and your main account which will tag along. In case you did not know, using Chrome Incognito mode allows you to use simultaneously two different accounts on the same computer.
 
 Edit your `ZooeyBot.ini` file and:
-1. Set to true the configuration parameter `Active` under the `SlaveMode` section.
-2. Set the `SlavePlayerId` to the profile ID of your slave account.
-3. Retrieve the quest ID of the co-op quest you would like to repeat and update the parameter `QuestId` accordingly. You can get a quest ID using ChromeDevtools as following: `TODO`.
+1. Set to true the configuration parameter `Active` under the `SlaveMode` section. Disable the event and trial battle modes if one of those modes were activated, by setting to false their activation parameter.
+2. Retrieve the quest ID of the co-op quest you would like to repeat and update the parameter `QuestId` accordingly. You can get a quest ID using Chrome DevTools as following:
+![](https://i.imgur.com/p4EoMTn.png).
 
 ### Define the combat behaviour of your slave and main account
 
@@ -29,10 +29,15 @@ See [Scripting Zooey with Lua](https://github.com/Masuzu/ZooeyBot/wiki/Lua-scrip
 
 ### Getting down to business
 
+Some little preliminary steps. Make sure to use the items and buffs of your choice beforehand. Select the co-op quest of your choice on the slave account and select the party and summon to use, both on the slave and main account.
+
+Your screen layout should look like this before starting Zooey Bot:
+![](http://i.imgur.com/ubYle1K.png)
+
 1. Close all the Chrome DevTools windows
 2. Run `ZooeyBot.exe`
-3. Select the Chrome window where you run your slave account, press F12 to open the Chrome DevTools window and start the Zooey bot slave extension on this same Chrome window
-4. Select the Chrome window where you run your main account, press F12 to open the Chrome DevTools window and start the Zooey bot extension on this Chrome window
+3. Select the Chrome window where you run your slave account, press F12 to open the Chrome DevTools window and start the Zooey bot slave extension on this same Chrome window. **Make sure that the Chrome DevTools window does not mask the game screen before starting the extension.**
+4. Select the Chrome window where you run your main account, press F12 to open the Chrome DevTools window and start the Zooey bot extension on this Chrome window. **Make sure that the Chrome DevTools window does not mask the game screen before starting the extension.**
 5. Press ENTER to initiate Zooey bot calibration then follow the instructions displayed in the console window.
 
 It may look a bit long at first but once you get the hang of it, it will be a breeze.
