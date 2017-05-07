@@ -6,6 +6,8 @@
 
 [How can I configure Zooey?](https://github.com/Masuzu/ZooeyBot/wiki/FAQ#how-can-i-configure-zooey)
 
+[I have scaling issues! (Again?!)](https://github.com/Masuzu/ZooeyBot/wiki/FAQ#i-have-scaling-issues-again)
+
 [How can I activate the event mode?](https://github.com/Masuzu/ZooeyBot/wiki/FAQ#how-can-i-activate-the-event-mode)
 
 [How can I make Zooey farm a story quest or free quest?](https://github.com/Masuzu/ZooeyBot/wiki/FAQ#how-can-i-make-zooey-farm-a-story-quest-or-free-quest)
