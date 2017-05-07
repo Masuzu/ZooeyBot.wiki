@@ -2,7 +2,7 @@
 
 ## Why?
 
-As explained [here](https://github.com/Masuzu/ZooeyBot/wiki/FAQ#why-viramate-or-insert-here-any-other-extension-name-which-can-be-found-on-the-chrome-store-can-be-easily-detected), what makes Zooey extensions untrackable are its absence of fixed ID.
+As explained [here](https://github.com/Masuzu/ZooeyBot/wiki/FAQ#why-viramate-or-insert-here-any-other-extension-name-which-can-be-found-on-the-chrome-store-can-be-easily-detected), what makes Zooey extensions untrackable are their absence of fixed ID.
 
 A default ID will be generated the first time you install the extensions. You can regenerate a new random ID at any time by running the executable file `ZooeyBotExtensionIdGenerator.exe` provided with Zooey Bot.
 

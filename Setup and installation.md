@@ -41,6 +41,6 @@ This step is especially important for Zooey not to get stuck when farming quests
 
 When you run `ZooeyBot.exe` for the first time, you will be asked to download your `key.txt` file. You can also get a direct download link to your key file [here](https://poker-bot.azurewebsites.net/en/Manage/DownloadKey). Please note that to download your key file, you will need to be [logged in](https://poker-bot.azurewebsites.net/en/Account/Login).
 
-Zooey will start with the [Basic mode]().
+Zooey will start with the [Basic mode](https://github.com/Masuzu/ZooeyBot/wiki/Basic-mode---story-quests,-free-quests-and-special-quests-automated-farming).
 
 The messages displayed in the console should guide you through the rest of the setup. Make sure that your Chrome DevTools console does not cover the game screen: here is an example of a [good screen layout](https://i.imgur.com/t0OXw6c.png).

@@ -8,13 +8,19 @@
 
 ## Setup
 
+### General configuration
+
 This mode is activated when you set the parameters `EventMode.Enabled` to true. With this mode, Zooey can farm any quest as long as you have the URL of the summon selection page of this quest. Zooey will transition automatically to the Nightmare mode whenever one is available. Zooey will refill AP when needed and repeat the same quest after each clear without any manual intervention.
 
-You will first need to set the URL of the quest to farm (Angel Halo for instance) and update accordingly the parameter `EventRaidUrl` to do so. For instance, http://game.granbluefantasy.jp/#quest/supporter/510031/5 is the URL of the summon selection page for the very hard version of Angel Halo. If the quest has a nightmare mode appearance, update likewise the parameter `NightmareModeUrl`. For instance, http://game.granbluefantasy.jp/#quest/supporter/510051/5 is the URL of the Dimensional Halo which can appear after clearing the Angel Halo very hard stage.
+You will first need to set the URL of the quest to farm (Angel Halo for instance) and update accordingly the parameter `EventRaidUrl` to do so. For instance, http://game.granbluefantasy.jp/#quest/supporter/510031/5 is the URL of the summon selection page for the very hard version of **Angel Halo**. If the quest has a nightmare mode appearance, update likewise the parameter `NightmareModeUrl`. For instance, http://game.granbluefantasy.jp/#quest/supporter/510051/5 is the URL of the **Dimensional Halo** which can appear after clearing the **Angel Halo** very hard stage.
+
+### Summon selection
 
 Zooey will try to select the summons among the list defined by the parameter `PreferredSummons` (summon names are not case-sensitive. If you use the japanese language settings, make sure to write the summon names in katakana). If none of the preferred summon was found, a random summon in the summon tab `DefaultSummonAttributeTab` will be selected instead.
 
 When the nightmare mode appears, the summon will be selected in the list defined by the parameter `NightmareModePreferredSummons`, and fall back to the default summon attribute tab if it can't. You can however force Zooey to **refresh the summon list** by setting the parameter `RerollSummonWhenNoPreferredSummonWasFoundForNightmareMode` to true.
+
+### Customize the combat behaviour
 
 You can define a custom combat behaviour for both the event quest stage and nightmare stage via the parameters `EventRaidScript` and `NightmareModeScript`. More information about scripting Zooey with Lua scripts can be found [here](Scripting Zooey with Lua).
 
