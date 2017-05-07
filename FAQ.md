@@ -1,5 +1,35 @@
 # Frequently Asked Questions
 
+[How to stop Zooey?](https://github.com/Masuzu/ZooeyBot/wiki/FAQ#how-to-stop-zooey)
+
+[I get an unregistered user error message!](https://github.com/Masuzu/ZooeyBot/wiki/FAQ#i-get-an-unregistered-user-error-message)
+
+[How can I configure Zooey?](https://github.com/Masuzu/ZooeyBot/wiki/FAQ#how-can-i-configure-zooey)
+
+[How can I activate the event mode?](https://github.com/Masuzu/ZooeyBot/wiki/FAQ#how-can-i-activate-the-event-mode)
+
+[How can I make Zooey farm a story quest or free quest?](https://github.com/Masuzu/ZooeyBot/wiki/FAQ#how-can-i-make-zooey-farm-a-story-quest-or-free-quest)
+
+[Zooey is stuck on the side scrolling scene!](https://github.com/Masuzu/ZooeyBot/wiki/FAQ#zooey-is-stuck-on-the-side-scrolling-scene)
+
+[I do not want Zooey to skip animations!](https://github.com/Masuzu/ZooeyBot/wiki/FAQ#i-do-not-want-zooey-to-skip-animations)
+
+[How to make Zooey use skills and summons during combat?](https://github.com/Masuzu/ZooeyBot/wiki/FAQ#how-to-make-zooey-use-skills-and-summons-during-combat)
+
+[My Lua scripts are ignored!](https://github.com/Masuzu/ZooeyBot/wiki/FAQ#my-lua-scripts-are-ignored)
+
+[Zooey is not using skills or summons but my Lua scripts are valid! (Viramate user)](https://github.com/Masuzu/ZooeyBot/wiki/FAQ#zooey-is-not-using-skills-or-summons-but-my-lua-scripts-are-valid-viramate-user)
+
+[Zooey is starting not to respond after an hour](https://github.com/Masuzu/ZooeyBot/wiki/FAQ#zooey-is-starting-not-to-respond-after-an-hour)
+
+[I am getting a lot of "No response received after an abnormally long time" messages](https://github.com/Masuzu/ZooeyBot/wiki/FAQ#i-am-getting-a-lot-of-no-response-received-after-an-abnormally-long-time-messages)
+
+[I am getting "No response received after an abnormally long time" messages when using the slime blasting mode!](https://github.com/Masuzu/ZooeyBot/wiki/FAQ#i-am-getting-no-response-received-after-an-abnormally-long-time-messages-when-using-the-slime-blasting-mode)
+
+[Why Viramate or (insert here any other extension name which can be found on the Chrome store) can be easily detected?](https://github.com/Masuzu/ZooeyBot/wiki/FAQ#why-viramate-or-insert-here-any-other-extension-name-which-can-be-found-on-the-chrome-store-can-be-easily-detected)
+
+[Why tampering with frame per seconds and other similar hacks can be easily detected?](https://github.com/Masuzu/ZooeyBot/wiki/FAQ#why-tampering-with-frame-per-seconds-and-other-similar-hacks-can-be-easily-detected)
+
 ## How to stop Zooey?
 
 Press F1 to stop Zooey. This defaut hotkey can be configured in the file `ZooeyBot.ini` by overriding the parameter `ExitKeyCode`.
@@ -8,7 +38,7 @@ When you use the **basic mode** or **event mode**, Zooey will stop automatically
 
 When you use the **slave mode** (aka slime blasting mode), Zooey will stop after the room closes.
 
-## I get an unregistered error message!
+## I get an unregistered user error message!
 
 When you run Zooey Bot, a text file `serial_number.txt` will be created in the same folder as the executable file. Please make sure that its contents matches the serial number on your [management page](https://poker-bot.azurewebsites.net/ZooeyBot/en/Manage). If it does not, update your serial number on [this page](https://poker-bot.azurewebsites.net/en/Manage/ChangeSerialNumber).
 
@@ -18,7 +48,7 @@ All the user-defined configuration parameters of Zooey can be found in the confi
 
 ## How can I activate the event mode?
 
-Please check the `EventMode` section of the configuration file. Make sure to set the correct values for the `EventRaidUrl` and `NightmareModeUrl` parameters.
+Please check the `EventMode` section of the configuration file. Make sure to set the correct values for the `EventRaidUrl` and `NightmareModeUrl` parameters. Please read [this guide](https://github.com/Masuzu/ZooeyBot/wiki/Event-mode) for more details.
 
 ## How can I make Zooey farm a story quest or free quest?
 
@@ -38,6 +68,8 @@ Simply edit the configuration file `ZooeyBot.ini` and set the configuration para
 By default, skill and summon usage is disabled. To enable it, edit the configuration file `ZooeyBot.ini` and update the parameter `LuaScript` under the `Combat` section to path of the Lua script to use. If you provide an invalid path, the script will be ignored and Zooey will continue to use regular attacks only.
 
 You can test your scripts using the trial battle mode (set the configuration parameter `TrialBattleMode` to true to use it, run `ZooeyBot.exe` and follow the instructions in the console window). If you script contains a syntax error, Zooey will display an error message with the line in the script and the reason for the error.
+
+Please read the [scripting guide](https://github.com/Masuzu/ZooeyBot/wiki/Lua-scripts) for more details.
 
 ## My Lua scripts are ignored!
 
