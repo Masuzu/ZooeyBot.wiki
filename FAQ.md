@@ -54,9 +54,11 @@ Yet another scaling issue... First of all, please make sure that you _religiousl
 
 You can find below a more advanced testing procedure.
 1. Install https://chrome.google.com/webstore/detail/coordinates/bpflbjmbfccblbhlcmlgkajdpoiepmkd
-2. Navigate to the co-op menu and set a quest, then measure the width of the quest menu as done here: https://i.imgur.com/FMc1u5d.png
+2. Navigate to the co-op menu and set a quest, then measure the width of the quest menu as done here:
+![](https://i.imgur.com/FMc1u5d.png)
 You should get the same value or close to it.
-3. Then, in the Chrome DevTools console, enter the following command: https://i.imgur.com/Ma8EBde.png
+3. Then, in the Chrome DevTools console, enter the following command:
+![](https://i.imgur.com/Ma8EBde.png)
 4. The ratio of the 2 values should be 1.5. If not, then I am afraid that you have a scaling issue on your side.
 
 ## How can I activate the event mode?
