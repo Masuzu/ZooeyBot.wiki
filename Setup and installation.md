@@ -21,7 +21,7 @@ Navigate to [chrome://extensions/](chrome://extensions/) in your Chrome browser,
 
 Then click on the _Load unpacked extension_ button and select the folder `zooey-bot-extension`.
 
-To use the slime-blasting mode (co-op farming using two different accounts on the same computer), please also install the `zooey-bot-slave-extension`, then tick the _Allow in incognito_ checkbox.
+To use the [slime-blasting mode](https://github.com/Masuzu/ZooeyBot/wiki/Slave-mode-(slime-basting)) (co-op farming using two different accounts on the same computer), please also install the `zooey-bot-slave-extension`, then tick the _Allow in incognito_ checkbox.
 ![](https://i.imgur.com/8AZN4pA.png)
 
 ![](https://i.imgur.com/QiZOJle.png)
