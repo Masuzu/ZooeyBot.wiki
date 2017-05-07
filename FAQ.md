@@ -59,7 +59,7 @@ You can find below a more advanced testing procedure.
 You should get the same value or close to it.
 3. Then, in the Chrome DevTools console, enter the following command:
 ![](https://i.imgur.com/Ma8EBde.png)
-4. The ratio of the 2 values should be 1.5. If not, then I am afraid that you have a scaling issue on your side.
+4. The ratio of the 2 values should be close to 1.5. If not, then I am afraid that you have a scaling issue on your side.
 
 ## How can I activate the event mode?
 
