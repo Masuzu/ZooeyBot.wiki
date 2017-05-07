@@ -19,15 +19,13 @@ Zooey Bot does not store any personal information about the user account.
 
 [Setup and installation](https://github.com/Masuzu/ZooeyBot/wiki/Setup-and-installation)
 
-[Basic mode - story quests, free quests and special quests automated farming](https://github.com/Masuzu/ZooeyBot/wiki/NYET)
+[Basic mode - story quests, free quests and special quests automated farming](https://github.com/Masuzu/ZooeyBot/wiki/Basic-mode---story-quests,-free-quests-and-special-quests-automated-farming)
 
-[Event mode - Dimensionial Halo, events and showdowns automated farming](https://github.com/Masuzu/ZooeyBot/wiki/NYET)
+[Event mode - Dimensionial Halo, events and showdowns automated farming](https://github.com/Masuzu/ZooeyBot/wiki/Event-mode)
 
 [Slave mode (slime-blasting)](https://github.com/Masuzu/ZooeyBot/wiki/Slave-mode-(slime-basting))
 
 [Lua scripts](https://github.com/Masuzu/ZooeyBot/wiki/Lua-scripts)
-
-[Configuration file ZooeyBot.ini](https://github.com/Masuzu/ZooeyBot/wiki/NYET)
 
 [Regenerating your Zooey extension ID](https://github.com/Masuzu/ZooeyBot/wiki/Regenerating-your-Zooey-extension-ID)
 

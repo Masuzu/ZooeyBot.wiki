@@ -2,9 +2,9 @@
 
 ## How to stop Zooey?
 
-Press F1 to stop Zooey. This defaut hotkey can be configured in the file `ZooeyBot.ini` by overriding the parameter `ExitKey`.
+Press F1 to stop Zooey. This defaut hotkey can be configured in the file `ZooeyBot.ini` by overriding the parameter `ExitKeyCode`.
 
-When you use the **regular mode** or **event mode**, Zooey will stop automatically after `TimeLimitInSeconds` milliseconds are elapsed (if Zooey is in a battle when the timer is triggered, Zooey will first complete the battle before stopping), or after `MaxNumPotionsToUse` are consumed. Zooey will also detect when the captcha screen appears and stop.
+When you use the **basic mode** or **event mode**, Zooey will stop automatically after `TimeLimitInSeconds` milliseconds are elapsed (if Zooey is in a battle when the timer is triggered, Zooey will first complete the battle before stopping), or after `MaxNumPotionsToUse` are consumed. Zooey will also detect when the captcha screen appears and stop.
 
 When you use the **slave mode** (aka slime blasting mode), Zooey will stop after the room closes.
 
@@ -59,6 +59,10 @@ Make sure that you set to true to configuration parameter `UseViramate` in the `
 Make that your Chrome DevTools window looks like this:
 ![](https://i.imgur.com/SQ7gAdQ.png).
 The Network menu *must* be visible and the _Capture screenshots_ option has to be disabled. Zooey will periodically clear the Network request history.
+
+## I am getting a lot of "No response received after an abnormally long time" messages
+
+Please increase the values for the delays following an attack and/or ability use and/or summon use. You will find those parameters under the `Combat` section: `MinWaitTimeInMsAfterAttack`, `MinWaitTimeInMsAfterSummon` and `MinWaitTimeInMsAfterAbility`. Values are given in milliseconds.
 
 ## I am getting "No response received after an abnormally long time" messages when using the slime blasting mode!
 

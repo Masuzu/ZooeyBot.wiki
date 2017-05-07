@@ -53,3 +53,7 @@ You can enable or disable charge attacks using `EnableChargeAttack` and `Disable
 As you will notice, Zooey ends each turn by pressing on the attack button. When you "slime blast" with a sword master, you usually just use your main character first skill and do not attack, as just doing so is enough to clear the stage. In order to reproduce the same thing with Zooey, you can use the command `SkipAttack()` to avoid pressing the attack button.
 
 Note that if you use `SkipAttack` at each turn, then your skill won't come off cooldown!
+
+## Support for Viramate skill and summon hotkeys
+
+Should you use Viramate hotkeys, make sure to set the parameter `UseViramate` to true in the `ZooeyBot.ini` file.
