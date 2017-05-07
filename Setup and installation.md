@@ -24,9 +24,9 @@ Then click on the _Load unpacked extension_ button and select the folder `zooey-
 To use the slime-blasting mode (co-op farming using two different accounts on the same computer), please also install the `zooey-bot-slave-extension`, then tick the _Allow in incognito_ checkbox.
 ![](https://i.imgur.com/8AZN4pA.png)
 
-Contrary to Chrome store extensions which can be tracked by ID (such as Viramate or AnCheera), Zooey Bot has no fixed ID: its ID will be different across all the users and can be easily regenerated on demand. Zooey Bot does not inject any Javascript code or HTML contents tampering with the original GBF webpage. Besides, you can regenerate at any time a new ID for the Zooey Bot Chrome extension using the (TODO) tool and reloading the extension:
 ![](https://i.imgur.com/QiZOJle.png)
 
+For people worried about the use of Chrome extensions, please [read this](https://github.com/Masuzu/ZooeyBot/wiki/FAQ#why-viramate-or-insert-here-any-other-extension-name-which-can-be-found-on-the-chrome-store-can-be-easily-detected).
 
 ## Additional configuration settings
 
@@ -40,5 +40,7 @@ This step is especially important for Zooey not to get stuck when farming quests
 ## First run
 
 When you run `ZooeyBot.exe` for the first time, you will be asked to download your `key.txt` file. You can also get a direct download link to your key file [here](https://poker-bot.azurewebsites.net/en/Manage/DownloadKey). Please note that to download your key file, you will need to be [logged in](https://poker-bot.azurewebsites.net/en/Account/Login).
+
+Zooey will start with the [Basic mode]().
 
 The messages displayed in the console should guide you through the rest of the setup. Make sure that your Chrome DevTools console does not cover the game screen: here is an example of a [good screen layout](https://i.imgur.com/t0OXw6c.png).

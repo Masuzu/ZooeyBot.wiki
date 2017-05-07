@@ -2,7 +2,9 @@
 
 ## [Demo (without Viramate)](https://www.youtube.com/watch?v=GKHdazIbK_8)
 
-Viramate is also supported and will make the runs slightly faster thanks to the skill hotkeys feature it provides.
+The final version of Zooey is slightly faster than featured in this demo, as it refreshes both the slave and main account pages at the same time.
+
+Viramate is also supported and will make the runs slightly faster thanks to the skill hotkeys feature it provides. (You can enable Viramate skill and summon hotkeys with Zooey by setting the paramter `UseViramate` to true in the `ZooeyBot.ini` file)
 
 ## Why slime blasting?
 
@@ -41,3 +43,9 @@ Your screen layout should look like this before starting Zooey Bot:
 5. Press ENTER to initiate Zooey bot calibration then follow the instructions displayed in the console window.
 
 It may look a bit long at first but once you get the hang of it, it will be a breeze.
+
+### Other optimizations for slime blasting
+
+In order to gain some precious seconds between each slime, and clear even more per minute, you can:
+- set the parameter `DoNotWaitForServerResponse` to true
+- decrease the parameter `MinWaitTimeInMsAfterAbility` to reduce the delay after using a skill

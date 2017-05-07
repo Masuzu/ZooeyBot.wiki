@@ -2,7 +2,17 @@
 
 You can overwrite the behaviour of Zooey during battles using your own Lua scripts. You can find plenty of Lua tutorials online but all you will need most of the time is conditions using the standard `if then else end` pattern which exists in several other languages.
 
-You will find some examples in the `Scripts` directory.
+## Demo
+
+[Demo 1 - with Viramate](https://www.youtube.com/watch?v=UJmuqbfEaM0)
+
+[Demo 2 - without Viramate](https://www.youtube.com/watch?v=SwWNsTNXWSc)
+
+(You can enable Viramate skill and summon hotkeys with Zooey by setting the paramter `UseViramate` to true in the `ZooeyBot.ini` file)
+
+## [Examples](https://github.com/Masuzu/ZooeyBot/tree/master/Scripts)
+
+Please note that these examples are given for a specific party composition and weapon grid. Make sure to test your scripts with your own party and grid!
 
 ## Referencing characters
 You can reference your characters by name using the syntax following syntax `characters["Orchid"]`. This also works with Unicode characters: you would use `characters["オーキス"]` if you were using the Japanese language settings. We will use Orchid for illustrative purposes in the other sections below.

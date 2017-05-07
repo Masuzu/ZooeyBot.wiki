@@ -71,7 +71,7 @@ Make sure to:
 
 ## Why Viramate or (insert here any other extension name which can be found on the Chrome store) can be easily detected?
 
-By design from Google, the only way to know whether a Chrome extension is used is to know its ID. As stated above, Chrome Web Store extensions have a fixed ID from the first day they are released on the store. Zooey is not available on the Chrome Web Store and is installed by loading it manually. Therefore, regenerating its ID on demand and at any time makes it untrackable.
+By design from Google, the only way to know whether a Chrome extension is used is to know its ID. As stated above, Chrome Web Store extensions have a fixed ID from the first day they are released on the store. Zooey is not available on the Chrome Web Store and is installed by loading it manually. Therefore, having a floating ID different for each user and which can be changed [at any time](TODO) makes it untrackable.
 
 ## Why tampering with frame per seconds and other similar hacks can be easily detected?
 
