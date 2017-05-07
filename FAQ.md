@@ -46,6 +46,17 @@ When you run Zooey Bot, a text file `serial_number.txt` will be created in the s
 
 All the user-defined configuration parameters of Zooey can be found in the configuration file `ZooeyBot.ini`. All you need is a text editor to open and edit this file.
 
+## I have scaling issues! (Again?!)
+
+Yet another scaling issue... First of all, please make sure that you _religiously_ follow the scaling guidelines from the [prerequisites page](https://github.com/Masuzu/ZooeyBot/wiki/Setup-and-installation#prerequisites).
+
+You can find below a more advanced testing procedure.
+1. Install https://chrome.google.com/webstore/detail/coordinates/bpflbjmbfccblbhlcmlgkajdpoiepmkd
+2. Navigate to the co-op menu and set a quest, then measure the width of the quest menu as done here: https://i.imgur.com/FMc1u5d.png
+You should get the same value or close to it.
+3. Then, in the Chrome DevTools console, enter the following command: https://i.imgur.com/Ma8EBde.png
+4. The ratio of the 2 values should be 1.5. If not, then I am afraid that you have a scaling issue on your side.
+
 ## How can I activate the event mode?
 
 Please check the `EventMode` section of the configuration file. Make sure to set the correct values for the `EventRaidUrl` and `NightmareModeUrl` parameters. Please read [this guide](https://github.com/Masuzu/ZooeyBot/wiki/Event-mode) for more details.
