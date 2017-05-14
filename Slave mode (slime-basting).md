@@ -2,7 +2,7 @@
 
 ## [Demo (without Viramate)](https://www.youtube.com/watch?v=GKHdazIbK_8)
 
-The final version of Zooey is slightly faster than featured in this demo, as it refreshes both the slave and main account pages at the same time.
+The [final version](https://www.youtube.com/watch?v=9EIDg5WM1VU) of Zooey is slightly faster than featured in this demo, as it refreshes both the slave and main account pages at the same time.
 
 Viramate is also supported and will make the runs slightly faster thanks to the skill hotkeys feature it provides. (You can enable Viramate skill and summon hotkeys with Zooey by setting the paramter `UseViramate` to true in the `ZooeyBot.ini` file)
 

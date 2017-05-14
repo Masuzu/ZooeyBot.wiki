@@ -8,7 +8,11 @@
 
 [I have scaling issues! (Again?!)](https://github.com/Masuzu/ZooeyBot/wiki/FAQ#i-have-scaling-issues-again)
 
+[Zooey is stuck during the calibration phase!](https://github.com/Masuzu/ZooeyBot/wiki/FAQ#zooey-is-stuck-during-the-calibration-phase)
+
 [How can I activate the event mode?](https://github.com/Masuzu/ZooeyBot/wiki/FAQ#how-can-i-activate-the-event-mode)
+
+[How can I farm events such as the *Rise of the Beasts*?](https://github.com/Masuzu/ZooeyBot/wiki/FAQ#how-can-i-farm-events-such-as-the-rise-of-the-beasts)
 
 [How can I make Zooey farm a story quest or free quest?](https://github.com/Masuzu/ZooeyBot/wiki/FAQ#how-can-i-make-zooey-farm-a-story-quest-or-free-quest)
 
@@ -61,9 +65,17 @@ You should get the same value or close to it.
 ![](https://i.imgur.com/Ma8EBde.png)
 4. The ratio of the 2 values should be close to 1.5. If not, then I am afraid that you have a scaling issue on your side.
 
+## Zooey is stuck during the calibration phase!
+
+First of all, please check your scaling settings ([I have scaling issues! (Again?!)](https://github.com/Masuzu/ZooeyBot/wiki/FAQ#i-have-scaling-issues-again)). The Home button has to be visible on the top left hand corner. You also have to reach the calibration step 3/3 (or 6/6 when using the [Slave mode (slime-blasting)](https://github.com/Masuzu/ZooeyBot/wiki/Slave-mode-(slime-basting))) for Zooey to complete the calibration phase. Whenever you restart Zooey, please make sure to close beforehand the Chrome DevTools window by pressing F12 and to reopen it.
+
 ## How can I activate the event mode?
 
 Please check the `EventMode` section of the configuration file. Make sure to set the correct values for the `EventRaidUrl` and `NightmareModeUrl` parameters. Please read [this guide](https://github.com/Masuzu/ZooeyBot/wiki/Event-mode) for more details.
+
+## How can I farm events such as the *Rise of the Beasts*?
+
+Use the event mode feature to do so, setting the URL of the summon page of the event stage as `EventRaidUrl`. Plase note that some events such as *Rise of the Beasts* require to navigate to the home page of the event before navigating to the event raid url. If the configuration parameter `EventPageUrl` in the file `ZooeyBot.ini` is provided, Zooey will first navigate to this url before hosting the raid.
 
 ## How can I make Zooey farm a story quest or free quest?
 
