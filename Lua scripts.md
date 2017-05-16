@@ -40,6 +40,9 @@ The current turn of the current battle can be retrieved via the variable `turn`.
 
 `characters["Orchid"]:UseSkill(<skill_index>)`/`character_2:UseSkill(<skill_index>)`. The skill index should be an integer number between 1 and 4 included. If you try to use a skill while it is on cooldown, the command will be ignored.
 
+You can also customize the waiting time after using an ability with the following syntax: `characters["Orchid"]:UseSkill(<skill_index>):WithWaitTime(<custom_wait_time_in_milliseconds>)`
+Otherwise, Zooey will wait by default for `MinWaitTimeInMsAfterAbility` after using any ability.
+
 ## Charge attack
 
 You can enable or disable charge attacks using `EnableChargeAttack` and `DisableChargeAttack`.
