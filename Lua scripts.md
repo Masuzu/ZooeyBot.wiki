@@ -63,7 +63,7 @@ You can reference the enemies by position using `enemy_1`, `enemy_2` and `enemy_
 | `enemy_1.name` | will return a Unicode string|
 | `enemy_1.hp` | current HP of the enemy at position 1 (positive integer)|
 | `enemy_1.max_hp` | max HP of the enemy at position 1 (positive integer)|
-| `enemy_1.charge_diamonds` | charge diamonds of the enemy at position 1 (experimental, returns accurate values only if gravity is used, and <number of charge diamonds + 1> otherwise)|
+| `enemy_1.charge_diamonds` | charge diamonds of the enemy at position 1 (experimental, returns accurate values only if gravity is used, and **number of charge diamonds + 1** otherwise)|
 | `enemy_1.is_alive` | true if the enemy at position 1 is still alive, false otherwise|
 | `enemy_1.break_state` | true if the enemy at position 1 is in break state, false otherwise|
 | `enemy_1.overdrive_state` | true if the enemy at position 1 is in overdrive, false otherwise|
