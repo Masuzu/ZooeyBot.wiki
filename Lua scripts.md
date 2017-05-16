@@ -15,7 +15,7 @@ You can overwrite the behaviour of Zooey during battles using your own Lua scrip
 Please note that these examples are given for a specific party composition and weapon grid. Make sure to test your scripts with your own party and grid!
 
 ## Referencing characters
-You can reference your characters by name using the syntax following syntax `characters["Orchid"]`. This also works with Unicode characters: you would use `characters["オーキス"]` if you were using the Japanese language settings. We will use Orchid for illustrative purposes in the other sections below.
+You can reference your characters by name using the following syntax `characters["Orchid"]`. This also works with Unicode characters: you would use `characters["オーキス"]` if you were using the Japanese language settings. We will use Orchid for illustrative purposes in the other sections below.
 
 You can also reference characters by position: `character_1` refers to the character at the first position and `character_4` to the one at the fourth position. You can't reference characters in your back row.
 
@@ -53,6 +53,22 @@ You can enable or disable charge attacks using `EnableChargeAttack` and `Disable
 As you will notice, Zooey ends each turn by pressing on the attack button. When you "slime blast" with a sword master, you usually just use your main character first skill and do not attack, as just doing so is enough to clear the stage. In order to reproduce the same thing with Zooey, you can use the command `SkipAttack()` to avoid pressing the attack button.
 
 Note that if you use `SkipAttack` at each turn, then your skill won't come off cooldown!
+
+## Enemy status
+
+You can reference the enemies by position using `enemy_1`, `enemy_2` and `enemy_3`. If the stage has less than 3 enemies, the missing enemies `enemy_X` will `nil`.
+
+| Field | Description |
+| ----- | ----- |
+| `enemy_1.name` | will return a Unicode string|
+| `enemy_1.hp` | current HP of the enemy at position 1 (positive integer)|
+| `enemy_1.max_hp` | max HP of the enemy at position 1 (positive integer)|
+| `enemy_1.charge_diamonds` | charge diamonds of the enemy at position 1 (experimental, returns accurate values only if gravity is used, and <number of charge diamonds + 1> otherwise)|
+| `enemy_1.is_alive` | true if the enemy at position 1 is still alive, false otherwise|
+| `enemy_1.break_state` | true if the enemy at position 1 is in break state, false otherwise|
+| `enemy_1.overdrive_state` | true if the enemy at position 1 is in overdrive, false otherwise|
+
+Please note that the *Break* and *Overdrive* state will be updated accurately only at the last battle stage only if the parameter `ReloadPageOnLastBattle` is set to true.
 
 ## Support for Viramate skill and summon hotkeys
 
