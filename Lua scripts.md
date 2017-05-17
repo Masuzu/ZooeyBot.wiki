@@ -57,6 +57,13 @@ As you will notice, Zooey ends each turn by pressing on the attack button. When 
 
 Note that if you use `SkipAttack` at each turn, then your skill won't come off cooldown!
 
+## Force page refresh
+
+You can force the page to be refreshed with the command `Refresh()`.
+This can be useful to gain some precious seconds after using some skills with a long animation.
+
+Please note that if you force a page refresh on a multi-stage quest on one of the stages preceding the final stage and that you cleared this same stage during the same turn, Zooey will be stuck. This will be addressed later on.
+
 ## Enemy status
 
 You can reference the enemies by position using `enemy_1`, `enemy_2` and `enemy_3`. If the stage has less than 3 enemies, the missing enemies `enemy_X` will `nil`.
