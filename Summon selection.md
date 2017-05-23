@@ -1,4 +1,4 @@
-# Summon selection
+## User-defined preferred summons
 
 You can force Zooey to select summons among a list of preferences before starting each battle, and force a summon list reset if your favourite summon(s) could not be found. This list of preferences is configured by the parameter `PreferredSummons` under the `Summon` section. Please note that there is a different list of preferred summons for nightmare modes, which you can configure with the parameter `NightmareModePreferredSummons`. This parameter is a comma-delimited list of summons, where names are not case-sensitive.
 

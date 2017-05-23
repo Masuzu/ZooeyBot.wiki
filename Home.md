@@ -27,6 +27,8 @@ Zooey Bot does not store any personal information about the user account.
 
 [Slave mode (slime-blasting)](https://github.com/Masuzu/ZooeyBot/wiki/Slave-mode-(slime-basting))
 
+[About summon selection](https://github.com/Masuzu/ZooeyBot/wiki/Summon-selection)
+
 [Lua scripts](https://github.com/Masuzu/ZooeyBot/wiki/Lua-scripts)
 
 [Regenerating your Zooey extension ID](https://github.com/Masuzu/ZooeyBot/wiki/Regenerating-your-Zooey-extension-ID)

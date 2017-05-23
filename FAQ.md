@@ -12,7 +12,7 @@
 
 [How can I activate the event mode?](https://github.com/Masuzu/ZooeyBot/wiki/FAQ#how-can-i-activate-the-event-mode)
 
-[How can I farm events such as the *Rise of the Beasts*?](https://github.com/Masuzu/ZooeyBot/wiki/FAQ#how-can-i-farm-events-such-as-the-rise-of-the-beasts)
+[How can I farm events such as the *Rise of the Beasts*?](https://github.com/Masuzu/ZooeyBot/wiki/FAQ#how-can-i-farm-events-such-as-guild-wars-or-rise-of-the-beasts)
 
 [How can I make Zooey farm a story quest or free quest?](https://github.com/Masuzu/ZooeyBot/wiki/FAQ#how-can-i-make-zooey-farm-a-story-quest-or-free-quest)
 
@@ -73,9 +73,9 @@ First of all, please check your scaling settings ([I have scaling issues! (Again
 
 Please check the `EventMode` section of the configuration file. Make sure to set the correct values for the `EventRaidUrl` and `NightmareModeUrl` parameters. Please read [this guide](https://github.com/Masuzu/ZooeyBot/wiki/Event-mode) for more details.
 
-## How can I farm events such as the *Rise of the Beasts*?
+## How can I farm events such as *Guild Wars* or *Rise of the Beasts*?
 
-Use the event mode feature to do so, setting the URL of the summon page of the event stage as `EventRaidUrl`. Plase note that some events such as *Rise of the Beasts* require to navigate to the home page of the event before navigating to the event raid url. If the configuration parameter `EventPageUrl` in the file `ZooeyBot.ini` is provided, Zooey will first navigate to this url before hosting the raid.
+Use the event mode feature to do so, setting the URL of the summon page of the event stage as `EventRaidUrl`. Plase note that some events such as *Rise of the Beasts* require to navigate to the home page of the event before navigating to the event raid url. If the configuration parameter `EventPageUrl` in the file `ZooeyBot.ini` is provided, Zooey will first navigate to this url before hosting the raid. More details can be found [here](https://github.com/Masuzu/ZooeyBot/wiki/Event-mode#guild-war-rise-of-the-beasts-and-similar-event-quests).
 
 ## How can I make Zooey farm a story quest or free quest?
 
