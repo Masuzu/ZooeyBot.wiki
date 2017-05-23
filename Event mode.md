@@ -6,6 +6,8 @@
 
 [Cerberus showdown - 3 hours](https://www.youtube.com/watch?v=-xvDRwB4QEk)
 
+[Guild War](https://www.youtube.com/watch?v=p8ZauRRBdoM)
+
 ## Setup
 
 ### General configuration
@@ -30,3 +32,19 @@ Leave them blank if you want Zooey not to use any script: in this case, Zooey wi
 ## Got it, let's start!
 
 After you are fine with your configuration settings, simply run ZooeyBot.exe and start the Chrome extension, as for the Basic mode. Then navigate to the [Quest page](http://game.granbluefantasy.jp/#quest) for Zooey to take over. If you are already on this page, simply refresh the page to trigger Zooey's calibration.
+
+## Guild War, *Rise of the Beasts* and similar event quests
+
+You can automate event farming simply by setting the configuration parameter `EventRaidUrl` to the URL of the page of the quest you want to repeat, whether it be [GW EX+](https://www.youtube.com/watch?v=p8ZauRRBdoM) or *Rise of the Beasts* or anything else you may fancy.
+
+Some events such as Rise of the Beasts require to navigate to the home page of the event before navigating to the event raid url. If the configuration parameter `EventPageUrl` in the file ZooeyBot.ini is provided, Zooey will first navigate to this url before hosting the raid. Please make sure to use the new ZooeyBot.ini file or to add the parameter EventPageUrl under the EventMode section.
+
+Below is an example of configuration parameters to automate Guild War EX+ farming:
+```
+[EventMode]
+Enabled=true
+# Url of the summon selection page for the Light GW EX+ raid
+EventRaidUrl=http://game.granbluefantasy.jp/#event/teamraid030/supporter/718661/1
+EventRaidScript=Scripts/light_gw_ex.lua -> You will need to tailor the script according to your party composition and grid
+EventPageUrl=http://game.granbluefantasy.jp/#event/teamraid030
+```
