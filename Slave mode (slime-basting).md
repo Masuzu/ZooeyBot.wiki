@@ -42,6 +42,9 @@ Your screen layout should look like this before starting Zooey Bot:
 4. Select the Chrome window where you run your main account, press F12 to open the Chrome DevTools window and start the Zooey bot extension on this Chrome window. **Make sure that the Chrome DevTools window does not mask the game screen before starting the extension.**
 5. Press ENTER to initiate Zooey bot calibration then follow the instructions displayed in the console window.
 
+Please pay especially attention to this initialization step:
+![](https://i.imgur.com/GmEYxui.png)
+
 It may look a bit long at first but once you get the hang of it, it will be a breeze.
 
 ### Other optimizations for slime blasting
