@@ -6,7 +6,7 @@
 
 [How can I configure Zooey?](https://github.com/Masuzu/ZooeyBot/wiki/FAQ#how-can-i-configure-zooey)
 
-[Using non-ANSI characters in the configuration file and Lua scripts cause Zooey to crash!](https://github.com/Masuzu/ZooeyBot/wiki/FAQ#)
+[Using non-ANSI characters in the configuration file and Lua scripts cause Zooey to crash!](https://github.com/Masuzu/ZooeyBot/wiki/FAQ#using-non-ansi-characters-in-the-configuration-file-and-lua-scripts-cause-zooey-to-crash)
 
 [I have scaling issues! (Again?!)](https://github.com/Masuzu/ZooeyBot/wiki/FAQ#i-have-scaling-issues-again)
 
@@ -57,7 +57,7 @@ All the user-defined configuration parameters of Zooey can be found in the confi
 ## Using non-ANSI characters in the configuration file and Lua scripts cause Zooey to crash!
 
 Please make sure to encode your files using UTF8 as shown below (using Notepad++)
-![](https://imgur.com/LQ9YCZw)
+![](https://i.imgur.com/LQ9YCZw.png)
 
 ## I have scaling issues! (Again?!)
 
