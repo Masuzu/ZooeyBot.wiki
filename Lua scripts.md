@@ -36,6 +36,8 @@ The current battle/stage index can be accessed via the variable `battle`: you ca
 
 The current turn of the current battle can be retrieved via the variable `turn`. It is an integer starting from 1 and which will be incremented at each turn, or reset when the stage changes or when the battle ends.
 
+While your support summons are known for sure when you select your party, the friend summon which is selected before starting each battle may not be fixed. You can use the variable `friend_summon_name` to get the name of the friend summon which was selected.
+
 ## Using skills
 
 `characters["Orchid"]:UseSkill(<skill_index>)`/`character_2:UseSkill(<skill_index>)`. The skill index should be an integer number between 1 and 4 included. If you try to use a skill while it is on cooldown, the command will be ignored.
@@ -78,7 +80,7 @@ You can reference the enemies by position using `enemy_1`, `enemy_2` and `enemy_
 | `enemy_1.break_state` | true if the enemy at position 1 is in break state, false otherwise|
 | `enemy_1.overdrive_state` | true if the enemy at position 1 is in overdrive, false otherwise|
 
-Please note that the *Break* and *Overdrive* state will be updated accurately only at the last battle stage only if the parameter `ReloadPageOnLastBattle` is set to true.
+Please note that the *Break* and *Overdrive* state will be updated accurately only at the last battle stage only if the parameter `ReloadPageOnLastBattle` is set to true. If at the start of the turn the enemy is not in *break state* but you happen to use a skill which triggers the *break state*, `break_state` will still be false when the condition is evaluated. Indeed, the condition is evaluated only once at the beginning of the turn.
 
 ## Support for Viramate skill and summon hotkeys
 

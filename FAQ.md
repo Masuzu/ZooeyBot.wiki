@@ -6,6 +6,8 @@
 
 [How can I configure Zooey?](https://github.com/Masuzu/ZooeyBot/wiki/FAQ#how-can-i-configure-zooey)
 
+[Using non-ANSI characters in the configuration file and Lua scripts cause Zooey to crash!](https://github.com/Masuzu/ZooeyBot/wiki/FAQ#)
+
 [I have scaling issues! (Again?!)](https://github.com/Masuzu/ZooeyBot/wiki/FAQ#i-have-scaling-issues-again)
 
 [Zooey is stuck during the calibration phase!](https://github.com/Masuzu/ZooeyBot/wiki/FAQ#zooey-is-stuck-during-the-calibration-phase)
@@ -51,6 +53,11 @@ When you run Zooey Bot, a text file `serial_number.txt` will be created in the s
 ## How can I configure Zooey?
 
 All the user-defined configuration parameters of Zooey can be found in the configuration file `ZooeyBot.ini`. All you need is a text editor to open and edit this file.
+
+## Using non-ANSI characters in the configuration file and Lua scripts cause Zooey to crash!
+
+Please make sure to encode your files using UTF8 as shown below (using Notepad++)
+![](https://imgur.com/LQ9YCZw)
 
 ## I have scaling issues! (Again?!)
 
