@@ -25,6 +25,8 @@ Zooey Bot does not store any personal information about the user account.
 
 [Event mode - Dimensionial Halo, events and showdowns automated farming](https://github.com/Masuzu/ZooeyBot/wiki/Event-mode)
 
+[Treasure Raid Event mode](https://github.com/Masuzu/ZooeyBot/wiki/Treasure-Raid-Event-mode)
+
 [Slave mode (slime-blasting)](https://github.com/Masuzu/ZooeyBot/wiki/Slave-mode-(slime-basting))
 
 [About summon selection](https://github.com/Masuzu/ZooeyBot/wiki/Summon-selection)

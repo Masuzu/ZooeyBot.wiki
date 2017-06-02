@@ -12,7 +12,7 @@
 
 ### General configuration
 
-This mode is activated when you set the parameters `EventMode.Enabled` to true. With this mode, Zooey can farm any quest as long as you have the URL of the summon selection page of this quest. Zooey will transition automatically to the Nightmare mode whenever one is available. Zooey will refill AP when needed and repeat the same quest after each clear without any manual intervention.
+This mode is activated when you set the parameter `EventMode.Enabled` to true. With this mode, Zooey can farm any quest as long as you have the URL of the summon selection page of this quest. Zooey will transition automatically to the Nightmare mode whenever one is available. Zooey will refill AP when needed and repeat the same quest after each clear without any manual intervention.
 
 You will first need to set the URL of the quest to farm (Angel Halo for instance) and update accordingly the parameter `EventRaidUrl` to do so. For instance, http://game.granbluefantasy.jp/#quest/supporter/510031/5 is the URL of the summon selection page for the very hard version of **Angel Halo**. If the quest has a nightmare mode appearance, update likewise the parameter `NightmareModeUrl`. For instance, http://game.granbluefantasy.jp/#quest/supporter/510051/5 is the URL of the **Dimensional Halo** which can appear after clearing the **Angel Halo** very hard stage.
 
