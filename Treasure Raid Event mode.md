@@ -23,4 +23,8 @@ You can refer to [this example](https://github.com/Masuzu/ZooeyBot/issues/127).
 
 ### Nightmare modes
 
-Some events such as the scenario events at the end of each month starting from 2017 may have a nightmare mode too. You will find options similar to the one provided in the [Event mode](https://github.com/Masuzu/ZooeyBot/wiki/Event-mode) under the `TreasureEventMode` to have Zooey automatically proceed to the nightmare mode when it appears.
+Some events such as the scenario events at the end of each month starting from 2017 may have a nightmare mode too. You will find options similar to the one provided in the [Event mode](https://github.com/Masuzu/ZooeyBot/wiki/Event-mode) under the `TreasureEventMode` to have Zooey automatically proceed to the nightmare mode when it appear, namely `NightmareModeUrl`, `NightmareModeScript` and `RerollSummonWhenNoPreferredSummonWasFoundForNightmareMode`.
+
+Zooey won't proceed nightmare mode if `NightmareModeUrl` is left blank.
+
+Please note that the `NightmareModeUrl` parameter of the `EventMode` section is independent from the one of the `TreasureEventMode` section.
