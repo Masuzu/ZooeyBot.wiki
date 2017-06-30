@@ -19,6 +19,8 @@ For the second and third days of finals, use `Difficulty=gw-day-2-nm-90` to host
 
 For the fourth and last days of finals, use `Difficulty=gw-day-4-nm-90` to host the Nightmare 90 mode, `Difficulty=gw-day-4-nm-95` to host the Nightmare 95 mode and `Difficulty=gw-day-2-nm-100` to host the Nightmare 100 mode.
 
+You can refer to [this example](https://github.com/Masuzu/ZooeyBot/issues/127).
+
 ### Nightmare modes
 
 Some events such as the scenario events at the end of each month starting from 2017 may have a nightmare mode too. You will find options similar to the one provided in the [Event mode](https://github.com/Masuzu/ZooeyBot/wiki/Event-mode) under the `TreasureEventMode` to have Zooey automatically proceed to the nightmare mode when it appears.
