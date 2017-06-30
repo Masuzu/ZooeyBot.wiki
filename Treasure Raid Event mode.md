@@ -6,4 +6,19 @@ This mode is used to automate the grinding of event raids requiring a certain nu
 
 ### General configuration
 
-This mode is activated when you set the parameter `TreasureEventMode.Enabled` to true. With this mode, Zooey can farm any quest requiring items to be hosted as long as you have the URL of the event page. For now, only the *very hard* and *extreme* versions of the events are supported, which you choose by setting the parameter `TreasureEventMode.Difficulty` accordingly.
+This mode is activated when you set the parameter `TreasureEventMode.Enabled` to true. With this mode, Zooey can farm any quest requiring items to be hosted as long as you have the URL of the event page. For now, only the *very hard* and *extreme* versions of the events are supported, which you choose by setting the parameter `TreasureEventMode.Difficulty` accordingly. Please see below for the special case of Unite and Fight Nightmare modes.
+
+### Digression about Guild Wars Nightmare mode
+
+Zooey can host and farm automatically GW Nightmare modes.
+Depending on whether it is the preliminary round or the last days of the finals, you will have to use different options.
+
+For the preliminary round and first day of finals, use `Difficulty=gw` to host the Nightmare 90 mode.
+
+For the second and third days of finals, use `Difficulty=gw-day-2-nm-90` to host the Nightmare 90 mode and `Difficulty=gw-day-2-nm-95` to host the Nightmare 95 mode.
+
+For the fourth and last days of finals, use `Difficulty=gw-day-4-nm-90` to host the Nightmare 90 mode, `Difficulty=gw-day-4-nm-95` to host the Nightmare 95 mode and `Difficulty=gw-day-2-nm-100` to host the Nightmare 100 mode.
+
+### Nightmare modes
+
+Some events such as the scenario events at the end of each month starting from 2017 may have a nightmare mode too. You will find options similar to the one provided in the [Event mode](https://github.com/Masuzu/ZooeyBot/wiki/Event-mode) under the `TreasureEventMode` to have Zooey automatically proceed to the nightmare mode when it appears.
