@@ -52,3 +52,8 @@ It may look a bit long at first but once you get the hang of it, it will be a br
 In order to gain some precious seconds between each slime, and clear even more per minute, you can:
 - set the parameter `DoNotWaitForServerResponse` to true
 - decrease the parameter `MinWaitTimeInMsAfterAbility` to reduce the delay after using a skill
+
+### Other important remarks
+
+Please make sure to allow in incognito only the Zooey Bot Slave extension, not both of them:
+![](https://i.imgur.com/nj3pU0e.png)
