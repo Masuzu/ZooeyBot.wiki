@@ -45,6 +45,8 @@ While your support summons are known for sure when you select your party, the fr
 You can also customize the waiting time after using an ability with the following syntax: `characters["Orchid"]:UseSkill(<skill_index>):WithWaitTime(<wait_time_in_milliseconds>)`
 Otherwise, Zooey will wait by default for `MinWaitTimeInMsAfterAbility` after using any ability.
 
+To use a skill targetting a party member, use the following syntax: `character_2:UseSkill(2):OnPartyMember(3)`. This will order the character at position 2 to use his second skill on the party member at position 3. Please note that only skills with a single party member target are supported for now.
+
 ## Charge attack
 
 You can enable or disable charge attacks using `EnableChargeAttack` and `DisableChargeAttack`.
