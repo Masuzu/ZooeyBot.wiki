@@ -84,6 +84,12 @@ You can reference the enemies by position using `enemy_1`, `enemy_2` and `enemy_
 
 Please note that the *Break* and *Overdrive* state will be updated accurately only at the last battle stage only if the parameter `ReloadPageOnLastBattle` is set to true. If at the start of the turn the enemy is not in *break state* but you happen to use a skill which triggers the *break state*, `break_state` will still be false when the condition is evaluated. Indeed, the condition is evaluated only once at the beginning of the turn.
 
+## Enemy selection
+
+You can select a specific enemy with the command `SelectTarget(1)`, `SelectTarget(2)` and `SelectTarget(3)`. If no target is found at the desired position, the command will be ignored.
+
+On stages with 3 enemies, `SelectTarget(1)` will select the target at the left of the middle one, `SelectTarget(3)` will select the one in the middle and `SelectTarget(2)` will select the target at the right of the middle one.
+
 ## Support for Viramate skill and summon hotkeys
 
 Should you use Viramate hotkeys, make sure to set the parameter `UseViramate` to true in the `ZooeyBot.ini` file.
