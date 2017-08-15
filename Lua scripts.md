@@ -96,9 +96,9 @@ You can use green potions on party members with the following syntax: `UseGreenP
 
 ## Custom user variables
 
-You can define variables for your own use whose lifetime will span the whole duration of the current battle. This means that if you define the variable `X` at the first turn of the battle, the variable `X` and any update of this variable which you could have applied in the meantime will persist until the end of the battle.
+You can define variables for your own use whose lifetime will span the whole duration of the current battle. This means that if you define the variable `X` on the first turn of the battle, the variable `X` and any update of this variable which you would have applied in the meantime will persist during the next turns.
 
-Some examples could be: a counter for the number of abilities used, the last turn you used a certain ability, whether you used a summon already.
+Some examples could be: a counter for the number of abilities used, the last turn you used a certain ability, whether you used already a summon.
 
 There are currently 3 different types of variables which are supported:
 - boolean variables (whose values can be either `true` or `false`)
