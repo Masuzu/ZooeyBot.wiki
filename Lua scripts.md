@@ -90,7 +90,7 @@ You can select a specific enemy with the command `SelectTarget(1)`, `SelectTarge
 
 On stages with 3 enemies, `SelectTarget(1)` will select the target at the left of the middle one, `SelectTarget(3)` will select the one in the middle and `SelectTarget(2)` will select the target at the right of the middle one.
 
-## Potions usage
+## Potions use
 
 You can use green potions on party members with the following syntax: `UseGreenPotionOnPartyMember(X)` where `X` is an integer number between 1 and 4 included.
 
