@@ -90,6 +90,27 @@ You can select a specific enemy with the command `SelectTarget(1)`, `SelectTarge
 
 On stages with 3 enemies, `SelectTarget(1)` will select the target at the left of the middle one, `SelectTarget(3)` will select the one in the middle and `SelectTarget(2)` will select the target at the right of the middle one.
 
+## Potions usage
+
+You can use green potions on party members with the following syntax: `UseGreenPotionOnPartyMember(X)` where `X` is an integer number between 1 and 4 included.
+
+## Custom user variables
+
+You can define variables for your own use whose lifetime will span the whole duration of the current battle. This means that if you define the variable `X` at the first turn of the battle, the variable `X` and any update of this variable which you could have applied in the meantime will persist until the end of the battle.
+
+Some examples could be: a counter for the number of abilities used, the last turn you used a certain ability, whether you used a summon already.
+
+There are currently 3 different types of variables which are supported:
+- boolean variables (whose values can be either `true` or `false`)
+- numbers
+- strings (Unicode characters are also supported by these strings)
+
+To define a boolean variable named "this_is_a_boolean_variable" whose initial value is `true`, use the following syntax: `booleans["this_is_a_boolean_variable"]=true`.
+
+To define a "number" variable named "this_is_a_number_variable" whose initial value is `3.14`, use the following syntax: `numbers["this_is_a_number_variable"]=3.14`. You can perform common arithmetic operations on such variables (see [this link](https://www.tutorialspoint.com/lua/lua_arithmetic_operators.htm) for more details).
+
+To define a string variable named "this_is_a_string_variable" whose initial value is `3.14`, use the following syntax: `strings["this_is_a_string_variable"]="ゾーイ"`.
+
 ## Support for Viramate skill and summon hotkeys
 
 Should you use Viramate hotkeys, make sure to set the parameter `UseViramate` to true in the `ZooeyBot.ini` file.
