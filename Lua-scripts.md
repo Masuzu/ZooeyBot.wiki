@@ -94,6 +94,8 @@ On stages with 3 enemies, `SelectTarget(1)` will select the target at the left o
 
 You can use green potions on party members with the following syntax: `UseGreenPotionOnPartyMember(X)` where `X` is an integer number between 1 and 4 included.
 
+If no response is received after `MaxResponseTime` (when you try to use the potion on a character with full HP for instance), Zooey will automatically close the popup box which is displayed.
+
 ## Custom user variables
 
 You can define variables for your own use whose lifetime will span the whole duration of the current battle. This means that if you define the variable `X` on the first turn of the battle, the variable `X` and any update of this variable which you would have applied in the meantime will persist during the next turns.
