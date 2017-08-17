@@ -95,6 +95,8 @@ On stages with 3 enemies, `SelectTarget(1)` will select the target at the left o
 
 You can use green potions on party members with the following syntax: `UseGreenPotionOnPartyMember(X)` where `X` is an integer number between 1 and 4 included.
 
+You can also use 1 blue potion with the following syntax: `UseBluePotion()`. Please note that this feature is only available for multiplayer raid battles and is not available for the [slave mode](https://github.com/Masuzu/ZooeyBot/wiki/Slave-mode-(slime-basting)).
+
 If no response is received after `MaxResponseTime` (when you try to use the potion on a character with full HP for instance), Zooey will automatically close the popup box which is displayed.
 
 ## Custom user variables
