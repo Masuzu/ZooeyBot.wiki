@@ -128,3 +128,6 @@ https://github.com/Masuzu/ZooeyBot/issues/213
 ## Support for Viramate skill and summon hotkeys
 
 Should you use Viramate hotkeys, make sure to set the parameter `UseViramate` to true in the `ZooeyBot.ini` file.
+
+Check that you enabled Viramate shorcuts too beforehand:
+![](https://camo.githubusercontent.com/c49220b1cd031d24dc49019a4a08d7e05d6585f6/68747470733a2f2f692e696d6775722e636f6d2f4b4f74563335412e706e67)
