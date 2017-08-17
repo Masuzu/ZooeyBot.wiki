@@ -111,6 +111,8 @@ To define a "number" variable named "this_is_a_number_variable" whose initial va
 
 To define a string variable named "this_is_a_string_variable" whose initial value is `3.14`, use the following syntax: `strings["this_is_a_string_variable"]="ゾーイ"`.
 
+To delete a variable, say the boolean variable "test" for instance, use the following syntax: `booleans["test"]=nil`
+
 ## Support for Viramate skill and summon hotkeys
 
 Should you use Viramate hotkeys, make sure to set the parameter `UseViramate` to true in the `ZooeyBot.ini` file.
