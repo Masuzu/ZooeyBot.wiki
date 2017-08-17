@@ -27,6 +27,7 @@ You can also reference characters by position: `character_1` refers to the chara
 | `characters["Orchid"].skill_4_available` | true if Orchid's fourth skill is available, false otherwise |
 | `characters["Orchid"].hp` | current HP of the character (positive integer) |
 | `characters["Orchid"].max_hp` | max HP of the character (positive integer) |
+| `characters["Orchid"].hp_percentage` | remaining HP percentage of the character (positive real between 0 and 100 included) |
 | `characters["Orchid"].charge_gauge` | charge gauge of the character (positive integer) |
 | `characters["Orchid"].is_alive` | true if Orchid is still alive, false otherwise |
 
