@@ -115,6 +115,12 @@ To define a string variable named "this_is_a_string_variable" whose initial valu
 
 To delete a variable, say the boolean variable "test" for instance, use the following syntax: `booleans["test"]=nil`
 
+Here are some example use cases:
+- Using the same script for both Assault time (AT) and non Assault time (ATなし)
+https://github.com/Masuzu/ZooeyBot/issues/213
+- Triggering an action only once after a condition is met
+ https://github.com/Masuzu/ZooeyBot/issues/214
+
 ## Support for Viramate skill and summon hotkeys
 
 Should you use Viramate hotkeys, make sure to set the parameter `UseViramate` to true in the `ZooeyBot.ini` file.
