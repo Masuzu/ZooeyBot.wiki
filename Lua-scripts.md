@@ -50,7 +50,7 @@ To use a skill targetting a party member, use the following syntax: `character_2
 
 ## Charge attack
 
-You can enable or disable charge attacks using `EnableChargeAttack` and `DisableChargeAttack`.
+You can enable or disable charge attacks using `EnableChargeAttack()` and `DisableChargeAttack()`.
 
 ## Using summons
 
