@@ -100,6 +100,9 @@ You can also use 1 blue potion with the following syntax: `UseBluePotion()`. Ple
 
 If no response is received after `MaxResponseTime` (when you try to use the potion on a character with full HP for instance), Zooey will automatically close the popup box which is displayed.
 
+During Guild War events, you can also use clarity herbs on party members with the following syntax: `UseClarityHerbOnPartyMember(X)` where `X` is an integer number between 1 and 4 included.
+![](http://game-a1.granbluefantasy.jp/assets_en/img_mid/sp/assets/item/event/temporary/s/2.jpg)
+
 ## Custom user variables
 
 You can define variables for your own use whose lifetime will span the whole duration of the current battle. This means that if you define the variable `X` on the first turn of the battle, the variable `X` and any update of this variable which you would have applied in the meantime will persist during the next turns.
