@@ -142,6 +142,10 @@ Make sure to:
 4. Select the Chrome window where you run your main account, press F12 to open the Chrome DevTools window and start the Zooey bot extension on this Chrome window
 5. Press ENTER to initiate Zooey bot calibration then follow the instructions displayed in the console window.
 
+##  Zooey is getting stuck at the summon selection page (low screen resolution scenario)
+
+Please refer to the working solution suggested [here](https://github.com/Masuzu/ZooeyBot/issues/117).
+
 ## Why Viramate or (insert here any other extension name which can be found on the Chrome store) can be easily detected?
 
 By design from Google, the only way to know whether a Chrome extension is used is to know its ID. As stated above, Chrome Web Store extensions have a fixed ID from the first day they are released on the store. Zooey is not available on the Chrome Web Store and is installed by loading it manually. Therefore, having a floating ID different for each user and which can be changed [at any time](https://github.com/Masuzu/ZooeyBot/wiki/Regenerating-your-Zooey-extension-ID) makes it untrackable.
