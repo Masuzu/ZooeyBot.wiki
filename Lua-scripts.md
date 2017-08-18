@@ -62,6 +62,10 @@ As you will notice, Zooey ends each turn by pressing on the attack button. When 
 
 Note that if you use `SkipAttack` at each turn, then your skill won't come off cooldown!
 
+## Force Zooey to wait before performing the next action
+
+For now, there is no increased wait time after your party releases a full Ougi chain and after Zooey refreshed the page. You will have to tell Zooey to wait manually, using the following syntax: `Wait(X)` where `X` is a positive integer indicating the wait time in milliseconds.
+
 ## Force page refresh
 
 You can force the page to be refreshed with the command `Refresh()`.
