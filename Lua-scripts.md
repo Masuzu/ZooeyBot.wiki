@@ -32,6 +32,8 @@ You can also reference characters by position: `character_1` refers to the chara
 | `characters["Orchid"].charge_gauge` | charge gauge of the character (positive integer) |
 | `characters["Orchid"].is_alive` | true if Orchid is still alive, false otherwise |
 
+### Active status effects
+
 It is also possible to access the current list of active buffs and debuffs for each party member. Note that this list is only updated at the beginning of each turn. For instance, if you cast a party buff during turn `X`, the Lua script won't list this party buff during the turn `X`. However, if the buff lasts for more than one turn, then it will be available in the Lua script at turn `X+1`.
 
 To access character_1's active buffs, use: `character_1.buffs`. This attribute is an array of objects and you can iterate over the elements in this array as follows:
