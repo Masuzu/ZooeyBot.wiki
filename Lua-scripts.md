@@ -60,6 +60,7 @@ end
 To access character_2's active debuffs, use: `character_1.debuffs` and refer to the examples given above to iterate over the effect list and access their properties.
 
 The following table lists the properties of status effects you can access in your Lua scripts:
+
 | Field | Description |
 | ----- | ----- |
 | `effect.name` | will return a Unicode string with the name of the effect |
@@ -67,7 +68,7 @@ The following table lists the properties of status effects you can access in you
 | `type` | string indicating whether the effect is turn-based or time-based |
 | `remaining_duration` | integer indicating for how long the effect will still be active. Turn-based effects with a duration of 0 last forever. |
 
-A file listing the status effect IDs and their corresponding name will be created in the same folder to help you write your Scripts. Note that several status effects can share the same name but have different IDs. It is the case for [Korwa](https://xn--bck3aza1a2if6kra4ee0hf.gamewith.jp/article/show/27704) _Fils_ for instance, where each _Fil_ effect has a different ID depending on its number of stacks.
+A text file named `status_effects.txt` listing the status effect IDs and their corresponding name will be created in the same folder to help you write your Scripts. Note that several status effects can share the same name but have different IDs. It is the case for [Korwa](https://xn--bck3aza1a2if6kra4ee0hf.gamewith.jp/article/show/27704) _Fils_ for instance, where each _Fil_ effect has a different ID depending on its number of stacks.
 
 If you set the configuration parameter `RetrieveStatusEffects` under the `Combat` section to false, you won't be able to access any of the buffs or debuffs of your party members in your scripts (the buff and debuff list for each character will be empty).
 
