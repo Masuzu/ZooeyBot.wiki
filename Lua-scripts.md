@@ -57,7 +57,7 @@ for index, buff in pairs(character_1.buffs) do
 end
 ```
 
-To access character_2's active debuffs, use: `character_1.debuffs` and refer to the examples given above to iterate over the effect list and access their properties.
+To access character_1's active debuffs, use: `character_1.debuffs` and refer to the examples given above to iterate over the effect list and access their properties.
 
 The following table lists the properties of status effects you can access in your Lua scripts. For a status effect:
 
@@ -71,22 +71,6 @@ The following table lists the properties of status effects you can access in you
 A text file named `status_effects.txt` listing the status effect IDs and their corresponding name will be created in the same folder to help you write your Scripts. Note that several status effects can share the same name but have different IDs. It is the case for [Korwa](https://xn--bck3aza1a2if6kra4ee0hf.gamewith.jp/article/show/27704) _Fils_ for instance, where each _Fil_ effect has a different ID depending on its number of stacks.
 
 If you set the configuration parameter `RetrieveStatusEffects` under the `Combat` section to false, you won't be able to access any of the buffs or debuffs of your party members in your scripts (the buff and debuff list for each character will be empty).
-
-#### Example
-
-To prevent using skills if character_1 is affected by a skill sealing debuff, you could use:
-```
-booleans["can use skills"] = true
-for index, buff in pairs(character_1.buffs) do
-  if buff.id == XXX then
-    booleans["can use skills"] = false
-  end
-end
-if booleans["can use skills"] then
-  character_1:UseSkill(X)
-  ...
-end
-```
 
 ## Global state of the raid
 
