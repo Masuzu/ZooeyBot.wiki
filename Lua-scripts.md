@@ -34,7 +34,7 @@ You can also reference characters by position: `character_1` refers to the chara
 
 It is also possible to access the current list of active buffs and debuffs for each party member. Note that this list is only updated at the beginning of each turn. For instance, if you cast a party buff during turn `X`, the Lua script won't list this party buff during the turn `X`. However, if the buff lasts for more than one turn, then it will be available in the Lua script at turn `X+1`.
 
-To access character_1's active buffs, use: `character_1.buffs`. This attribute is an array of objects and you can iterate on this array as following:
+To access character_1's active buffs, use: `character_1.buffs`. This attribute is an array of objects and you can iterate over the elements in this array as follows:
 ```
 for index, buff in pairs(character_1.buffs) do
   if buff.id == XXX then
