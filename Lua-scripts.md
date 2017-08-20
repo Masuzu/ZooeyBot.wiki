@@ -176,7 +176,7 @@ Here are some example use cases:
 https://github.com/Masuzu/ZooeyBot/issues/213
 - Triggering an action only once after a condition is met
  https://github.com/Masuzu/ZooeyBot/issues/214
-- Conditions based on character status effects
+- Perform actions based on party member status effects
 https://github.com/Masuzu/ZooeyBot/issues/220
 
 ## Support for Viramate skill and summon hotkeys
