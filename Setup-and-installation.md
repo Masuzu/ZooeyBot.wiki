@@ -30,11 +30,14 @@ For people worried about the use of Chrome extensions, please [read this](https:
 
 ## Additional configuration settings
 
-Set your [Browser Version Settings](http://game.granbluefantasy.jp/#setting/pc) as following:
+Set your [Browser Version Settings](http://game.granbluefantasy.jp/#setting/pc) as follows:
 ![](https://poker-bot.azurewebsites.net/Content/Requirements/BrowserSettings.png)
 
 Set your [Gameplay Settings](http://game.granbluefantasy.jp/#setting/game) as following:
 ![](https://poker-bot.azurewebsites.net/Content/Requirements/GameplaySettings.png)
+
+Set your [Graphics Settings](http://game.granbluefantasy.jp/#setting/graphics) as follows:
+![](https://i.imgur.com/QIdfNA4.png)
 
 This step is especially important for Zooey not to get stuck when farming quests with skippable scenes.
 
