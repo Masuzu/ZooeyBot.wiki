@@ -5,6 +5,7 @@
 ![](https://gbf.wiki/images/thumb/c/c4/Korwa_B.png/480px-Korwa_B.png)
 
 **Fil**
+*Magically infused thread. It is used up by Korwa's charge attack.*
 ```
 15331 (1)
 15332 (2)
@@ -17,7 +18,6 @@
 15339 (9)
 153310 (10)
 ```
-*Magically infused thread. It is used up by Korwa's charge attack.*
 
 1534 **Astute**
 *Triple attack rate is boosted
@@ -36,6 +36,7 @@ DEF is boosted*
 ![](https://gbf.wiki/images/thumb/9/95/Korwa_%28Summer%29_A.png/480px-Korwa_%28Summer%29_A.png)
 
 **Fil**
+*Magically infused thread. It is used up by Korwa's charge attack.*
 ```
 15331 (1)
 15332 (2)
@@ -48,7 +49,6 @@ DEF is boosted*
 15339 (9)
 153310 (10)
 ```
-*Magically infused thread. It is used up by Korwa's charge attack.*
 
 1534_4
 **Coquetterie**
