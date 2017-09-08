@@ -1,5 +1,7 @@
 # List of buff IDs
 
+You can access the number of Korwa's fils in your Lua scripts through the integer variable `num_korwa_fils`. It will be a number between 0 and 10 included. If Korwa is dead, then `num_korwa_fils` will be 0.
+
 ##  [Korwa](https://gbf.wiki/Korwa)
 
 ![](https://gbf.wiki/images/thumb/c/c4/Korwa_B.png/480px-Korwa_B.png)
