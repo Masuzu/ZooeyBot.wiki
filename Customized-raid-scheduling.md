@@ -2,7 +2,7 @@
 
 You can define a customized scheduling to repeat a certain number of times *raid A*, then move on to *raid B* and so on, using the Customized raid scheduling mode. This can be used for instance to complete all of the hard and very hard Magna raids during half AP events, in which the AP cost to host these raids is usually reduced to 0.
 
-To use this mode, open with a text editor the configuration file `ZooeyBot.ini` and set the variable `Enabled` to `true`. Then, edit the file `scheduling.lua` to define which raids, how many repetitions and in which order you would like to complete them.
+To use this mode, open with a text editor the configuration file `ZooeyBot.ini` and set the variable `Enabled` under the `CustomizedScheduling` section to `true`. Then, edit the file `scheduling.lua` to define which raids, how many repetitions and in which order you would like to complete them.
 
 For instance, say you would like to repeat twice Tiamat Showdown costing 15 AP (the URL of the summon selection page for this raid is `http://game.granbluefantasy.jp/#quest/supporter/300041/1`) followed by 3 Adversa Showdowns (URL `http://game.granbluefantasy.jp/#quest/supporter/300211/1`) costing 10 AP.
 
@@ -13,5 +13,7 @@ RepeatQuest("http://game.granbluefantasy.jp/#quest/supporter/300211/1", 10, 3)
 ```
 
 ## Remarks
+
+The combat script which will be used for each raid battle will be the one set by the parameter `LuaScript` under the `Combat` section in the configuration file `ZooeyBot.ini`.
 
 Event quests requiring a certain number of items to  be hosted are not supported by this mode.
