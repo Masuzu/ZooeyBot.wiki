@@ -1,4 +1,4 @@
-# List of buff IDs
+# List of buff IDs and other goodies
 
 ##  [Korwa](https://gbf.wiki/Korwa)
 
