@@ -72,6 +72,8 @@ A text file named `status_effects.txt` listing the status effect IDs and their c
 
 If you set the configuration parameter `RetrieveStatusEffects` under the `Combat` section to false, you won't be able to access any of the buffs or debuffs of your party members in your scripts (the buff and debuff list for each character will be empty).
 
+Please refer to [this page](https://github.com/Masuzu/ZooeyBot/wiki/Lua-Scripts-(character-specific)) to get a glimpse on other useful features related to active status effects.
+
 ## Global state of the raid
 
 The current battle/stage index can be accessed via the variable `battle`: you can use it in multi-stage quests to perform some actions in some stage(s).
