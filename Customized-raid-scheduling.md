@@ -4,6 +4,8 @@ You can define a customized scheduling to repeat a certain number of times *raid
 
 To use this mode, open with a text editor the configuration file `ZooeyBot.ini` and set the variable `Enabled` under the `CustomizedScheduling` section to `true`. Then, edit the file `scheduling.lua` to define which raids, how many repetitions and in which order you would like to complete them.
 
+Launch `Zooey.exe` and start the Chrome extension as with the default mode, then navigate to the quest menu. Zooey will take over at this very moment and go through the raid scheduling that you defined.
+
 For instance, say you would like to repeat twice Tiamat Showdown costing 15 AP (the URL of the summon selection page for this raid is `http://game.granbluefantasy.jp/#quest/supporter/300041/1`) followed by 3 Adversa Showdowns (URL `http://game.granbluefantasy.jp/#quest/supporter/300211/1`) costing 10 AP.
 
 To do so, your `scheduling.lua` script would be:
