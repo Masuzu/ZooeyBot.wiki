@@ -1,6 +1,6 @@
 # List of buff IDs and other goodies
 
-You will find here a list of common effect IDs to help you using [active status effects](https://github.com/Masuzu/ZooeyBot/wiki/Lua-scripts#active-status-effects) in your Lua scripts.
+You will find here a list of common effect IDs to help you use [active status effects](https://github.com/Masuzu/ZooeyBot/wiki/Lua-scripts#active-status-effects) in your Lua scripts.
 
 ##  [Korwa](https://gbf.wiki/Korwa)
 
