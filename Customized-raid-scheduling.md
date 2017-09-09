@@ -14,8 +14,17 @@ RepeatQuest("http://game.granbluefantasy.jp/#quest/supporter/300041/1", 15, 2)
 RepeatQuest("http://game.granbluefantasy.jp/#quest/supporter/300211/1", 10, 3)
 ```
 
+You can define a Lua script to use too as follows:
+```
+SetLuaScript("Scripts/XXXX.lua")
+--[[ the script Scripts/XXXX.lua will be used for all the following raids ]]
+RepeatQuest("http://game.granbluefantasy.jp/#quest/supporter/300041/1", 15, 2)
+RepeatQuest("http://game.granbluefantasy.jp/#quest/supporter/300211/1", 10, 3)
+...
+--[[ use a different script ]]
+SetLuaScript("Scripts/YYYY.lua")
+...
+```
 ## Remarks
-
-The combat script which will be used for each raid battle will be the one set by the parameter `LuaScript` under the `Combat` section in the configuration file `ZooeyBot.ini`.
 
 Event quests requiring a certain number of items to  be hosted are not supported by this mode.
