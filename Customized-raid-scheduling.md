@@ -14,7 +14,7 @@ RepeatQuest("http://game.granbluefantasy.jp/#quest/supporter/300041/1", 15, 2)
 RepeatQuest("http://game.granbluefantasy.jp/#quest/supporter/300211/1", 10, 3)
 ```
 
-You can define a Lua script to use too as follows:
+You can also define a Lua script to use as follows:
 ```
 SetLuaScript("Scripts/XXXX.lua")
 --[[ the script Scripts/XXXX.lua will be used for all the following raids ]]
