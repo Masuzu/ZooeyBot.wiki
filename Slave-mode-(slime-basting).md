@@ -36,7 +36,7 @@ Some little preliminary steps. Make sure to use the items and buffs of your choi
 Your screen layout should look like this before starting Zooey Bot:
 ![](http://i.imgur.com/ubYle1K.png)
 
-1. Close all the Chrome DevTools windows
+1. **Close all the Chrome DevTools windows**
 2. Run `ZooeyBot.exe`
 3. Select the Chrome window where you run your slave account, press F12 to open the Chrome DevTools window and start the Zooey bot slave extension on this same Chrome window. **Make sure that the Chrome DevTools window does not mask the game screen before starting the extension.**
 4. Select the Chrome window where you run your main account, press F12 to open the Chrome DevTools window and start the Zooey bot extension on this Chrome window. **Make sure that the Chrome DevTools window does not mask the game screen before starting the extension.**
