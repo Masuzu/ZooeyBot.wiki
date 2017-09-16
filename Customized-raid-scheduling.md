@@ -25,6 +25,15 @@ RepeatQuest("http://game.granbluefantasy.jp/#quest/supporter/300211/1", 10, 3)
 SetLuaScript("Scripts/YYYY.lua")
 ...
 ```
+
+Also, you can choose which summons to select as follows:
+```
+SetPreferredSummons("Kaguya,White Rabbit,Bahamut_1")
+--[[For the following raids, Zooey will try and use the previously defined preferred summons]]
+...
+```
+More information about the preferred summon list syntax can be found [here](https://github.com/Masuzu/ZooeyBot/wiki/Summon-selection).
+
 ## Remarks
 
 Event quests requiring a certain number of items to  be hosted are not supported by this mode.
