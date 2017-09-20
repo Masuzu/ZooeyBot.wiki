@@ -1,7 +1,7 @@
 # Welcome to the Zooey Bot wiki!
 
 Zooey is a bot for Granblue Fantasy which can:
-- farm story quests, free quests, special quests ([Dimension Halo demo](https://youtu.be/S_esoRe9xtM)) and even event quests (showdowns, guild wars) on its own
+- farm story quests, free quests, special quests ([Dimension Halo demo](https://youtu.be/S_esoRe9xtM)) and even event quests (showdowns, [Guild Wars](https://www.youtube.com/watch?v=p8ZauRRBdoM)) on its own
 - **[slime-blast](https://www.youtube.com/watch?v=GKHdazIbK_8)** using two accounts on a _same_ computer. Other co-op quests can be used too, such as the EX1-3 stage for creed farming.
 - parse user scripts to **[use skills and summons](https://www.youtube.com/watch?v=SwWNsTNXWSc)** and customize the sequences of actions performed during fights. This offers a plethora of possibilities to help you tackle the harder quests.
 - proceed to the nightmare mode stage automatically when it appears ([Dimension Halo demo](https://youtu.be/S_esoRe9xtM), [Cerberus showdown demo](https://www.youtube.com/watch?v=-xvDRwB4QEk))
