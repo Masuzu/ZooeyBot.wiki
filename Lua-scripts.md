@@ -42,6 +42,7 @@ if characters["Korwa"]:HasStatusEffect("123456") then
   ...
 end
 ```
+You will find on [this page](https://github.com/Masuzu/ZooeyBot/wiki/Lua-Scripts-(character-specific)) a list of IDs of common status effects.
 
 To access character_1's active buffs, use: `character_1.buffs`. This attribute is an array of objects and you can iterate over the elements in this array as follows:
 ```
