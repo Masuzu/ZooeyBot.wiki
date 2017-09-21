@@ -19,3 +19,9 @@ After enabling this mode in the configuration file `ZooeyBot.ini`:
 - navigate to the co-op room lobby (or refresh the page if you are already in the co-op lobby)
 
 From this point, Zooey will take on and repeat the co-op stage quest that you defined. Should you run out of action points, Zooey will automatically refill your action points using either half-AP potions or full elixirs. Please check the configuration parameters `MaxNumPotionsToUse` and `UseFullElixirsFirst` under the `General` section for more control on your AP expenditure.
+
+## Miscellaneous
+
+You can get the quest ID of a coop quest using Chrome DevTools. See below for an example:
+![https://i.imgur.com/FDlL9Gw.png]()
+601011 is the quest ID of the slime stage (H2-1)
