@@ -6,7 +6,7 @@ Great if you are tired of:
 - having to wait for players to join
 - party poopers clearing your quests before you even get a chance to use a skill or to attack
 
-In a similar way to the [slime-blasting mode](https://github.com/Masuzu/ZooeyBot/wiki/Slave-mode-(slime-basting)), you only have to set the configuration parameter `SoloCoOpMode.Enabled` to `true`. Use the parameter `QuestId` under the `SoloCoOpMode` section to choose the co-op stage you wish to repeat and `LuaScript` to override the default combat behaviour. More information about Lua scripts can be found [here](https://github.com/Masuzu/ZooeyBot/wiki/Lua-scripts).
+In a similar way to the [slime-blasting mode](https://github.com/Masuzu/ZooeyBot/wiki/Slave-mode-(slime-basting)), you only have to set the configuration parameter `SoloCoOpMode.Enabled` to `true` in the configuration file `ZooeyBot.ini` to use this mode. Use the parameter `QuestId` under the `SoloCoOpMode` section to choose the co-op stage you wish to repeat and `LuaScript` to override the default combat behaviour. More information about Lua scripts can be found [here](https://github.com/Masuzu/ZooeyBot/wiki/Lua-scripts).
 
 ## [Demo]()
 
