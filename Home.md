@@ -27,6 +27,8 @@ Zooey Bot does not store any personal information about the user account.
 
 [Treasure Raid Event mode](https://github.com/Masuzu/ZooeyBot/wiki/Treasure-Raid-Event-mode)
 
+[Solo co-op mode (solo slime-blasting)](https://github.com/Masuzu/ZooeyBot/wiki/Solo-co-op-mode)
+
 [Slave mode (slime-blasting)](https://github.com/Masuzu/ZooeyBot/wiki/Slave-mode-(slime-basting))
 
 [About summon selection](https://github.com/Masuzu/ZooeyBot/wiki/Summon-selection)
