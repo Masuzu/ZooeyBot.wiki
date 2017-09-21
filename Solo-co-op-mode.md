@@ -10,6 +10,8 @@ In a similar way to the [slime-blasting mode](https://github.com/Masuzu/ZooeyBot
 
 ## [Demo]()
 
+### To be uploaded on Youtube
+
 ## Getting started
 
 After enabling this mode in the configuration file `ZooeyBot.ini`:
