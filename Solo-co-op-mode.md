@@ -24,4 +24,4 @@ From this point, Zooey will take on and repeat the co-op stage quest that you de
 
 You can get the quest ID of a coop quest using Chrome DevTools. See below for an example:
 ![](https://i.imgur.com/FDlL9Gw.png)
-601011 is the quest ID of the slime stage (H2-1)
+After opening the DevTools console, search for the term `data-quest-id`.
