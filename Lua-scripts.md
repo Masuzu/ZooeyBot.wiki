@@ -32,6 +32,10 @@ You can also reference characters by position: `character_1` refers to the chara
 | `characters["Orchid"].charge_gauge` | charge gauge of the character (positive integer) |
 | `characters["Orchid"].is_alive` | true if Orchid is still alive, false otherwise |
 
+## Active status effects
+
+Please refer to the [dedicated documentation page](https://github.com/Masuzu/ZooeyBot/wiki/Lua-Scripts-(playing-with-status-effects)).
+
 ## Global state of the raid
 
 The current battle/stage index can be accessed via the variable `battle`: you can use it in multi-stage quests to perform some actions in some stage(s).
