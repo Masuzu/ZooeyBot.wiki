@@ -2,7 +2,7 @@
 
 Use this mode to host and repeat co-op stages on your own.
 Great if you are tired of:
-- not being able to slime whenever you want due to not having an alt account (feel free to check the [slime-blasting mode](https://github.com/Masuzu/ZooeyBot/wiki/Slave-mode-(slime-basting)) if you do)
+- not being able to slime whenever you want due to not having an alt account (feel free to check the [slime-blasting mode](https://github.com/Masuzu/ZooeyBot/wiki/Slave-mode-(slime-basting)) if you do!)
 - having to wait for players to join
 - party poopers clearing your quests before you even get a chance to use a skill or to attack
 
