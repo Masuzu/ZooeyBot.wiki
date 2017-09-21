@@ -22,6 +22,6 @@ From this point, Zooey will take on and repeat the co-op stage quest that you de
 
 ## Miscellaneous
 
-You can get the quest ID of a coop quest using Chrome DevTools. See below for an example:
+You can easily get the quest ID of a co-op quest using Chrome DevTools. See below for an example:
 ![](https://i.imgur.com/FDlL9Gw.png)
 After opening the DevTools console, search for the term `data-quest-id`.
