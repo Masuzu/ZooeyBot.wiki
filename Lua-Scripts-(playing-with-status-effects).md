@@ -2,7 +2,7 @@
 
 Prerequisites: [Lua scripts](https://github.com/Masuzu/ZooeyBot/wiki/Lua-scripts)
 
-This page describes how you can retrieve the status effects of characters and use them in your Lua scripts for an even finer control of the flow of the battles.
+This page describes how you can retrieve the status effects of characters and enemies and use them in your Lua scripts for an even finer control of the flow of the battles.
 
 # Active status effects
 
