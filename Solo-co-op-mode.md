@@ -10,7 +10,7 @@ In a similar way to the [slime-blasting mode](https://github.com/Masuzu/ZooeyBot
 
 ## [Demo](https://youtu.be/PNIYiWfRUJc)
 
-Zooey takes over as soon as you navigate to the co-op room lobby or refresh the lobby page.
+(Zooey takes over as soon as you navigate to the co-op room lobby or refresh the lobby page)
 
 ## Getting started
 
