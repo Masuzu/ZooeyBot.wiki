@@ -13,19 +13,6 @@ Note: character/enemy specific ID? To be confirmed
 1273 **Autorevived**
 *Kaguya's aura*
 
-## [Zooey](https://gbf.wiki/Zooey_(Summer))
-
-![](https://gbf.wiki/images/thumb/a/a6/Zooey_%28Summer%29_A.png/480px-Zooey_%28Summer%29_A.png)
-
-1180 **Drain**
-*Damage dealt is partially absorbed to HP　(Can't be removed)*
-
-1181 **Jammed**
-*ATK is greatly boosted as HP is lowered*
-
-1028 **Unchallenged**
-*Next damage received will be ineffective*
-
 ##  [Korwa](https://gbf.wiki/Korwa)
 
 You can access the number of Korwa's fils in your Lua scripts through the integer variable `num_korwa_fils`. It will be a number between 0 and 10 included. If Korwa is dead, then `num_korwa_fils` will be 0.
@@ -91,3 +78,16 @@ DEF is boosted*
 6091
 **Coudres**
 *Can't do one-foe attacks*
+
+## [Zooey](https://gbf.wiki/Zooey_(Summer))
+
+![](https://gbf.wiki/images/thumb/a/a6/Zooey_%28Summer%29_A.png/480px-Zooey_%28Summer%29_A.png)
+
+1180 **Drain**
+*Damage dealt is partially absorbed to HP　(Can't be removed)*
+
+1181 **Jammed**
+*ATK is greatly boosted as HP is lowered*
+
+1028 **Unchallenged**
+*Next damage received will be ineffective*
