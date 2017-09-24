@@ -2,9 +2,14 @@
 
 You will find here a list of common effect IDs to help you use [active status effects](https://github.com/Masuzu/ZooeyBot/wiki/Lua-scripts#active-status-effects) in your Lua scripts.
 
+## Ailments
+
+1111 **Skill Sealed**
+
 ## Summon and stage-specific effects
 
-1273 Autorevived (Kaguya's aura)
+1273 **Autorevived**
+*Kaguya's aura*
 
 ##  [Korwa](https://gbf.wiki/Korwa)
 
