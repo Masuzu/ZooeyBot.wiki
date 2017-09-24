@@ -4,7 +4,7 @@ You will find here a list of common effect IDs to help you use [active status ef
 
 ## Ailments
 
-1111 **Skill Sealed**
+1111 **Skill Sealed** (*character/enemy specific ID*?)
 
 ## Summon and stage-specific effects
 
@@ -14,6 +14,9 @@ You will find here a list of common effect IDs to help you use [active status ef
 ## [Zooey](https://gbf.wiki/Zooey_(Summer))
 
 ![](https://gbf.wiki/images/thumb/a/a6/Zooey_%28Summer%29_A.png/480px-Zooey_%28Summer%29_A.png)
+
+1180 **Drain**
+*Damage dealt is partially absorbed to HP　(Can't be removed)*
 
 1181 **Jammed**
 *ATK is greatly boosted as HP is lowered*
