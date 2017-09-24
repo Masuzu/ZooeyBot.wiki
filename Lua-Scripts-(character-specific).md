@@ -11,6 +11,16 @@ You will find here a list of common effect IDs to help you use [active status ef
 1273 **Autorevived**
 *Kaguya's aura*
 
+## [Zooey](https://gbf.wiki/Zooey_(Summer))
+
+![](https://gbf.wiki/images/thumb/a/a6/Zooey_%28Summer%29_A.png/480px-Zooey_%28Summer%29_A.png)
+
+1181 **Jammed**
+*ATK is greatly boosted as HP is lowered*
+
+1028 **Unchallenged**
+*Next damage received will be ineffective*
+
 ##  [Korwa](https://gbf.wiki/Korwa)
 
 You can access the number of Korwa's fils in your Lua scripts through the integer variable `num_korwa_fils`. It will be a number between 0 and 10 included. If Korwa is dead, then `num_korwa_fils` will be 0.
