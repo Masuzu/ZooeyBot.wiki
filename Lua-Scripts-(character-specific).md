@@ -4,7 +4,9 @@ You will find here a list of common effect IDs to help you use [active status ef
 
 ## Ailments
 
-1111 **Skill Sealed** (*character/enemy specific ID*?)
+1111 **Skill Sealed**
+*Can't use skills*
+Note: character/enemy specific ID? To be confirmed
 
 ## Summon and stage-specific effects
 
