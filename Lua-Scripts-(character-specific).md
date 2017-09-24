@@ -8,6 +8,9 @@ You will find here a list of common effect IDs to help you use [active status ef
 *Can't use skills*
 Note: character/enemy specific ID? To be confirmed
 
+1263 **Asleep**
+*Can't attack and takes big DMG (Ends upon taking DMG)*
+
 ## Summon and stage-specific effects
 
 1273 **Autorevived**
