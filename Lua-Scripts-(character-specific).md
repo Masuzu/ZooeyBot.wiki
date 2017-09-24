@@ -2,6 +2,10 @@
 
 You will find here a list of common effect IDs to help you use [active status effects](https://github.com/Masuzu/ZooeyBot/wiki/Lua-scripts#active-status-effects) in your Lua scripts.
 
+## Summon and stage-specific effects
+
+1273 Autorevived (Kaguya's aura)
+
 ##  [Korwa](https://gbf.wiki/Korwa)
 
 You can access the number of Korwa's fils in your Lua scripts through the integer variable `num_korwa_fils`. It will be a number between 0 and 10 included. If Korwa is dead, then `num_korwa_fils` will be 0.
