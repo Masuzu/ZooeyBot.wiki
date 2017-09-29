@@ -13,6 +13,8 @@ Effects are ordered by ID.
 
 ## Common buffs
 
+1001 **ATK Boosted**
+
 1003 **Veil**
 *Negates the next debuff effect*
 
@@ -86,6 +88,9 @@ Note: character/enemy specific ID? To be confirmed
 
 1273 **Autorevived**
 *Kaguya's aura*
+
+6064 **C.A. DMG Boosted (1 time)**
+*FLB Bahamut active effect*
 
 
 ## Character specific
