@@ -18,7 +18,12 @@ Effects are ordered by ID.
 1003 **Veil**
 *Negates the next debuff effect*
 
+1004 **Double Attack Rate Boosted**
+
 1019 **DEF Boosted**
+
+1019_2_X **X% cut to water DMG**
+*For instance, 1019_2_60 is the ID of the buff effect 60% cut to water DMG*.
 
 1019_3_X **X% cut to earth DMG**
 *For instance, 1019_3_60 is the ID of the buff effect 60% cut to earth DMG*.
@@ -80,6 +85,9 @@ Note: character/enemy specific ID? To be confirmed
 
 1272 **Collapsed**
 *Charge bar is lowered on every turn*
+
+1406 **Charge Bar Slowed**
+*Charge bar speed is lowered*
 
 1492 **Hostility Lowered**
 *Less likely to be attacked*
@@ -217,6 +225,25 @@ DEF is boosted*
 133243(3)
 133244(4)
 133245(5)
+```
+
+### [Mahira](https://gbf.wiki/Mahira)
+
+![](https://gbf.wiki/images/thumb/5/59/Mahira_A.png/480px-Mahira_A.png)
+
+**Drum Beat**
+*Gain stars by attacking foes (Boost to Spirit Drums based on the number of stars)*
+```
+60151(1)
+60152(1)
+60153(1)
+60154(2)
+60155(2)
+60156(2)
+60157(3)
+60158(3)
+60159(3)
+60150(4)
 ```
 
 ### [Seox](https://gbf.wiki/Seox)
