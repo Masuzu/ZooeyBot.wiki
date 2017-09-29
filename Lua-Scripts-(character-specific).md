@@ -49,7 +49,7 @@ Effects are ordered by ID.
 1032 **Blinded**
 *Attacks have a slight chance to miss*
 
-1083 ** Burned**
+1083 **Burned**
 *HP is lowered on every turn*
 
 1106 **Double Attack Rate Lowered**
