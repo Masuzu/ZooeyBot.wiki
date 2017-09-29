@@ -14,7 +14,7 @@ Effects are ordered by ID.
 ## Common buffs
 
 1003 **Immune**
-*Removes 1 debuff effect*
+*Negates the next debuff effect*
 
 1028 **Unchallenged**
 *Next damage received will be ineffective*
