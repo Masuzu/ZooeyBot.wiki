@@ -22,6 +22,10 @@ You will find here a list of common effect IDs to help you use [active status ef
 
 ## Common ailments
 
+1010 **ATK Lowered**
+
+1020 **DEF Lowered**
+
 1032 **Blinded**
 *Attacks have a slight chance to miss*
 
@@ -35,6 +39,10 @@ Note: character/enemy specific ID? To be confirmed
 1272 **Collapsed**
 *Charge bar is lowered on every turn*
 
+1492 **Hostility Lowered**
+*Less likely to be attacked*
+
+1524 **Debuff Resistance Lowered (Stackable)**
 
 ## Summon and stage-specific effects
 
@@ -119,11 +127,19 @@ DEF is boosted*
 1028 **Unchallenged**
 *Next damage received will be ineffective*
 
+1104 **ATK Boosted (Stackable)**
+
 1313 **Mirror Imaged**
 *Next one-to-one attack received will be ineffective (Effect removed on next all-foe all-ally attack)*
 
+1492 **Hostility Lowered**
+*Less likely to be attacked*
+
 1511_29 **Gate of Demons**
 *ATK is boosted on every turn \/ When HP is lowered, triple attack rate is boosted and gains drain*
+
+1541 **Counters on Dodge**
+*Overrides one-foe one-ally attack and strikes foe*
 
 1566 **Dodge Rate Boosted**
 *Immune to DMG and debuffs for a fixed amount while in effect*
