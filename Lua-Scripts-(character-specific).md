@@ -19,7 +19,7 @@ Effects are ordered by ID.
 1019 **DEF Boosted**
 
 1019_3_X **X% cut to earth DMG**
-For instance, 1019_3_60 is the ID of the buff effect *60% cut to earth DMG*.
+*For instance, 1019_3_60 is the ID of the buff effect 60% cut to earth DMG*.
 
 1028 **Unchallenged**
 *Next damage received will be ineffective*
