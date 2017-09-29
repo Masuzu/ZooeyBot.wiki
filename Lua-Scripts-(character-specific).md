@@ -2,7 +2,16 @@
 
 You will find here a list of common effect IDs to help you use [active status effects](https://github.com/Masuzu/ZooeyBot/wiki/Lua-scripts#active-status-effects) in your Lua scripts.
 
-## Ailments
+
+## Common buffs
+1028 **Unchallenged**
+*Next damage received will be ineffective*
+
+1313 **Mirror Imaged**
+*Next one-to-one attack received will be ineffective (Effect removed on next all-foe all-ally attack)*
+
+
+## Common ailments
 
 1032 **Blinded**
 *Attacks have a slight chance to miss*
@@ -23,7 +32,12 @@ Note: character/enemy specific ID? To be confirmed
 1273 **Autorevived**
 *Kaguya's aura*
 
-##  [Korwa](https://gbf.wiki/Korwa)
+
+## Character specific
+
+Characters are in alphabetical order.
+
+###  [Korwa](https://gbf.wiki/Korwa)
 
 You can access the number of Korwa's fils in your Lua scripts through the integer variable `num_korwa_fils`. It will be a number between 0 and 10 included. If Korwa is dead, then `num_korwa_fils` will be 0.
 
@@ -56,7 +70,7 @@ ATK is boosted*
 *HP is restored on every turn
 DEF is boosted*
 
-##  [Korwa (Summer)](https://gbf.wiki/Korwa_(Summer))
+###  [Korwa (Summer)](https://gbf.wiki/Korwa_(Summer))
 
 ![](https://gbf.wiki/images/thumb/9/95/Korwa_%28Summer%29_A.png/480px-Korwa_%28Summer%29_A.png)
 
@@ -89,7 +103,23 @@ DEF is boosted*
 **Coudres**
 *Can't do one-foe attacks*
 
-## [Zooey](https://gbf.wiki/Zooey_(Summer))
+### [Seox](https://gbf.wiki/Seox)
+
+![](https://gbf.wiki/images/thumb/4/47/Seox_C.png/480px-Seox_C.png)
+
+1028 **Unchallenged**
+*Next damage received will be ineffective*
+
+1313 **Mirror Imaged**
+*Next one-to-one attack received will be ineffective (Effect removed on next all-foe all-ally attack)*
+
+1511_29 **Gate of Demons**
+*ATK is boosted on every turn \/ When HP is lowered, triple attack rate is boosted and gains drain*
+
+1566 **Dodge Rate Boosted**
+*Immune to DMG and debuffs for a fixed amount while in effect*
+
+### [Zooey](https://gbf.wiki/Zooey_(Summer))
 
 ![](https://gbf.wiki/images/thumb/a/a6/Zooey_%28Summer%29_A.png/480px-Zooey_%28Summer%29_A.png)
 
