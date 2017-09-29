@@ -57,6 +57,8 @@ Effects are ordered by ID.
 
 1020 **DEF Lowered**
 
+1023 **Earth DEF Lowered**
+
 1024 **Wind DEF Lowered**
 
 1032 **Blinded**
