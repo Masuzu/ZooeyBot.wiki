@@ -29,7 +29,7 @@ See [Scripting Zooey with Lua](https://github.com/Masuzu/ZooeyBot/wiki/Lua-scrip
 
 ### Getting down to business
 
-Some little preliminary steps. Make sure to use the items and buffs of your choice beforehand. Select the co-op quest of your choice on the slave account and select the party and summon to use, both on the slave and main account.
+Some preliminary steps. Make sure to use any item and buff you would like beforehand. Then select the co-op quest of your choice on the slave account and select the party and summon to use, both on the slave and main account. Zooey will automatically repeat that same quest until the room closes.
 
 Your screen layout should look like this before starting Zooey Bot:
 ![](http://i.imgur.com/ubYle1K.png)
