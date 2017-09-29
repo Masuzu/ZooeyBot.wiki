@@ -196,7 +196,6 @@ DEF is boosted*
 133215(5)
 ```
 
-
 **Buff Orders**
 *Issuing orders (Boost increases with each ally buff skill used)*
 ```
@@ -217,7 +216,7 @@ DEF is boosted*
 133235(5)
 ```
 
-**HealingOrders**
+**Healing Orders**
 *Issuing orders (Boost increases with each ally healing skill used)*
 ```
 133241(1)
@@ -230,6 +229,9 @@ DEF is boosted*
 ### [Mahira](https://gbf.wiki/Mahira)
 
 ![](https://gbf.wiki/images/thumb/5/59/Mahira_A.png/480px-Mahira_A.png)
+
+6019 **Zeal of the Feather**
+*ATK is boosted, DEF is boosted, C.A. DMG Cap Boosted, Duble attack rate is boosted, Triple attack rate is boosted*
 
 **Drum Beat**
 *Gain stars by attacking foes (Boost to Spirit Drums based on the number of stars)*
