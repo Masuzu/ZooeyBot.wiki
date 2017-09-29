@@ -15,15 +15,9 @@ In a similar way to the [slime-blasting mode](https://github.com/Masuzu/ZooeyBot
 ## Getting started
 
 After enabling this mode in the configuration file `ZooeyBot.ini`:
-- create a co-op room, use all the buff items you would like **and** set the quest would like to repeat. (After the first time it is cleared, Zooey will automatically set the quest you defined with the parameter `QuestId` and repeat it until the room closes).
+- create a co-op room, use all the buff items you would like **and** set the quest would like to repeat. (After the first time it is cleared, Zooey will automatically set again that same quest and repeat it until the room closes).
 - start `ZooeyBot.exe`
 - start the ZooeyBot extension (the default one also used in all the other modes, not the slave extension)
 - navigate to the co-op room lobby (or refresh the page if you are already in the co-op lobby)
 
 From this point, Zooey will take on and repeat the co-op stage quest that you defined. Should you run out of action points, Zooey will automatically refill your action points using either half-AP potions or full elixirs. Please check the configuration parameters `MaxNumPotionsToUse` and `UseFullElixirsFirst` under the `General` section for more control on your AP expenditure.
-
-## Miscellaneous
-
-You can easily get the quest ID of a co-op quest using Chrome DevTools. See below for an example:
-![](https://i.imgur.com/FDlL9Gw.png)
-After opening the DevTools console, search for the term `data-quest-id`.
