@@ -1,7 +1,7 @@
 # List of buff IDs and other goodies
 
 You will find here a list of common effect IDs to help you use [active status effects](https://github.com/Masuzu/ZooeyBot/wiki/Lua-scripts#active-status-effects) in your Lua scripts.
-
+Effects are ordered by ID.
 
 ## Common buffs
 
@@ -154,11 +154,11 @@ DEF is boosted*
 
 ![](https://gbf.wiki/images/thumb/a/a6/Zooey_%28Summer%29_A.png/480px-Zooey_%28Summer%29_A.png)
 
+1028 **Unchallenged**
+*Next damage received will be ineffective*
+
 1180 **Drain**
 *Damage dealt is partially absorbed to HP　(Can't be removed)*
 
 1181 **Jammed**
 *ATK is greatly boosted as HP is lowered*
-
-1028 **Unchallenged**
-*Next damage received will be ineffective*
