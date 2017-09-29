@@ -48,10 +48,13 @@ While your support summons are known for sure when you select your party, the fr
 
 `characters["Orchid"]:UseSkill(<skill_index>)`/`character_2:UseSkill(<skill_index>)`. The skill index should be an integer number between 1 and 4 included. If you try to use a skill while it is on cooldown, the command will be ignored.
 
-You can also customize the waiting time after using an ability with the following syntax: `characters["Orchid"]:UseSkill(<skill_index>):WithWaitTime(<wait_time_in_milliseconds>)`
+You can also customize the waiting time after using an ability with the following syntax: `characters["Orchid"]:WithWaitTime(<wait_time_in_milliseconds>):UseSkill(<skill_index>)`
 Otherwise, Zooey will wait by default for `MinWaitTimeInMsAfterAbility` after using any ability.
 
-To use a skill targetting a party member, use the following syntax: `character_2:UseSkill(2):OnPartyMember(3)`. This will order the character at position 2 to use his second skill on the party member at position 3. Please note that only skills with a single party member target are supported for now.
+To use a skill targetting a party member, use the following syntax: `character_2:OnPartyMember(3):UseSkill(2)`. This will order the character at position 2 to use his second skill on the party member at position 3. Please note that only skills with a single party member target are supported for now.
+
+You can also combine custom waiting time and party member targetting as follows:
+`character_2:WithWaitTime(<wait_time_in_milliseconds>):OnPartyMember(3):UseSkill(2)` or `character_2:OnPartyMember(3):WithWaitTime(<wait_time_in_milliseconds>):UseSkill(2)`.
 
 ## Charge attack
 
