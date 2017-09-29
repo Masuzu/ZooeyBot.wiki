@@ -3,6 +3,11 @@
 You will find here a list of common effect IDs to help you use [active status effects](https://github.com/Masuzu/ZooeyBot/wiki/Lua-scripts#active-status-effects) in your Lua scripts.
 Effects are ordered by ID.
 
+[Common buffs](https://github.com/Masuzu/ZooeyBot/wiki/Lua-Scripts-(character-specific)#common-buffs)
+[Common Ailments](https://github.com/Masuzu/ZooeyBot/wiki/Lua-Scripts-(character-specific)#common-ailments)
+[Summon and stage-specific effects](https://github.com/Masuzu/ZooeyBot/wiki/Lua-Scripts-(character-specific)#summon-and-stage-specific-effects)
+[Character specific](https://github.com/Masuzu/ZooeyBot/wiki/Lua-Scripts-(character-specific)#character-specific)
+
 ## Common buffs
 
 1003 **Immune**
