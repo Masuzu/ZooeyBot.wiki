@@ -13,8 +13,10 @@ Effects are ordered by ID.
 
 ## Common buffs
 
-1003 **Immune**
+1003 **Veil**
 *Negates the next debuff effect*
+
+1019 **DEF Boosted**
 
 1028 **Unchallenged**
 *Next damage received will be ineffective*
@@ -47,7 +49,12 @@ Effects are ordered by ID.
 1032 **Blinded**
 *Attacks have a slight chance to miss*
 
+1083 ** Burned**
+*HP is lowered on every turn*
+
 1106 **Double Attack Rate Lowered**
+
+1107 **Triple Attack Rate Lowered**
 
 1111 **Skill Sealed**
 *Can't use skills*
@@ -160,7 +167,38 @@ DEF is boosted*
 133212(2)
 133213(3)
 133214(4)
-133214(5)
+133215(5)
+```
+
+
+**Buff Orders**
+*Issuing orders (Boost increases with each ally buff skill used)*
+```
+133221(1)
+133222(2)
+133223(3)
+133224(4)
+133225(5)
+```
+
+**Debuff Orders**
+*Issuing orders (Boost increases with each ally debuff skill used)*
+```
+133231(1)
+133232(2)
+133233(3)
+133234(4)
+133235(5)
+```
+
+**HealingOrders**
+*Issuing orders (Boost increases with each ally healing skill used)*
+```
+133241(1)
+133242(2)
+133243(3)
+133244(4)
+133245(5)
 ```
 
 ### [Seox](https://gbf.wiki/Seox)
