@@ -55,5 +55,5 @@ In order to gain some precious seconds between each slime, and clear even more p
 
 ### Other important remarks
 
-Please make sure to allow in incognito only the Zooey Bot Slave extension, not both of them:
+Please make sure to _allow in incognito_ only the Zooey Bot Slave extension, not both of them:
 ![](https://i.imgur.com/nj3pU0e.png)
