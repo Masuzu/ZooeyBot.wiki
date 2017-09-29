@@ -40,10 +40,12 @@ Once you made sure that you are ready to go AFK and let Zooey slime/farm for you
 2. Run `ZooeyBot.exe`
 3. Select the Chrome window where you run your slave account, press F12 to open the Chrome DevTools window and start the Zooey bot slave extension on this same Chrome window. **Make sure that the Chrome DevTools window does not mask the game screen before starting the extension.**
 4. Select the Chrome window where you run your main account, press F12 to open the Chrome DevTools window and start the Zooey bot extension on this Chrome window. **Make sure that the Chrome DevTools window does not mask the game screen before starting the extension.**
-5. Press ENTER to initiate Zooey bot calibration then follow the instructions displayed in the console window.
+5. Press ENTER to initiate the calibration of Zooey bot then follow the instructions displayed in the console window.
 
 Please pay especially attention to this initialization step:
 ![](https://i.imgur.com/GmEYxui.png)
+
+6. Once you are done, press ENTER a second time to have Zooey take over!
 
 It may look a bit long at first but once you get the hang of it, it will be a breeze.
 
