@@ -50,6 +50,6 @@ The following table lists the properties of status effects you can access in you
 
 A text file named `status_effects.txt` listing the status effect IDs and their corresponding name will be created in the same folder to help you write your Scripts. Note that several status effects can share the same name but have different IDs. It is the case for [Korwa](https://xn--bck3aza1a2if6kra4ee0hf.gamewith.jp/article/show/27704) _Fils_ for instance, where each _Fil_ effect has a different ID depending on its number of stacks.
 
-If you set the configuration parameter `RetrieveStatusEffects` under the `Combat` section to false, you won't be able to access any of the buffs or debuffs of your party members in your scripts (the buff and debuff list for each character will be empty).
+If you set the configuration parameter `RetrieveStatusEffects` under the `Combat` section to false, you won't be able to access the name, type and remaining duration of the buffs or debuffs of your party members in your scripts (the buff and debuff list for each character will be empty). However, you will still be able to access as usual the IDs of the status effects of your party members.
 
 Please refer to [this page](https://github.com/Masuzu/ZooeyBot/wiki/Lua-Scripts-(character-specific)) to get a glimpse on other useful features related to active status effects.
