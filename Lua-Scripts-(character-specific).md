@@ -4,8 +4,17 @@ You will find here a list of common effect IDs to help you use [active status ef
 
 
 ## Common buffs
+
+1003 **Immune**
+*Removes 1 debuff effect*
+
 1028 **Unchallenged**
 *Next damage received will be ineffective*
+
+1044 **Triple Attack Rate Boosted**
+
+1279 **Critical Hit Rate Boosted**
+*DMG is slightly boosted for critical hits*
 
 1313 **Mirror Imaged**
 *Next one-to-one attack received will be ineffective (Effect removed on next all-foe all-ally attack)*
