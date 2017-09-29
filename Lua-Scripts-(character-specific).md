@@ -26,12 +26,20 @@ Effects are ordered by ID.
 
 1044 **Triple Attack Rate Boosted**
 
+1069 **Earth ATK Boosted**
+
 1070 **Wind ATK Boosted**
 
 1073 **Lethal Attack Dodged**
 *Can withstand lethal DMG (Leaves 1 HP)*
 
 1104 **ATK Boosted (Stackable)**
+
+1158 **Healing Boosted**
+*Heal skill's healing amount is boosted (Stackable)*
+
+1160 **Healing Cap Boosted**
+*Heal skill's healing cap is boosted (Stackable)*
 
 1279 **Critical Hit Rate Boosted**
 *DMG is slightly boosted for critical hits*
