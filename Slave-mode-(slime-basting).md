@@ -16,10 +16,8 @@ Slime blasting is the most time efficient way to rank up and level up in Granblu
 
 The slave mode feature will require you to use two different accounts: one "slave" account which will host the co-op quest of your choice and pay for all the AP cost, and your main account which will tag along. In case you did not know, using Chrome Incognito mode allows you to use simultaneously two different accounts on the same computer.
 
-Edit your `ZooeyBot.ini` file and:
-1. Set to true the configuration parameter `Active` under the `SlaveMode` section. Disable the event and trial battle modes if one of those modes were activated, by setting to false their activation parameter.
-2. Retrieve the quest ID of the co-op quest you would like to repeat and update the parameter `QuestId` accordingly. You can get a quest ID using Chrome DevTools as following:
-![](https://i.imgur.com/p4EoMTn.png).
+Edit your `ZooeyBot.ini` file and set to true the configuration parameter `Active` under the `SlaveMode` section. Disable the event and trial battle modes if one of those modes were activated, by setting to false their activation parameter.
+
 
 ### Define the combat behaviour of your slave and main account
 
