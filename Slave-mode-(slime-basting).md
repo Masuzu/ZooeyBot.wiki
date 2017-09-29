@@ -34,6 +34,8 @@ Some preliminary steps: make sure to use any item and buff you would like before
 Your screen layout should look like this before starting Zooey Bot:
 ![](http://i.imgur.com/ubYle1K.png)
 
+Once you made sure that you met the aforementioned steps:
+
 1. **Close all the Chrome DevTools windows**
 2. Run `ZooeyBot.exe`
 3. Select the Chrome window where you run your slave account, press F12 to open the Chrome DevTools window and start the Zooey bot slave extension on this same Chrome window. **Make sure that the Chrome DevTools window does not mask the game screen before starting the extension.**
