@@ -14,7 +14,7 @@ if characters["Korwa"]:HasStatusEffect("123456") then
   ...
 end
 ```
-**Please refer to [this page](https://github.com/Masuzu/ZooeyBot/wiki/Lua-Scripts-(character-specific)) a list of IDs of common status effects.**
+**Please refer to [this page](https://github.com/Masuzu/ZooeyBot/wiki/Lua-Scripts-(status-effect-library)) a list of IDs of common status effects.**
 
 The following paragraphs describe a more advanced feature available with status effect retrieval, with little practical use. Feel free to skip this section.
 
