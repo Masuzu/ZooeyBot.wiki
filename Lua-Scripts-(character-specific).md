@@ -149,7 +149,7 @@ DEF is boosted*
 
 ### [Lecia](https://gbf.wiki/Lecia_(Grand))
 
-![](https://gbf.wiki/images/thumb/a/ad/Lecia_Skyblue_Sunrise_Kimono.png/480px-Lecia_Skyblue_Sunrise_Kimono.png)
+![](https://gbf.wiki/images/thumb/7/7f/Lecia_%28Grand%29_B.png/480px-Lecia_%28Grand%29_B.png)
 
 1181 **Jammed**
 *ATK is greatly boosted as HP is lowered*
