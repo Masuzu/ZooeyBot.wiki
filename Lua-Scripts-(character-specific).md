@@ -21,6 +21,11 @@ Effects are ordered by ID.
 
 1044 **Triple Attack Rate Boosted**
 
+1070 **Wind ATK Boosted**
+
+1073 **Lethal Attack Dodged**
+*Can withstand lethal DMG (Leaves 1 HP)*
+
 1104 **ATK Boosted (Stackable)**
 
 1279 **Critical Hit Rate Boosted**
@@ -29,6 +34,7 @@ Effects are ordered by ID.
 1313 **Mirror Imaged**
 *Next one-to-one attack received will be ineffective (Effect removed on next all-foe all-ally attack)*
 
+1469 **DMG Cap Boosted**
 
 ## Common ailments
 
@@ -36,8 +42,12 @@ Effects are ordered by ID.
 
 1020 **DEF Lowered**
 
+1024 **Wind DEF Lowered**
+
 1032 **Blinded**
 *Attacks have a slight chance to miss*
+
+1106 **Double Attack Rate Lowered**
 
 1111 **Skill Sealed**
 *Can't use skills*
@@ -129,6 +139,29 @@ DEF is boosted*
 6091
 **Coudres**
 *Can't do one-foe attacks*
+
+### [Lecia](https://gbf.wiki/Lecia_(Grand))
+
+![](https://gbf.wiki/images/thumb/a/ad/Lecia_Skyblue_Sunrise_Kimono.png/720px-Lecia_Skyblue_Sunrise_Kimono.png)
+
+1181 **Jammed**
+*ATK is greatly boosted as HP is lowered*
+
+1383 **Bonus Wind DMG**
+*Deals bonus wind DMG for one-foe one-ally attacks*
+
+133201 **Issue Orders**
+*Issuing orders (Order type is determined by the first ally skill used)*
+
+**ATK Orders**
+*Issuing orders (Boost increases with each ally DMG skill used)*
+```
+133211(1)
+133212(2)
+133213(3)
+133214(4)
+133214(5)
+```
 
 ### [Seox](https://gbf.wiki/Seox)
 
