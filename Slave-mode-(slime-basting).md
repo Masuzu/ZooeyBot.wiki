@@ -21,7 +21,7 @@ Edit your `ZooeyBot.ini` file and set to true the configuration parameter `Activ
 
 ### Define the combat behaviour of your slave and main account
 
-By default, both accounts will auto attack to death their foes, which is not very convenient on some stages such as the slime one (H2-1). You can define the combat behaviour of the main account by providing a path to the Lua script to use (configuration file parameter `MainAccountLuaScript`) and of the slave account by updating the configuration parameter `SlaveAccountLuaScript`. Note that all the paths are relative to the location of the `ZooeyBot.exe` executable file.
+By default, both accounts will auto attack to death their foes, which is not very convenient on some stages such as the slime one (H3-1). You can define the combat behaviour of the main account by providing a path to the Lua script to use (configuration file parameter `MainAccountLuaScript`) and of the slave account by updating the configuration parameter `SlaveAccountLuaScript`. Note that all the paths are relative to the location of the `ZooeyBot.exe` executable file.
 
 An example for slime blasting with two sword masters is provided as an example in `Scripts/slime_blasting_sword_master.lua`. This script simply tells your main character (assuming it is a sword master) to use his first skill and end the current turn.
 
