@@ -34,7 +34,7 @@ Some preliminary steps: make sure to use any item and buff you would like before
 Your screen layout should look like this before starting Zooey Bot:
 ![](http://i.imgur.com/ubYle1K.png)
 
-Once you made sure that you met the aforementioned steps:
+Once you made sure that you are ready to go AFK and let Zooey slime/farm for you:
 
 1. **Close all the Chrome DevTools windows**
 2. Run `ZooeyBot.exe`
