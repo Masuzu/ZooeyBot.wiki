@@ -13,6 +13,8 @@ You will find here a list of common effect IDs to help you use [active status ef
 
 1044 **Triple Attack Rate Boosted**
 
+1104 **ATK Boosted (Stackable)**
+
 1279 **Critical Hit Rate Boosted**
 *DMG is slightly boosted for critical hits*
 
@@ -127,10 +129,14 @@ DEF is boosted*
 1028 **Unchallenged**
 *Next damage received will be ineffective*
 
+1044 **Triple Attack Rate Boosted**
+
 1104 **ATK Boosted (Stackable)**
 
 1313 **Mirror Imaged**
 *Next one-to-one attack received will be ineffective (Effect removed on next all-foe all-ally attack)*
+
+1445 **Damage Cap Boosted (Stackable)**
 
 1492 **Hostility Lowered**
 *Less likely to be attacked*
