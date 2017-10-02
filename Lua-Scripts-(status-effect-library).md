@@ -58,9 +58,14 @@ Effects are ordered by ID.
 
 ## Common ailments
 
+1008 ** Poisoned**
+*HP is lowered on every turn*
+
 1010 **ATK Lowered**
 
 1020 **DEF Lowered**
+
+1022 **Water DEF Lowered**
 
 1023 **Earth DEF Lowered**
 
@@ -72,6 +77,15 @@ Effects are ordered by ID.
 1083 **Burned**
 *HP is lowered on every turn*
 
+1101 **Charmed**
+*Attacks are slightly limited*
+
+1102 **Paralyzed**
+*Can't attack*
+
+1103 **Putrefied**
+*HP is lowered on every tur*
+
 1106 **Double Attack Rate Lowered**
 
 1107 **Triple Attack Rate Lowered**
@@ -79,6 +93,8 @@ Effects are ordered by ID.
 1111 **Skill Sealed**
 *Can't use skills*
 Note: character/enemy specific ID? To be confirmed
+
+1122 **Fire ATK Lowered**
 
 1263 **Asleep**
 *Can't attack and takes big DMG (Ends upon taking DMG)*
