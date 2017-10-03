@@ -58,7 +58,7 @@ Effects are ordered by ID.
 
 ## Common ailments
 
-1008 ** Poisoned**
+1008 **Poisoned**
 *HP is lowered on every turn*
 
 1010 **ATK Lowered**
