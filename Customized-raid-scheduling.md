@@ -32,6 +32,9 @@ SetPreferredSummons("Kaguya,White Rabbit,Bahamut_1")
 --[[For the following raids, Zooey will try and use the previously defined preferred summons]]
 ...
 ```
+
+You will find [here](https://github.com/Masuzu/ZooeyBot/blob/master/scheduling.lua) an example of scheduling script to clear all the Hard and Very Hard versions of the Magna raids.
+
 More information about the preferred summon list syntax can be found [here](https://github.com/Masuzu/ZooeyBot/wiki/Summon-selection).
 
 ## Remarks
