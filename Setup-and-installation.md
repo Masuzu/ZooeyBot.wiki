@@ -11,6 +11,8 @@ The list may seem a bit long but you only have to do it once!
 
 After making sure that you satisfied the prerequisites, you will need to register a new account on the [download website](https://poker-bot.azurewebsites.net/ZooeyBot/en/Home). This will grant you access to the [Zooey Bot management page](https://poker-bot.azurewebsites.net/ZooeyBot/en/Manage), where you can get a new licence as well as the download link. Use the serial number generator provided on that same page (direct download [here](https://poker-bot.azurewebsites.net/en/Account/GBFPokerBotSerialNumberGenerator)) to obtain a serial number for your computer.
 
+*Please note that using a full-screen Chrome window is not supported.*
+
 **Extract** the downloaded file and proceed as described below.
 
 
@@ -48,3 +50,6 @@ When you run `ZooeyBot.exe` for the first time, you will be asked to download yo
 Zooey will start with the [Basic mode](https://github.com/Masuzu/ZooeyBot/wiki/Basic-mode---story-quests,-free-quests-and-special-quests-automated-farming).
 
 The messages displayed in the console should guide you through the rest of the setup. Make sure that your Chrome DevTools console does not cover the game screen: here is an example of a [good screen layout](https://i.imgur.com/t0OXw6c.png).
+
+If you run into registration message errors (you should not even with the trial version!), look for a file named `serial_number.txt` located in the same folder as `ZooeyBot.exe`. This file is created as soon as you start Zooey Bot. The contents of this file has to match the one on [this page](https://poker-bot.azurewebsites.net/en/Manage/ChangeSerialNumber) and you will be fine to go!
+**You never have to modify the contents of your `key.txt` file unless you update your password.**
