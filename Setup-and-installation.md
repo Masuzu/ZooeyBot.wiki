@@ -44,7 +44,8 @@ Set your [Graphics Settings](http://game.granbluefantasy.jp/#setting/graphics) a
 
 This step is especially important for Zooey not to get stuck when farming quests with skippable scenes.
 
-If you have a low screen resolution, you are also advised to hide the chat button so that it does not hide other buttons, as follows: ![](https://i.imgur.com/nOECRUH.png)
+If you have a low screen resolution, you are also advised to hide the chat button so that it does not hide other buttons, as follows:
+![](https://i.imgur.com/nOECRUH.png)
 
 ## First run
 
