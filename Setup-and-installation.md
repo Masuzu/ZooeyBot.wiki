@@ -51,5 +51,5 @@ Zooey will start with the [Basic mode](https://github.com/Masuzu/ZooeyBot/wiki/B
 
 The messages displayed in the console should guide you through the rest of the setup. Make sure that your Chrome DevTools console does not cover the game screen: here is an example of a [good screen layout](https://i.imgur.com/t0OXw6c.png).
 
-If you run into registration message errors (you should not even with the trial version!), look for a file named `serial_number.txt` located in the same folder as `ZooeyBot.exe`. This file is created as soon as you start Zooey Bot. The contents of this file has to match the one on [this page](https://poker-bot.azurewebsites.net/en/Manage/ChangeSerialNumber) and you will be fine to go!
+If you run into registration error messages (you should not even with the trial version!), look for a file named `serial_number.txt` located in the same folder as `ZooeyBot.exe`. This file is created as soon as you start Zooey Bot. The contents of this file has to match the one on [this page](https://poker-bot.azurewebsites.net/en/Manage/ChangeSerialNumber) and you will be fine to go!
 **You never have to modify the contents of your `key.txt` file unless you update your password.**
