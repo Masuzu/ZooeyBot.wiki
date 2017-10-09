@@ -44,6 +44,8 @@ Set your [Graphics Settings](http://game.granbluefantasy.jp/#setting/graphics) a
 
 This step is especially important for Zooey not to get stuck when farming quests with skippable scenes.
 
+If you have a low screen resolution, you are also advised to hide the chat button so that it does not hide other buttons, as follows: ![](https://i.imgur.com/nOECRUH.png)
+
 ## First run
 
 When you run `ZooeyBot.exe` for the first time, you will be asked to download your `key.txt` file. You can also get a direct download link to your key file [here](https://poker-bot.azurewebsites.net/en/Manage/DownloadKey). Please note that to download your key file, you will need to be [logged in](https://poker-bot.azurewebsites.net/en/Account/Login).
