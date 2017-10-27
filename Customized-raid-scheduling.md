@@ -33,6 +33,14 @@ SetPreferredSummons("Kaguya,White Rabbit,Bahamut_1")
 ...
 ```
 
+You can select a preferred party using the commands `SetPreferredPartyGroup` and `SetPreferredPartyDeck`. Please refer to the [party selection](https://github.com/Masuzu/ZooeyBot/wiki/Party-selection) page for more details.
+
+For some events such as _Rise of the Beasts_, you will need to navigate to the event page URL before hosting a raid. You can do so using the command `SetEventPageUrl`. For instance, you would use the following snippet of Lua code to host _Baihu showdown_:
+```
+SetEventPageUrl("http://game.granbluefantasy.jp/#event/advent017")
+RepeatQuest("http://game.granbluefantasy.jp/#quest/supporter/711141/1", 20, 8)
+```
+
 You will find [here](https://github.com/Masuzu/ZooeyBot/blob/master/scheduling.lua) an example of scheduling script to clear all the Hard and Very Hard versions of the Magna raids.
 
 More information about the preferred summon list syntax can be found [here](https://github.com/Masuzu/ZooeyBot/wiki/Summon-selection).
