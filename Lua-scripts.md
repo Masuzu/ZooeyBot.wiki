@@ -3,6 +3,7 @@
 You can overwrite the behaviour of Zooey during battles using your own Lua scripts. You can find plenty of Lua tutorials online but all you will need most of the time is conditions using the standard `if then else end` pattern which exists in several other languages.
 
 Reminder: as already stated in the installation guide, please make sure to encode your file in UTF8, which you can do as follows with [Notepad++](https://notepad-plus-plus.org/) for instance:
+
 ![](https://i.imgur.com/qasr2Zd.png)
 
 ## Demo
