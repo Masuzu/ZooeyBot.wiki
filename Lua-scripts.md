@@ -123,6 +123,8 @@ If no response is received after `MaxResponseTime` (when you try to use the poti
 During Guild War events, you can also use clarity herbs on party members with the following syntax: `UseClarityHerbOnPartyMember(X)` where `X` is an integer number between 1 and 4 included.
 ![](http://game-a1.granbluefantasy.jp/assets_en/img_mid/sp/assets/item/event/temporary/s/2.jpg)
 
+Last but not least, you can use Support potions (Guild War blue potions, limited to at most 4 per raid) with the following syntax: `UseSupportPotion()`
+
 ## Custom user variables
 
 You can define variables for your own use whose lifetime will span the whole duration of the current battle. This means that if you define the variable `X` on the first turn of the battle, the variable `X` and any update of this variable which you would have applied in the meantime will persist during the next turns.
