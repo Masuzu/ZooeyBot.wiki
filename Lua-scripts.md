@@ -120,6 +120,8 @@ You can also use 1 blue potion with the following syntax: `UseBluePotion()`. Ple
 
 If no response is received after `MaxResponseTime` (when you try to use the potion on a character with full HP for instance), Zooey will automatically close the popup box which is displayed.
 
+### Unite and Fight
+
 During Guild War events, you can also use clarity herbs on party members with the following syntax: `UseClarityHerbOnPartyMember(X)` where `X` is an integer number between 1 and 4 included.
 ![](http://game-a1.granbluefantasy.jp/assets_en/img_mid/sp/assets/item/event/temporary/s/2.jpg)
 
