@@ -25,11 +25,17 @@ Effects are ordered by ID.
 1019_0_X **X% damage cut**
 *For instance, 1019_0_100 is the ID of the buff effect 100% DMG Cut*.
 
+1019_1_X **X% cut to fire DMG**
+*For instance, 1019_1_60 is the ID of the buff effect 60% cut to fire DMG*.
+
 1019_2_X **X% cut to water DMG**
 *For instance, 1019_2_60 is the ID of the buff effect 60% cut to water DMG*.
 
 1019_3_X **X% cut to earth DMG**
 *For instance, 1019_3_60 is the ID of the buff effect 60% cut to earth DMG*.
+
+1019_4_X **X% cut to wind DMG**
+*For instance, 1019_4_60 is the ID of the buff effect 60% cut to wind DMG*.
 
 1027 **Gravity**
 *Special attack max charge turn is extended*
@@ -38,6 +44,8 @@ Effects are ordered by ID.
 *Next damage received will be ineffective*
 
 1044 **Triple Attack Rate Boosted**
+
+1067 **Fire ATK Boosted**
 
 1068 **Water ATK Boosted**
 
