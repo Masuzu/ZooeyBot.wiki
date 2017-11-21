@@ -22,16 +22,24 @@ Effects are ordered by ID.
 
 1019 **DEF Boosted**
 
+1019_0_X **X% damage cut**
+*For instance, 1019_0_100 is the ID of the buff effect 100% DMG Cut*.
+
 1019_2_X **X% cut to water DMG**
 *For instance, 1019_2_60 is the ID of the buff effect 60% cut to water DMG*.
 
 1019_3_X **X% cut to earth DMG**
 *For instance, 1019_3_60 is the ID of the buff effect 60% cut to earth DMG*.
 
+1027 **Gravity**
+*Special attack max charge turn is extended*
+
 1028 **Unchallenged**
 *Next damage received will be ineffective*
 
 1044 **Triple Attack Rate Boosted**
+
+1068 **Water ATK Boosted**
 
 1069 **Earth ATK Boosted**
 
@@ -40,7 +48,10 @@ Effects are ordered by ID.
 1073 **Lethal Attack Dodged**
 *Can withstand lethal DMG (Leaves 1 HP)*
 
+1075 **Substituted**
+
 1104 **ATK Boosted (Stackable)**
+*Receives foe attack in place of an ally (Excludes all-foe all-ally attacks)*
 
 1158 **Healing Boosted**
 *Heal skill's healing amount is boosted (Stackable)*
@@ -53,6 +64,9 @@ Effects are ordered by ID.
 
 1313 **Mirror Imaged**
 *Next one-to-one attack received will be ineffective (Effect removed on next all-foe all-ally attack)*
+
+1541 **Counters on Dodge**
+*Dodge and counter one-ally attacks*
 
 1469 **DMG Cap Boosted**
 
