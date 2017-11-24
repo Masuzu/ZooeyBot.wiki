@@ -6,7 +6,9 @@ This mode is used to automate the grinding of event raids requiring a certain nu
 
 ### General configuration
 
-This mode is activated when you set the parameter `TreasureEventMode.Enabled` to true. With this mode, Zooey can farm any quest requiring items to be hosted as long as you have the URL of the event page. For now, only the *very hard* and *extreme* versions of the events are supported, which you choose by setting the parameter `TreasureEventMode.Difficulty` accordingly. Please see below for the special case of Unite and Fight Nightmare modes.
+This mode is activated when you set the parameter `TreasureEventMode.Enabled` to true. With this mode, Zooey can farm any quest requiring items to be hosted as long as you have the URL of the event page. For now, the *very hard* and *extreme* versions of the events are supported, which you choose by setting the parameter `TreasureEventMode.Difficulty` accordingly. Xeno raids can also be hosted by setting the `Difficulty` parameter to `xeno-raid` and the URL of the event page to `http://game.granbluefantasy.jp/#quest/extra/event/XXXX`, where XXXX has to be replaced by the ID obtained when you navigate to the "special" tab of the Xeno event page.
+
+Please see below for the special case of Unite and Fight Nightmare modes.
 
 ### Digression about Guild Wars Nightmare mode
 
