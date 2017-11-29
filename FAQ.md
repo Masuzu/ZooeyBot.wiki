@@ -20,7 +20,7 @@
 
 [Zooey is stuck on the side scrolling scene!](https://github.com/Masuzu/ZooeyBot/wiki/FAQ#zooey-is-stuck-on-the-side-scrolling-scene)
 
-[Zooey keeps reloading the same page over and over!]
+[Zooey keeps reloading the same page over and over!](https://github.com/Masuzu/ZooeyBot/wiki/FAQ#zooey-keeps-reloading-the-same-page-over-and-over)
 
 [I do not want Zooey to skip animations!](https://github.com/Masuzu/ZooeyBot/wiki/FAQ#i-do-not-want-zooey-to-skip-animations)
 
