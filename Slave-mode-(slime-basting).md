@@ -18,7 +18,7 @@ The slave mode feature requires you to use two different accounts: one "slave" a
 
 Besides, the **zooey-bot-slave-extension** has to be installed too. Please refer to [this documentation section](https://github.com/Masuzu/ZooeyBot/wiki/Setup-and-installation#installing-the-zooey-bot-chrome-extension) for details.
 
-Edit your `ZooeyBot.ini` file and set to true the configuration parameter `Active` under the `SlaveMode` section. Disable the event and trial battle modes if one of those modes were activated, by setting to false their activation parameter.
+Edit your `ZooeyBot.ini` file and set to true the configuration parameter `Active` under the `SlaveMode` section. Disable the event and trial battle modes if one of those modes was activated, by setting to false their activation parameter.
 
 
 ### Define the combat behaviour of your slave and main account
