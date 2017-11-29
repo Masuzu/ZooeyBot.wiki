@@ -20,6 +20,8 @@
 
 [Zooey is stuck on the side scrolling scene!](https://github.com/Masuzu/ZooeyBot/wiki/FAQ#zooey-is-stuck-on-the-side-scrolling-scene)
 
+[Zooey keeps reloading the same page over and over!]
+
 [I do not want Zooey to skip animations!](https://github.com/Masuzu/ZooeyBot/wiki/FAQ#i-do-not-want-zooey-to-skip-animations)
 
 [How to make Zooey use skills and summons during combat?](https://github.com/Masuzu/ZooeyBot/wiki/FAQ#how-to-make-zooey-use-skills-and-summons-during-combat)
@@ -92,6 +94,10 @@ Simply clear the quest one then add it to your favourite quests. Zooey can eithe
 
 Set your [Gameplay Settings](http://game.granbluefantasy.jp/#setting/game) as following:
 ![](https://poker-bot.azurewebsites.net/Content/Requirements/GameplaySettings.png)
+
+## Zooey keeps reloading the same page over and over!
+
+Please refer to [this issue](https://github.com/Masuzu/ZooeyBot/issues/421) and the solution proposed in the end (modification of the Chrome search bar autocompletion settings).
 
 ## I do not want Zooey to skip animations!
 
