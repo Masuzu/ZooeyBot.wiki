@@ -39,7 +39,7 @@ You can select a preferred party using the commands `SetPreferredPartyGroup` and
 
 ## Hosting event quests
 
-For some events such as _Rise of the Beasts_, you will need to navigate to the event page URL before hosting a raid. You can do so using the command `SetEventPageUrl`. For instance, you would use the following snippet of Lua code to host _Baihu showdown_:
+For some events such as _Rise of the Beasts_, you will need to navigate to the event page URL before hosting a raid. You can do so using the command `SetEventPageUrl`. For instance, you would use the following snippet of Lua code to host _Baihu showdown_ and clear the Titan raid which appears after clearing 8 _Baihu showdowns_:
 ```
 SetEventPageUrl("http://game.granbluefantasy.jp/#event/advent017")
 for i=1,3 do --[[Clear 3 Titan raids]
