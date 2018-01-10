@@ -6,6 +6,8 @@ To use this mode, open with a text editor the configuration file `ZooeyBot.ini` 
 
 Launch `Zooey.exe` and start the Chrome extension as with the default mode, then navigate to the quest menu. Zooey will take over at this very moment and go through the raid scheduling that you defined.
 
+## Syntax
+
 For instance, say you would like to repeat twice Tiamat Showdown costing 15 AP (the URL of the summon selection page for this raid is `http://game.granbluefantasy.jp/#quest/supporter/300041/1`) followed by 3 Adversa Showdowns (URL `http://game.granbluefantasy.jp/#quest/supporter/300211/1`) costing 10 AP.
 
 To do so, your `scheduling.lua` script would be:
@@ -34,6 +36,8 @@ SetPreferredSummons("Kaguya,White Rabbit,Bahamut_1")
 ```
 
 You can select a preferred party using the commands `SetPreferredPartyGroup` and `SetPreferredPartyDeck`. Please refer to the [party selection](https://github.com/Masuzu/ZooeyBot/wiki/Party-selection) page for more details.
+
+## Hosting event quests
 
 For some events such as _Rise of the Beasts_, you will need to navigate to the event page URL before hosting a raid. You can do so using the command `SetEventPageUrl`. For instance, you would use the following snippet of Lua code to host _Baihu showdown_:
 ```
