@@ -168,3 +168,5 @@ Check that you enabled Viramate shorcuts too beforehand:
 ## Important final remark
 
 Make sure to configure the delay between skill uses properly not to get any "Failed to parse ability results" warning messages when you use custom Lua scripts, or else status effect updates will be missed, among other things, resulting in unexpected behaviour. Use the `WithWaitTime` and `Wait` methods for skills with a long cast time and/or increase the value of the configuration parameter `MinWaitTimeInMsAfterAbility` under the `Combat` section of your `ZooeyBot.ini` configuration file.
+
+Last but not least, boss mode changes, when they enter the overdrive or break state for instance, can also cause a significant delay.
