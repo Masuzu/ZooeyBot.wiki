@@ -55,7 +55,11 @@ While your support summons are known for sure when you select your party, the fr
 You can also customize the waiting time after using an ability with the following syntax: `characters["Orchid"]:WithWaitTime(<wait_time_in_milliseconds>):UseSkill(<skill_index>)`
 Otherwise, Zooey will wait by default for `MinWaitTimeInMsAfterAbility` after using any ability.
 
-To use a skill targetting a party member, use the following syntax: `character_2:OnPartyMember(3):UseSkill(2)`. This will order the character at position 2 to use his second skill on the party member at position 3. Please note that only skills with a single party member target are supported for now.
+To use a skill targeting a party member, use the following syntax: `character_2:OnPartyMember(3):UseSkill(2)`. This will order the character at position 2 to use his second skill on the party member at position 3. Please note that only skills with a single party member target are supported for now.
+
+To use the special Nighthound Tactical relocation skill, use the following syntax: `character_1:OnPartyMembers2(3, 5):UseSkill(2)`, assuming that you assigned the Tactical relocation skill to the second ability slot of your main character. Please note that this feature is untested for uses other than the Nighthound Tactical relocation skill.
+
+![](https://gbf.wiki/images/thumb/3/3c/Ability_Switch.png/65px-Ability_Switch.png) 
 
 You can also combine custom waiting time and party member targetting as follows:
 `character_2:WithWaitTime(<wait_time_in_milliseconds>):OnPartyMember(3):UseSkill(2)` or `character_2:OnPartyMember(3):WithWaitTime(<wait_time_in_milliseconds>):UseSkill(2)`.
@@ -160,3 +164,7 @@ Should you use Viramate hotkeys, make sure to set the parameter `UseViramate` to
 
 Check that you enabled Viramate shorcuts too beforehand:
 ![](https://camo.githubusercontent.com/c49220b1cd031d24dc49019a4a08d7e05d6585f6/68747470733a2f2f692e696d6775722e636f6d2f4b4f74563335412e706e67)
+
+## Important final remark
+
+Make sure to configure the delay between skill uses properly not to get any "Failed to parse ability results" warning messages when you use custom Lua scripts, or else status effect updates will be missed, among other things, resulting in unexpected behaviour. Use the `WithWaitTime` and `Wait` methods for skills with a long cast time and/or increase the value of the configuration parameter `MinWaitTimeInMsAfterAbility` under the `Combat` section of your `ZooeyBot.ini` configuration file.
