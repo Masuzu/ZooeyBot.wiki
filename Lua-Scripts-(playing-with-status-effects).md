@@ -6,7 +6,9 @@ This page describes how you can retrieve the status effects of characters and en
 
 # Obtaining status effect IDs
 
-Status effect IDs are required to be taken into account in your Lua scripts, as detailed in the following section. To retrieve them conveniently, activate the _Listener_ mode by setting `Listener.Enable` to true in the `ZooeyBot.ini` configuration file. With this mode, Zooey will not perform any action and let you play manually. By clicking on the list of status effects of party members or enemies, as shown [here](https://i.imgur.com/bdneWen.png), the list of buffs and debuffs of the selected character or enemy will be displayed in the console, as well as their ID. A summary file named `status_effects.txt` located in the same folder as `ZooeyBot.exe` will also log the captured status effects.
+Status effect IDs are required to be taken into account in your Lua scripts, as detailed in the following section. To retrieve them conveniently, activate the _Listener_ mode by setting `Listener.Enable` to true in the `ZooeyBot.ini` configuration file. With this mode, Zooey will not perform any action and let you play manually. After enabling this mode and starting `ZooeyBot.exe`, start the Zooey Bot extension.
+
+By clicking on the list of status effects of party members or enemies, as shown [here](https://i.imgur.com/bdneWen.png), the list of buffs and debuffs of the selected character or enemy will be displayed in the console, as well as their ID. A summary file named `status_effects.txt` located in the same folder as `ZooeyBot.exe` will also log the captured status effects.
 
 # Active status effects
 
