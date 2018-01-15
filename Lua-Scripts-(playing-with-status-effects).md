@@ -10,6 +10,8 @@ Status effect IDs are required to be taken into account in your Lua scripts, as 
 
 By clicking on the list of status effects of party members or enemies, as shown [here](https://i.imgur.com/bdneWen.png), the list of buffs and debuffs of the selected character or enemy will be displayed in the console, as well as their ID. A summary file named `status_effects.txt` located in the same folder as `ZooeyBot.exe` will also log the captured status effects.
 
+![](https://i.imgur.com/h6Et3z7.png)
+
 # Active status effects
 
 It is also possible to access the current list of active buffs and debuffs for each party member. Note that this list is only updated at the beginning of each turn. For instance, if you cast a party buff during turn `X`, the Lua script won't list this party buff during the turn `X`. However, if the buff lasts for more than one turn, then it will be available in the Lua script at turn `X+1`.
