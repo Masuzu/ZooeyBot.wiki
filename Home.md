@@ -25,7 +25,7 @@ Zooey Bot does not store any personal information about the user account.
 
 [Event mode - Dimensionial Halo, events and showdowns automated farming](https://github.com/Masuzu/ZooeyBot/wiki/Event-mode)
 
-[Treasure Raid Event mode (Guild-Wars-and-others)](https://github.com/Masuzu/ZooeyBot/wiki/Treasure-Raid-Event-mode-(Guild-Wars-and-others))
+[Treasure Raid Event mode (Guild Wars and others)](https://github.com/Masuzu/ZooeyBot/wiki/Treasure-Raid-Event-mode-(Guild-Wars-and-others))
 
 [Solo co-op mode (solo slime-blasting)](https://github.com/Masuzu/ZooeyBot/wiki/Solo-co-op-mode)
 
