@@ -60,4 +60,4 @@ More information about the preferred summon list syntax can be found [here](http
 
 Event quests requiring a certain number of items to  be hosted are not supported by this mode.
 
-After finishing scheduling a list of raids, you can have Zooey play the same sound notification as the one which is played when the captcha screen appears, by setting the configuration parameter `PlaySoundNotificationAfterSchedulin` under the `CustomizedScheduling` section to `true`.
+After finishing scheduling a list of raids, you can have Zooey play the same sound notification as the one which is played when the captcha screen appears, by setting the configuration parameter `PlaySoundNotificationAfterScheduling` under the `CustomizedScheduling` section to `true`.
