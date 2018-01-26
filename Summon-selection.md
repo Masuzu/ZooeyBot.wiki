@@ -13,3 +13,5 @@ The syntax is `(summon name)_(bless rank)`.
 
 Make sure to set the parameter `RerollSummonWhenNoPreferredSummonWasFound` to true to force summon rerolling.
 To force summon rerolling for the nightmare mode, set the parameter `RerollSummonWhenNoPreferredSummonWasFoundForNightmareMode` to true.
+
+You can have the same summon appear multiple times but with different bless ranks, such as `Bahamut_2,Hades_1,Bahamut_1` for instance. If no *final limit break* Bahamut is available, then *maximum limit break* Hades will be chosen. If no *final limit break* Bahamut and no *maximum limit break* Hades are available, then any *maximum limit break* Bahamut will be chosen, if possible.
