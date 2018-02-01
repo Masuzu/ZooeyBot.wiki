@@ -20,6 +20,8 @@
 
 [Zooey is stuck on the side scrolling scene!](https://github.com/Masuzu/ZooeyBot/wiki/FAQ#zooey-is-stuck-on-the-side-scrolling-scene)
 
+[Zooey is stuck on the side scrolling scene! (Viramate user)](https://github.com/Masuzu/ZooeyBot/wiki/FAQ#zooey-is-stuck-on-the-side-scrolling-scene-viramate-user)
+
 [Zooey keeps reloading the same page over and over!](https://github.com/Masuzu/ZooeyBot/wiki/FAQ#zooey-keeps-reloading-the-same-page-over-and-over)
 
 [I do not want Zooey to skip animations!](https://github.com/Masuzu/ZooeyBot/wiki/FAQ#i-do-not-want-zooey-to-skip-animations)
@@ -98,7 +100,7 @@ Set your [Gameplay Settings](http://game.granbluefantasy.jp/#setting/game) as fo
 
 ## Zooey is stuck on the side scrolling scene! (Viramate user)
 
-Please refer to the answers given on this [issue tracker](https://github.com/Masuzu/ZooeyBot/issues/509).
+Please refer to the answers given on this [issue](https://github.com/Masuzu/ZooeyBot/issues/509).
 
 ## Zooey keeps reloading the same page over and over!
 
