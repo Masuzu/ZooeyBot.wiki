@@ -95,6 +95,11 @@ Simply clear the quest one then add it to your favourite quests. Zooey can eithe
 Set your [Gameplay Settings](http://game.granbluefantasy.jp/#setting/game) as following:
 ![](https://poker-bot.azurewebsites.net/Content/Requirements/GameplaySettings.png)
 
+
+## Zooey is stuck on the side scrolling scene! (Viramate user)
+
+Please refer to the answers given on this [issue tracker](https://github.com/Masuzu/ZooeyBot/issues/509).
+
 ## Zooey keeps reloading the same page over and over!
 
 Please refer to [this issue](https://github.com/Masuzu/ZooeyBot/issues/421) and the solution proposed in the end (modification of the Chrome search bar autocompletion settings).
@@ -128,10 +133,6 @@ Make sure that you set to true to configuration parameter `UseViramate` in the `
 
 Please make sure that you enabled skill and summon shortcuts in the Viramate options as shown below:
 ![](https://i.imgur.com/KOtV35A.png)
-
-## Zooey is stuck in quests that has a side scrolling stage (Viramate user)
-
-Please refer to the answers given on this ![issue tracker](https://github.com/Masuzu/ZooeyBot/issues/509).
 
 ## Zooey is starting not to respond after an hour
 
