@@ -129,6 +129,10 @@ Make sure that you set to true to configuration parameter `UseViramate` in the `
 Please make sure that you enabled skill and summon shortcuts in the Viramate options as shown below:
 ![](https://i.imgur.com/KOtV35A.png)
 
+## Zooey is stuck in quests that has a side scrolling stage (Viramate user)
+
+Please refer to the answers given on this ![issue tracker](https://github.com/Masuzu/ZooeyBot/issues/509).
+
 ## Zooey is starting not to respond after an hour
 
 Make that your Chrome DevTools window looks like this:
