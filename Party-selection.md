@@ -14,6 +14,8 @@ The *PartyDeck* parameters refer to the 6 party decks as seen below:
 
 You can set these parameters to 0 to have them ignored and select the current party deck and/or party group.
 
+## Programmatic party selection
+
 You can also select programmatically a party based on the selected support summon. To do so, edit the Lua script referenced by the configuration parameter `PartySelectionScript` under the `PartySelection` section (by default `party_selection.lua`).
 In this script, the string variable `selected_summon` (_case-sensitive_) contains the name of the selected support summon (for instance, `Kaguya`, 'kaguya` - the name does not include the bless rank of the summon). The user is responsible to convert the string accordingly if the English language setting is used, due to the possible presence of capital letters.
 The commands `SetPreferredPartyGroup` and `SetPreferredPartyDeck` will override the values defined by the parameters `PartyGroup` and `PartyDeck`.
