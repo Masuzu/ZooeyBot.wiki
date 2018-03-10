@@ -51,13 +51,9 @@ Please pay especially attention to this initialization step:
 
 It may look a bit long at first but once you get the hang of it, it will be a breeze.
 
-### Other optimizations for slime blasting
-
-In order to gain some precious seconds between each slime, and clear even more per minute, you can:
-- set the parameter `DoNotWaitForServerResponse` to true
-- decrease the parameter `MinWaitTimeInMsAfterAbility` to reduce the delay after using a skill
-
 ### Other important remarks
 
 Please make sure to _allow in incognito_ only the Zooey Bot Slave extension, not both of them:
 ![](https://i.imgur.com/nj3pU0e.png)
+
+If the slave window is stuck quite often while loading the result page, forcing Zooey to refresh the page, consider increasing the delay after dealing the final blow.
