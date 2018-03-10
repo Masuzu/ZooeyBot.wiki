@@ -51,7 +51,7 @@ Please pay especially attention to this initialization step:
 
 It may look a bit long at first but once you get the hang of it, it will be a breeze.
 
-### Other important remarks
+### Other remarks
 
 Please make sure to _allow in incognito_ only the Zooey Bot Slave extension, not both of them:
 ![](https://i.imgur.com/nj3pU0e.png)
