@@ -5,6 +5,7 @@ The list may seem a bit long but you only have to do it once!
 ## Prerequisites
 
 - Chrome browser version of the game: http://game.granbluefantasy.jp
+- Chomium v67.0.3366.0 or a more recent version. Please note that some Chrome versions are [not compatible](https://github.com/Masuzu/ZooeyBot/issues/625). You can download specific Chromium versions [here](https://chromium.woolyss.com/download/). Some older versions may also be compatible. Version 67.0.3366.0 is guaranteed to be compatible.
 - Download and install [Visual C++ Redistributable for Visual Studio 2015](https://www.microsoft.com/en-us/download/details.aspx?id=48145). Make sure to download the 32-bit version (`vc_redist.x86.exe`).
 - Download and install [Microsoft .NET Framework 4.5.2](https://www.microsoft.com/en-us/download/details.aspx?id=42642). Usually it is already installed.
 - Make sure to set your browser zoom to 100% and your Windows scaling to 100% as well ([Windows 7](https://imgur.com/OrxMvL0), [Windows 10](http://www.pcworld.com/article/2953978/displays/use-windows-10s-individual-display-scaling-to-perfect-your-multi-monitor-setup.html)).
