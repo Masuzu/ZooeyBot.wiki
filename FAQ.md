@@ -30,7 +30,7 @@
 
 [My Lua scripts are ignored!](https://github.com/Masuzu/ZooeyBot/wiki/FAQ#my-lua-scripts-are-ignored)
 
-[Zooey can't use skills due to the skill description popup!]()
+[Zooey can't use skills due to the skill description popup!](https://github.com/Masuzu/ZooeyBot/wiki/FAQ#zooey-cant-use-skills-due-to-the-skill-description-popup)
 
 [Zooey is not using skills or summons but my Lua scripts are valid! (Viramate user)](https://github.com/Masuzu/ZooeyBot/wiki/FAQ#zooey-is-not-using-skills-or-summons-but-my-lua-scripts-are-valid-viramate-user)
 
