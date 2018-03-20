@@ -30,6 +30,8 @@
 
 [My Lua scripts are ignored!](https://github.com/Masuzu/ZooeyBot/wiki/FAQ#my-lua-scripts-are-ignored)
 
+[Zooey can't use skills due to the skill description popup!]()
+
 [Zooey is not using skills or summons but my Lua scripts are valid! (Viramate user)](https://github.com/Masuzu/ZooeyBot/wiki/FAQ#zooey-is-not-using-skills-or-summons-but-my-lua-scripts-are-valid-viramate-user)
 
 [Zooey is starting not to respond after an hour](https://github.com/Masuzu/ZooeyBot/wiki/FAQ#zooey-is-starting-not-to-respond-after-an-hour)
@@ -128,6 +130,10 @@ Make sure that you updated the relevant configuration variable:
 If you reference characters by name in your Lua scripts, make sure that you set the language setting `Language` to the value (`en` or `jp`) matching your game. Names are case-sensitive.
 
 Script paths are relative to the location of the `ZooeyBot.exe` executable file.
+
+## Zooey can't use skills due to the skill description popup!
+
+Please toggle off the skill description menu as mentioned [here](https://github.com/Masuzu/ZooeyBot/issues/672).
 
 ## Zooey is not using skills or summons but my Lua scripts are valid! (Viramate user)
 
