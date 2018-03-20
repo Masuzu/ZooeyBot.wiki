@@ -1,5 +1,7 @@
 # Frequently Asked Questions
 
+Please note that Chrome 65.0.3325 is not compatible anymore. Refer to https://github.com/Masuzu/ZooeyBot/wiki/Setup-and-installation.
+
 [How to stop Zooey?](https://github.com/Masuzu/ZooeyBot/wiki/FAQ#how-to-stop-zooey)
 
 [I get an unregistered user error message!](https://github.com/Masuzu/ZooeyBot/wiki/FAQ#i-get-an-unregistered-user-error-message)
