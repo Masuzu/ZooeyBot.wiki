@@ -15,7 +15,7 @@ Zooey Bot consists in an executable program and a Chrome Extension. Contrary to 
 
 Zooey Bot does not store any personal information about the user account.
 
-# [Download website](https://poker-bot.azurewebsites.net/ZooeyBot/en/Home)
+# [Download website](https://gbtools.azurewebsites.net/ZooeyBot/en/Home)
 
 # Resources
 
