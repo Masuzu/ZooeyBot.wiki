@@ -8,6 +8,8 @@ Please note that Chrome 65.0.3325 is not compatible anymore. Please refer to the
 
 [How can I configure Zooey?](https://github.com/Masuzu/ZooeyBot/wiki/FAQ#how-can-i-configure-zooey)
 
+[No active window with Granblue Fantasy was found!](https://github.com/Masuzu/ZooeyBot/wiki/FAQ#no-active-window-with-grandblue-fantasy-was-found)
+
 [Using non-ANSI characters in the configuration file and Lua scripts cause Zooey to crash!](https://github.com/Masuzu/ZooeyBot/wiki/FAQ#using-non-ansi-characters-in-the-configuration-file-and-lua-scripts-cause-zooey-to-crash)
 
 [I have scaling issues! (Again?!)](https://github.com/Masuzu/ZooeyBot/wiki/FAQ#i-have-scaling-issues-again)
