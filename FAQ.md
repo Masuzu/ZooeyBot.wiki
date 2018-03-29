@@ -67,6 +67,10 @@ All the user-defined configuration parameters of Zooey can be found in the confi
 Please make sure to encode your files using UTF8 as shown below (using Notepad++)
 ![](https://i.imgur.com/LQ9YCZw.png)
 
+## No active window with Grandblue Fantasy was found!
+
+Check that the `language` setting under the `General` section of the configuration file `ZooeyBot.ini` matches the in-game settings you use.
+
 ## I have scaling issues! (Again?!)
 
 Yet another scaling issue... First of all, please make sure that you _religiously_ follow the scaling guidelines from the [prerequisites page](https://github.com/Masuzu/ZooeyBot/wiki/Setup-and-installation#prerequisites).
