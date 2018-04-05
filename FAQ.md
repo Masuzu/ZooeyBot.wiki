@@ -44,7 +44,7 @@ Please note that Chrome 65.0.3325 is not compatible anymore. Please refer to the
 
 [I am getting "No response received after an abnormally long time" messages when using the slime blasting mode!](https://github.com/Masuzu/ZooeyBot/wiki/FAQ#i-am-getting-no-response-received-after-an-abnormally-long-time-messages-when-using-the-slime-blasting-mode)
 
-[Zooey is getting stuck at the summon selection page (low screen resolution scenario)]()
+[Zooey is getting stuck at the summon selection page (low screen resolution scenario)](https://github.com/Masuzu/ZooeyBot/wiki/FAQ#zooey-is-getting-stuck-at-the-summon-selection-page-low-screen-resolution-scenario)
 
 [Paused in debugger]()
 
