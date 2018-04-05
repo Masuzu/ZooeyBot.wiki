@@ -46,7 +46,7 @@ Please note that Chrome 65.0.3325 is not compatible anymore. Please refer to the
 
 [Zooey is getting stuck at the summon selection page (low screen resolution scenario)](https://github.com/Masuzu/ZooeyBot/wiki/FAQ#zooey-is-getting-stuck-at-the-summon-selection-page-low-screen-resolution-scenario)
 
-[Paused in debugger]()
+[Paused in debugger](https://github.com/Masuzu/ZooeyBot/wiki/FAQ#paused-in-debugger)
 
 [Why Viramate or (insert here any other extension name which can be found on the Chrome store) can be easily detected?](https://github.com/Masuzu/ZooeyBot/wiki/FAQ#why-viramate-or-insert-here-any-other-extension-name-which-can-be-found-on-the-chrome-store-can-be-easily-detected)
 
