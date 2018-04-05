@@ -44,6 +44,10 @@ Please note that Chrome 65.0.3325 is not compatible anymore. Please refer to the
 
 [I am getting "No response received after an abnormally long time" messages when using the slime blasting mode!](https://github.com/Masuzu/ZooeyBot/wiki/FAQ#i-am-getting-no-response-received-after-an-abnormally-long-time-messages-when-using-the-slime-blasting-mode)
 
+[Zooey is getting stuck at the summon selection page (low screen resolution scenario)]()
+
+[Paused in debugger]()
+
 [Why Viramate or (insert here any other extension name which can be found on the Chrome store) can be easily detected?](https://github.com/Masuzu/ZooeyBot/wiki/FAQ#why-viramate-or-insert-here-any-other-extension-name-which-can-be-found-on-the-chrome-store-can-be-easily-detected)
 
 [Why tampering with frame per seconds and other similar hacks can be easily detected?](https://github.com/Masuzu/ZooeyBot/wiki/FAQ#why-tampering-with-frame-per-seconds-and-other-similar-hacks-can-be-easily-detected)
@@ -172,6 +176,10 @@ Make sure to:
 ##  Zooey is getting stuck at the summon selection page (low screen resolution scenario)
 
 Please refer to the working solution suggested [here](https://github.com/Masuzu/ZooeyBot/issues/117). Another more convenient option is to toggle to Chrome full screen mode before navigating to the quest menu, as mentioned [here](https://github.com/Masuzu/SarasaBot/issues/101).
+
+## Paused in debugger
+
+Please refer to [this](https://github.com/Masuzu/SarasaBot/issues/138) issue for more details on how to stop receiving this Chrome Devtools error message.
 
 ## Why Viramate or (insert here any other extension name which can be found on the Chrome store) can be easily detected?
 
