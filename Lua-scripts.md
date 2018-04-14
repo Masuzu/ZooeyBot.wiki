@@ -72,6 +72,8 @@ You can enable or disable charge attacks using `EnableChargeAttack()` and `Disab
 
 `Summon(<summon index as an integer number>)`. The summon index should be an integer number between 1 and 6 included. If you try to use a summon while it is on cooldown, the command will be ignored.
 
+You can also check whether the summon at position X is available as follows: `if summon_X_available` (where X is an integer between 1 and 6 included).
+
 ## SlaveMode specific command
 
 As you will notice, Zooey ends each turn by pressing on the attack button. When you "slime blast" with a sword master, you usually just use your main character first skill and do not attack, as just doing so is enough to clear the stage. In order to reproduce the same thing with Zooey, you can use the command `SkipAttack()` to avoid pressing the attack button.
