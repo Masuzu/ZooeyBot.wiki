@@ -109,7 +109,7 @@ Simply clear the quest one then add it to your favourite quests. Zooey can eithe
 ## Zooey is stuck on the side scrolling scene!
 
 Set your [Gameplay Settings](http://game.granbluefantasy.jp/#setting/game) as following:
-![](https://poker-bot.azurewebsites.net/Content/Requirements/GameplaySettings.png)
+![](https://gbtools.azurewebsites.net/Content/Requirements/GameplaySettings.png)
 
 
 ## Zooey is stuck on the side scrolling scene! (Viramate user)
