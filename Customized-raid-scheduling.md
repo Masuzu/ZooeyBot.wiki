@@ -64,7 +64,7 @@ Event quests requiring a certain number of items to  be hosted are not supported
 
 After finishing scheduling a list of raids, you can have Zooey play the same sound notification as the one which is played when the captcha screen appears, by setting the configuration parameter `PlaySoundNotificationAfterScheduling` under the `CustomizedScheduling` section to `true`.
 
-### _Rise of the Beasts_ special command
+### _Rise of the Beasts_ specific commands
 
 You can have Zooey check your Four Symbols Pendants count with the command `Assert4SymbolsPendantsBelow(30000)`, which will play a sound notification whenever your pendants count is greater than or equal to 30000. You can choose to pass as parameter of this command any other strictly positive integer.
 
