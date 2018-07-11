@@ -56,8 +56,30 @@ You will find [here](https://github.com/Masuzu/ZooeyBot/blob/master/scheduling.l
 
 More information about the preferred summon list syntax can be found [here](https://github.com/Masuzu/ZooeyBot/wiki/Summon-selection).
 
-## Remarks
+## Miscellaneous
+
+### Remarks
 
 Event quests requiring a certain number of items to  be hosted are not supported by this mode.
 
 After finishing scheduling a list of raids, you can have Zooey play the same sound notification as the one which is played when the captcha screen appears, by setting the configuration parameter `PlaySoundNotificationAfterScheduling` under the `CustomizedScheduling` section to `true`.
+
+### _Rise of the Beasts_ special command
+
+You can have Zooey check your Four Symbols Pendants count with the command `Assert4SymbolsPendantsBelow(30000)`, which will play a sound notification whenever your pendants count is greater than or equal to 30000. You can choose to pass as parameter of this command any other strictly positive integer.
+
+A possible use of this command is shown below:
+```
+SetPreferredSummons("Tiamat_2,Grimnir_1")
+for i=1,3 do --[[Clear 3 Titan raids]]
+  SetLuaScript("Scripts/baihu.lua")
+  --[[Clear 8 Baihu raids to spawn Titan]]
+  for i=1,8 do --[[Clear 3 Titan raids]]
+    RepeatQuest("http://game.granbluefantasy.jp/#quest/supporter/711141/1", 20, 1)
+    Assert4SymbolsPendantsBelow(30000)
+  end
+  SetLuaScript("Scripts/titan.lua")
+  RepeatQuest("http://game.granbluefantasy.jp/#quest/supporter/711151/1/0/5017", 30, 1)
+  Assert4SymbolsPendantsBelow(30000)
+end
+```
