@@ -73,8 +73,7 @@ A possible use of this command is shown below:
 SetPreferredSummons("Tiamat_2,Grimnir_1")
 for i=1,3 do --[[Clear 3 Titan raids]]
   SetLuaScript("Scripts/baihu.lua")
-  --[[Clear 8 Baihu raids to spawn Titan]]
-  for i=1,8 do --[[Clear 3 Titan raids]]
+  for i=1,8 do --[[Clear 8 Baihu raids to spawn Titan]]
     RepeatQuest("http://game.granbluefantasy.jp/#quest/supporter/711141/1", 20, 1)
     Assert4SymbolsPendantsBelow(30000)
   end
