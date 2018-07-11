@@ -68,7 +68,7 @@ After finishing scheduling a list of raids, you can have Zooey play the same sou
 
 You can have Zooey check your Four Symbols Pendants count with the command `Assert4SymbolsPendantsBelow(30000)`, which will play a sound notification whenever your pendants count is greater than or equal to 30000. You can choose to pass as parameter of this command any strictly positive integer.
 
-A possible use of this command is shown below:
+A possible use of this command is shown below, in which the current pendants count is checked after each raid:
 ```
 SetPreferredSummons("Tiamat_2,Grimnir_1")
 for i=1,3 do --[[Clear 3 Titan raids]]
