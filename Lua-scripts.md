@@ -85,13 +85,15 @@ It is also possible to have the slave account play several turns while the main 
 *main_account.lua*
 ```
 --[[Wait for the slave account to play 2 turns]]
-if slave_account_turn == 3 then:
+if slave_account_turn >= 3 then
   DoSomething(...)
+else
+  SkipAttack
 end
 ```
 *slave_account.lua*
 ```
-if turn == 1 then:
+if turn == 1 then
   DoSomething(...)
 end
 if turn == 2 then:
