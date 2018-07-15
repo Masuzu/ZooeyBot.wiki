@@ -96,9 +96,10 @@ end
 if turn == 1 then
   DoSomething(...)
 end
-if turn == 2 then:
+if turn == 2 then
   DoAnotherThing(...)
 end
+...
 ```
 
 ## Force Zooey to wait before performing the next action
