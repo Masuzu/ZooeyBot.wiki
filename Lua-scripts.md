@@ -80,16 +80,16 @@ As you will notice, Zooey ends each turn by pressing on the attack button. When 
 
 Note that if you use `SkipAttack` at each turn, then your skill won't come off cooldown!
 
-It is also possible to have the slave account play several turns while the main account waits, and the other way around too. To do so, you can access the current turn of the main account in the script of the slave account with the variable `main_account_turn`. Conversely, you can  access the current turn of the slave account in the script of the main account with the variable `slave_account_turn`. For instance:
+It is also possible to have the slave account play several turns while the main account keeps waiting, and the other way around too. To do so, you can access the current turn of the main account in the script of the slave account with the variable `main_account_turn`. Conversely, you can  access the current turn of the slave account in the script of the main account with the variable `slave_account_turn`. For instance:
 
-main_account.lua
+*main_account.lua*
 ```
 --[[Wait for the slave account to play 2 turns]]
 if slave_account_turn == 3 then:
   DoSomething(...)
 end
 ```
-slave_account.lua
+*slave_account.lua*
 ```
 if turn == 1 then:
   DoSomething(...)
