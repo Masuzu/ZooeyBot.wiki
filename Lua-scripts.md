@@ -74,11 +74,30 @@ You can enable or disable charge attacks using `EnableChargeAttack()` and `Disab
 
 You can also check whether the summon at position X is available as follows: `if summon_X_available` (where X is an integer between 1 and 6 included).
 
-## SlaveMode specific command
+## [Slave mode](https://github.com/Masuzu/ZooeyBot/wiki/Slave-mode-(slime-basting)) specific commands
 
 As you will notice, Zooey ends each turn by pressing on the attack button. When you "slime blast" with a sword master, you usually just use your main character first skill and do not attack, as just doing so is enough to clear the stage. In order to reproduce the same thing with Zooey, you can use the command `SkipAttack()` to avoid pressing the attack button.
 
 Note that if you use `SkipAttack` at each turn, then your skill won't come off cooldown!
+
+It is also possible to have the slave account play several turns while the main account waits, and the other way around too. To do so, you can access the current turn of the main account in the script of the slave account with the variable `main_account_turn`. Conversely, you can  access the current turn of the slave account in the script of the main account with the variable `slave_account_turn`. For instance:
+
+main_account.lua
+```
+--[[Wait for the slave account to play 2 turns]]
+if slave_account_turn == 3 then:
+  DoSomething(...)
+end
+```
+slave_account.lua
+```
+if turn == 1 then:
+  DoSomething(...)
+end
+if turn == 2 then:
+  DoAnotherThing(...)
+end
+```
 
 ## Force Zooey to wait before performing the next action
 
