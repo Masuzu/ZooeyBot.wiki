@@ -38,8 +38,6 @@ Please note that Chrome 65.0.3325 is not compatible anymore. Please refer to the
 
 [Zooey is not using skills or summons but my Lua scripts are valid! (Viramate user)](https://github.com/Masuzu/ZooeyBot/wiki/FAQ#zooey-is-not-using-skills-or-summons-but-my-lua-scripts-are-valid-viramate-user)
 
-[Zooey is starting not to respond after an hour](https://github.com/Masuzu/ZooeyBot/wiki/FAQ#zooey-is-starting-not-to-respond-after-an-hour)
-
 [I am getting a lot of "No response received after an abnormally long time" messages](https://github.com/Masuzu/ZooeyBot/wiki/FAQ#i-am-getting-a-lot-of-no-response-received-after-an-abnormally-long-time-messages)
 
 [I am getting "No response received after an abnormally long time" messages when using the slime blasting mode!](https://github.com/Masuzu/ZooeyBot/wiki/FAQ#i-am-getting-no-response-received-after-an-abnormally-long-time-messages-when-using-the-slime-blasting-mode)
@@ -63,6 +61,12 @@ When you use the **slave mode** (aka slime blasting mode), Zooey will stop after
 ## I get an unregistered user error message!
 
 When you run Zooey Bot, a text file `serial_number.txt` will be created in the same folder as the executable file. Please make sure that its contents matches the serial number on your [management page](https://poker-bot.azurewebsites.net/ZooeyBot/en/Manage). If it does not, update your serial number on [this page](https://poker-bot.azurewebsites.net/en/Manage/ChangeSerialNumber).
+
+## Failed to detect the Twitter side menu
+
+During the calibration phase, you may encounter this error: ![https://i.imgur.com/WIaxNhJ.png]()
+
+Simply refresh your page to complete the calibration phase.
 
 ## How can I configure Zooey?
 
@@ -93,6 +97,9 @@ You should get the same value or close to it.
 ## Zooey is stuck during the calibration phase!
 
 First of all, please check your scaling settings ([I have scaling issues! (Again?!)](https://github.com/Masuzu/ZooeyBot/wiki/FAQ#i-have-scaling-issues-again)). The Home button has to be visible on the top left hand corner. You also have to reach the calibration step 3/3 (or 6/6 when using the [Slave mode (slime-blasting)](https://github.com/Masuzu/ZooeyBot/wiki/Slave-mode-(slime-basting))) for Zooey to complete the calibration phase. Whenever you restart Zooey, please make sure to close beforehand the Chrome DevTools window by pressing F12 and to reopen it.
+
+## T
+
 
 ## How can I activate the event mode?
 
@@ -153,12 +160,6 @@ Make sure that you set to true to configuration parameter `UseViramate` in the `
 
 Please make sure that you enabled skill and summon shortcuts in the Viramate options as shown below:
 ![](https://i.imgur.com/KOtV35A.png)
-
-## Zooey is starting not to respond after an hour
-
-Make that your Chrome DevTools window looks like this:
-![](https://i.imgur.com/SQ7gAdQ.png).
-The Network menu *must* be visible and the _Capture screenshots_ option has to be disabled. Zooey will periodically clear the Network request history.
 
 ## I am getting a lot of "No response received after an abnormally long time" messages
 
