@@ -6,6 +6,8 @@ Please note that Chrome 65.0.3325 is not compatible anymore. Please refer to the
 
 [I get an unregistered user error message!](https://github.com/Masuzu/ZooeyBot/wiki/FAQ#i-get-an-unregistered-user-error-message)
 
+[Failed to detect the Twitter side menu](https://github.com/Masuzu/ZooeyBot/wiki/FAQ#failed-to-detect-the-twitter-side-menu)
+
 [How can I configure Zooey?](https://github.com/Masuzu/ZooeyBot/wiki/FAQ#how-can-i-configure-zooey)
 
 [No active window with Granblue Fantasy was found!](https://github.com/Masuzu/ZooeyBot/wiki/FAQ#no-active-window-with-grandblue-fantasy-was-found)
@@ -64,7 +66,7 @@ When you run Zooey Bot, a text file `serial_number.txt` will be created in the s
 
 ## Failed to detect the Twitter side menu
 
-During the calibration phase, you may encounter this error: ![https://i.imgur.com/WIaxNhJ.png]()
+During the calibration phase, you may encounter this error: ![](https://i.imgur.com/WIaxNhJ.png)
 
 Simply refresh your page to complete the calibration phase.
 
@@ -97,9 +99,6 @@ You should get the same value or close to it.
 ## Zooey is stuck during the calibration phase!
 
 First of all, please check your scaling settings ([I have scaling issues! (Again?!)](https://github.com/Masuzu/ZooeyBot/wiki/FAQ#i-have-scaling-issues-again)). The Home button has to be visible on the top left hand corner. You also have to reach the calibration step 3/3 (or 6/6 when using the [Slave mode (slime-blasting)](https://github.com/Masuzu/ZooeyBot/wiki/Slave-mode-(slime-basting))) for Zooey to complete the calibration phase. Whenever you restart Zooey, please make sure to close beforehand the Chrome DevTools window by pressing F12 and to reopen it.
-
-## T
-
 
 ## How can I activate the event mode?
 
