@@ -128,7 +128,7 @@ Please refer to [this issue](https://github.com/Masuzu/ZooeyBot/issues/421) and 
 
 ## I do not want Zooey to skip animations!
 
-Simply edit the configuration file `ZooeyBot.ini` and set the configuration parameter `SkipAnimationsOnLastBattle` to false.
+Simply edit the configuration file `ZooeyBot.ini` and set the configuration parameter `RealodPageOnLastBattle` to false.
 
 ## How to make Zooey use skills and summons during combat?
 
