@@ -39,4 +39,6 @@ Zooey Bot does not store any personal information about the user account.
 
 [Regenerating your Zooey extension ID](https://github.com/Masuzu/ZooeyBot/wiki/Regenerating-your-Zooey-extension-ID)
 
+[Rise of the Four Beasts automated farming](https://github.com/Masuzu/ZooeyBot/wiki/Customized-raid-scheduling#rise-of-the-beasts-specific-commands)
+
 [Frequently Asked Questions](https://github.com/Masuzu/ZooeyBot/wiki/FAQ)
