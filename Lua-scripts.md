@@ -182,6 +182,12 @@ https://github.com/Masuzu/ZooeyBot/issues/213
 - Perform actions based on party member status effects
 https://github.com/Masuzu/ZooeyBot/issues/220
 
+## Requesting backup
+
+**Please note that this feature is experimental and may cause unwanted side effects.**
+
+You can request backup for raids which allow to do so with the command `RequestBackup`.
+
 ## Support for Viramate skill and summon hotkeys
 
 Should you use Viramate hotkeys, make sure to set the parameter `UseViramate` to true in the `ZooeyBot.ini` file.
