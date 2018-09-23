@@ -34,6 +34,7 @@ SetPreferredSummons("Kaguya,White Rabbit,Bahamut_1")
 --[[For the following raids, Zooey will try and use the previously defined preferred summons]]
 ...
 ```
+You can force summon rerolling by setting the configuration parameter `RerollSummonWhenNoPreferredSummonWasFound` under the `Summon` section to `true`.
 
 You can select a preferred party using the commands `SetPreferredPartyGroup` and `SetPreferredPartyDeck`. Please refer to the [party selection](https://github.com/Masuzu/ZooeyBot/wiki/Party-selection) page for more details.
 
