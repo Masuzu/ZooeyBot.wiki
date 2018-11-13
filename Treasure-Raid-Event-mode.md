@@ -37,4 +37,4 @@ Please note that the `NightmareModeUrl` parameter of the `EventMode` section is 
 
 This new mode was introduced in November 2018. Set the parameter `TreasureEventUrl` to the URL of the summon selection page for the difficulty you would like to automate. For instance, http://game.granbluefantasy.jp/#event/sequenceraid001/supporter/1400103 is the URL of the Extreme+ mode of the November 2018 Proving Grounds event.
 
-Set the difficulty to `proving-grounds` and follow the normal procedure: start Zooey Bot, start the extension then navigate to the Quest page. Zooey will take over from the moment the Quest page is loaded.
+Set the `difficulty` parameter to `proving-grounds` and follow the normal procedure: start Zooey Bot, start the extension then navigate to the Quest page. Zooey will take over from the moment the Quest page is loaded.
