@@ -41,4 +41,6 @@ Zooey Bot does not store any personal information about the user account.
 
 [Rise of the Beasts automated farming](https://github.com/Masuzu/ZooeyBot/wiki/Customized-raid-scheduling#rise-of-the-beasts-specific-commands)
 
+[Proving Grounds](https://github.com/Masuzu/ZooeyBot/wiki/Treasure-Raid-Event-mode#proving-grounds)
+
 [Frequently Asked Questions](https://github.com/Masuzu/ZooeyBot/wiki/FAQ)
