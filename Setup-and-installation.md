@@ -15,7 +15,7 @@ After making sure that you satisfied the prerequisites, you will need to registe
 
 *Please note that using a full-screen Chrome window is not supported.*
 
-**Extract** the downloaded file and proceed as described below.
+Download the _Zooey Bot ZIP archive_ from the [ZooeyBot management page](https://gbtools.azurewebsites.net/ZooeyBot/en/Manage), **extract** the downloaded file and proceed as described below.
 
 
 ## Installing the Zooey Bot Chrome Extension
