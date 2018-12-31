@@ -57,3 +57,5 @@ Please make sure to _allow in incognito_ only the Zooey Bot Slave extension, not
 ![](https://i.imgur.com/nj3pU0e.png)
 
 If the slave window is stuck quite often while loading the result page, forcing Zooey to refresh the page, consider increasing the delay after dealing the final blow.
+
+If you run into page reloads with `Abnormal wait time, refreshing the page` messages too often, consider this [issue](https://github.com/Masuzu/ZooeyBot/issues/996).
