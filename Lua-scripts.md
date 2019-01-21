@@ -46,7 +46,7 @@ The current battle/stage index can be accessed via the variable `battle`: you ca
 
 The current turn of the current battle can be retrieved via the variable `turn`. It is an integer starting from 1 and which will be incremented at each turn, or reset when the stage changes or when the battle ends.
 
-While your support summons are known for sure when you select your party, the friend summon which is selected before starting each battle may not be fixed. You can use the variable `friend_summon_name` to get the name of the friend summon which was selected.
+While your support summons are known for sure when you select your party, the friend summon which is selected before starting each battle may not be fixed. You can use the variable `friend_summon_name` to get the name of the friend summon which was selected, and `friend_summon_evolution` to get its evolution level (`friend_summon_evolution` is an integer X equal to the uncap level of the summon: X stars, 3 for a MLB summon and 4 for a FLB summon).
 
 ## Using skills
 
