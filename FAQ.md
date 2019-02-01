@@ -101,6 +101,7 @@ You should get the same value or close to it.
 First of all, please check your scaling settings ([I have scaling issues! (Again?!)](https://github.com/Masuzu/ZooeyBot/wiki/FAQ#i-have-scaling-issues-again)). The Home button has to be visible on the top left hand corner. You also have to reach the calibration step 3/3 (or 6/6 when using the [Slave mode (slime-blasting)](https://github.com/Masuzu/ZooeyBot/wiki/Slave-mode-(slime-basting))) for Zooey to complete the calibration phase. Whenever you restart Zooey, please make sure to close beforehand the Chrome DevTools window by pressing F12 and to reopen it.
 
 If you use the Slave mode, there has been reports of getting stuck in the calibration phase when Lite animation settings were used on the Chrome Incognito window. Changing the animation settings to Standard solved the issue. Another option is to use a second user profile to open another Chrome window for your slave account:
+
 ![](https://i.imgur.com/IW3Wl7n.png)
 
 ## How can I activate the event mode?
