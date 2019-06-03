@@ -27,15 +27,15 @@ Then click on the _Load unpacked extension_ button and select the folder `zooey-
 
 To use the [slime-blasting mode](https://github.com/Masuzu/ZooeyBot/wiki/Slave-mode-(slime-basting)) (co-op farming using two different accounts on the same computer), please also install the `zooey-bot-slave-extension`, using a different Chrome user profile. Here is how to do so:
 
-Step 1: click on the current Chrome user icon in the top right corner of your Chrome browser
+**Step 1: click on the current Chrome user icon in the top right corner of your Chrome browser**
 
 ![](https://i.imgur.com/PCToAo0.png)
 
-Step 2: Click on "Manage people"
+**Step 2: Click on "Manage people"**
 
 ![](https://i.imgur.com/JUgXjmh.png)
 
-Step 3: Add a new Chrome user
+**Step 3: Add a new Chrome user**
 
 ![](https://i.imgur.com/YdoBYiq.png)
 
