@@ -36,7 +36,7 @@ Some preliminary steps: make sure to use any item and buff you would like before
 Your screen layout should look like this before starting Zooey Bot:
 ![](http://i.imgur.com/ubYle1K.png)
 
-Make sure that the zooey-bot slave extension is installed for a different Chrome user profile. You should not have both the Zooey Bot Slave extension and Zooey Bot (regular) extension installed at the same time for a same Chrome user profile.
+**May 2019 update**: make sure that the Zooey Bot slave extension is installed for a _different_ Chrome user profile. You should not have both the Zooey Bot Slave extension and Zooey Bot (regular) extension installed at the same time for a same Chrome user profile (the picture above is a bit outdated, but take heed of this very important point!).
 
 Once you made sure that you are ready to go AFK and let Zooey slime/farm for you:
 
@@ -55,8 +55,7 @@ It may look a bit long at first but once you get the hang of it, it will be a br
 
 ### Other remarks
 
-Please make sure to _allow in incognito_ only the Zooey Bot Slave extension, not both of them:
-![](https://i.imgur.com/nj3pU0e.png)
+We already mentioned this earlier, but let's stress it again! Make sure that the Zooey Bot slave extension is installed for a _different _Chrome user profile. You should not have both the Zooey Bot Slave extension and Zooey Bot (regular) extension installed at the same time for a same Chrome user profile.
 
 If the slave window is stuck quite often while loading the result page, forcing Zooey to refresh the page, consider increasing the delay after dealing the final blow.
 
