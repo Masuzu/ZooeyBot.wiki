@@ -36,6 +36,8 @@ Some preliminary steps: make sure to use any item and buff you would like before
 Your screen layout should look like this before starting Zooey Bot:
 ![](http://i.imgur.com/ubYle1K.png)
 
+Make sure that the zooey-bot slave extension is installed for a different Chrome user profile. You should not have both the Zooey Bot Slave extension and Zooey Bot (regular) extension installed at the same time for a same Chrome user profile.
+
 Once you made sure that you are ready to go AFK and let Zooey slime/farm for you:
 
 1. **Close all the Chrome DevTools windows**
