@@ -14,7 +14,7 @@ Slime blasting is the most time efficient way to rank up and level up in Granblu
 
 ### Prerequisites
 
-The slave mode feature requires you to use two different accounts: one "slave" account which will host the co-op quest of your choice and pay for all the AP cost, and your main account which will tag along. In case you did not know, using Chrome Incognito mode allows you to use simultaneously two different accounts on the same computer.
+The slave mode feature requires you to use two different accounts: one "slave" account which will host the co-op quest of your choice and pay for all the AP cost, and your main account which will tag along. In case you did not know, using another Chrome user profile allows you to use simultaneously two different accounts on the same computer. More or how to do so in the line right below!
 
 Besides, the **zooey-bot-slave-extension** has to be installed too. Please refer to [this documentation section](https://github.com/Masuzu/ZooeyBot/wiki/Setup-and-installation#installing-the-zooey-bot-chrome-extension) for details.
 
