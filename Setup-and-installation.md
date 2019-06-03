@@ -25,10 +25,21 @@ Navigate to [chrome://extensions/](chrome://extensions/) in your Chrome browser,
 
 Then click on the _Load unpacked extension_ button and select the folder `zooey-bot-extension`.
 
-To use the [slime-blasting mode](https://github.com/Masuzu/ZooeyBot/wiki/Slave-mode-(slime-basting)) (co-op farming using two different accounts on the same computer), please also install the `zooey-bot-slave-extension`, using a different Chrome user profile.
-![](https://i.imgur.com/8AZN4pA.png)
+To use the [slime-blasting mode](https://github.com/Masuzu/ZooeyBot/wiki/Slave-mode-(slime-basting)) (co-op farming using two different accounts on the same computer), please also install the `zooey-bot-slave-extension`, using a different Chrome user profile. Here is how to do so:
 
-![](https://i.imgur.com/QiZOJle.png)
+Step 1: click on the current Chrome user icon in the top right corner of your Chrome browser
+
+![](https://i.imgur.com/PCToAo0.png)
+
+Step 2: Click on "Manage people"
+
+![](https://i.imgur.com/JUgXjmh.png)
+
+Step 3: Add a new Chrome user
+
+![](https://i.imgur.com/YdoBYiq.png)
+
+You are done, you now have a brand new virgin and completely separate Chrome browser environment. Install the `zooey-bot-extension` in for that new Chrome browser profile. You are now ready to use the [slime-blasting mode](https://github.com/Masuzu/ZooeyBot/wiki/Slave-mode-(slime-basting)) and AFK grind your way to rank 250 and get your potion stock to +∞.
 
 For people worried about the use of Chrome extensions, please [read this](https://github.com/Masuzu/ZooeyBot/wiki/FAQ#why-viramate-or-insert-here-any-other-extension-name-which-can-be-found-on-the-chrome-store-can-be-easily-detected).
 
