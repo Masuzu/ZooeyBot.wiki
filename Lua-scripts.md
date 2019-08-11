@@ -44,7 +44,7 @@ Please refer to the [dedicated documentation page](https://github.com/Masuzu/Zoo
 
 The current battle/stage index can be accessed via the variable `battle`: you can use it in multi-stage quests to perform some actions in some stage(s).
 
-The current turn of the current battle can be retrieved via the variable `turn`. It is an integer starting from 1 and which will be incremented at each turn, or reset when the stage changes or when the battle ends.
+The current turn of the current battle can be retrieved via the variable `turn`. It is an integer starting from 1 and which will be incremented at each turn, or reset when the stage changes or when the battle ends. In _multi-stage_ raids, the integer variable `global_turn` can be used to get the total number of turns since the _beginning _of the quest. You can use it for instance to keep track of abilities which can only be used after a certain amounts of turn passed.
 
 While your support summons are known for sure when you select your party, the friend summon which is selected before starting each battle may not be fixed. You can use the variable `friend_summon_name` to get the name of the friend summon which was selected, and `friend_summon_evolution` to get its evolution level (`friend_summon_evolution` is an integer X equal to the uncap level of the summon: X stars, 3 for a MLB summon and 4 for a FLB summon).
 
