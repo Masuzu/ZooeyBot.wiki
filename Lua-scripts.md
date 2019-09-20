@@ -64,6 +64,13 @@ To use the special Nighthound Tactical relocation skill, use the following synta
 You can also combine custom waiting time and party member targetting as follows:
 `character_2:WithWaitTime(<wait_time_in_milliseconds>):OnPartyMember(3):UseSkill(2)` or `character_2:OnPartyMember(3):WithWaitTime(<wait_time_in_milliseconds>):UseSkill(2)`.
 
+## Ninja and Runslayer
+
+You can use the Ninja/[Runeslayer](https://gbf.wiki/Runeslayer)first ability as follows:
+`character_X:Runeweaving(<first_rune>, <second_rune>)`, where `X` is the position in the frontline of the main character. 
+Possible values for runes are `FIRE`, `WATER`, `EARTH`, `WIND`.
+For instance, if you are using a Runeslayer: `character_1:Runeweaving(FIRE, WATER)` would immediately fill the main character's charge gauge when it is used at the start of the battle.
+
 ## Charge attack
 
 You can enable or disable charge attacks using `EnableChargeAttack()` and `DisableChargeAttack()`.
