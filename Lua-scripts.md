@@ -66,10 +66,11 @@ You can also combine custom waiting time and party member targetting as follows:
 
 ## Ninja and Runslayer
 
-You can use the Ninja/[Runeslayer](https://gbf.wiki/Runeslayer)first ability as follows:
-`character_X:Runeweaving(<first_rune>, <second_rune>)`, where `X` is the position in the frontline of the main character. 
+You can use the [Ninja](https://gbf.wiki/Ninja)/[Runeslayer](https://gbf.wiki/Runeslayer) first ability as follows:
+`character_X:Ninjutsu(<first_rune>, <second_rune>)` _or_ `character_X:Runeweaving(<first_rune>, <second_rune>)`, where `X` is the position in the frontline of the main character. 
 Possible values for runes are `FIRE`, `WATER`, `EARTH`, `WIND`.
-For instance, if you are using a Runeslayer: `character_1:Runeweaving(FIRE, WATER)` would immediately fill the main character's charge gauge when it is used at the start of the battle.
+For instance, if you are using a Runeslayer: `character_1:Runeweaving(FIRE, WATER)` would immediately fill the main character's charge gauge when it is used at the start of the battle. Note that using the method `Ninjutsu` is exactly the same as using the method `Runeweaving`. You can also combine the calls with `WithWaitTime` to add override the default delay `MinWaitTimeInMsAfterAbility` after casting the ability. For instance:
+`character_1:WithWaitTime(3000):Runeweaving(EARTH, EARTH)`.
 
 ## Charge attack
 
