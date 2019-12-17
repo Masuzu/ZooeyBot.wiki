@@ -62,7 +62,7 @@ When you use the **slave mode** (aka slime blasting mode), Zooey will stop after
 
 ## I get an unregistered user error message!
 
-When you run Zooey Bot, a text file `serial_number.txt` will be created in the same folder as the executable file. Please make sure that its contents matches the serial number on your [management page](https://poker-bot.azurewebsites.net/ZooeyBot/en/Manage). If it does not, update your serial number on [this page](https://poker-bot.azurewebsites.net/en/Manage/ChangeSerialNumber).
+When you run Zooey Bot, a text file `serial_number.txt` will be created in the same folder as the executable file. Please make sure that its contents matches the serial number on your [management page](https://poker-bot.azurewebsites.net/ZooeyBot/en/Manage) (only pick one of the 2 serial numbers!). If it does not, update your serial number on [this page](https://poker-bot.azurewebsites.net/en/Manage/ChangeSerialNumber).
 
 ## Failed to detect the Twitter side menu
 
