@@ -1,0 +1,9 @@
+Zooey bot offers several options to configure the combat flow, including configuration parameters which should be adjusted depending on. The default settings should work fine for a 200 millisecond ping without you having to tweak any of the settings.
+
+`UseAutoMode`: want to rely on the in-game built-in auto mode or semi-auto mode? This is your go-to option. Note that multi-stage quests may not be fully supported.
+
+`LuaScript`: the relative path (relative to the location of the `ZooeyBot.exe` file) of the Lua script which will be executed for the [default mode](https://github.com/Masuzu/ZooeyBot/wiki/Basic-mode---story-quests,-free-quests-and-special-quests-automated-farming)
+
+When using abilities or summons or attacks with [Lua scripts](https://github.com/Masuzu/ZooeyBot/wiki/Lua-scripts), Zooey needs to wait to each of her action to complete before performing the next one, referred to as "response delay". Due to the randomness of response delays depending on your Internet connection, assuming that the delay distribution is normally distributed, in most cases your should have _most _of the response delays bounded by a certain maximum value. You should adjust the parameters `MinWaitTimeInMsAfterAttack`, `MinWaitTimeInMsAfterSummon`, `MinWaitTimeInMsAfterAbility` depending on your own circumstances. Special mention of `MinWaitTimeInMsAfterRefresh`, which is involved when a new page or in-game screen is reloaded. `MaxNumActionRetries` is involved in several places as well when an unexpected event occurs. Increasing this parameter may help with slower connections.
+
+You will note the presence of several parameters `AdditionalDelayInMsAfterXXX` to define custom wait times after performing charge attacks to avoid reloading the page or performing actions too soon, which may result in some complications down the line.
