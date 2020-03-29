@@ -1,6 +1,6 @@
 Zooey bot offers several options to configure the combat flow, including configuration parameters which should be adjusted depending on. The default settings should work fine for a 200 millisecond ping without you having to tweak any of the settings.
 
-`UseAutoMode`: want to rely on the in-game built-in auto mode or semi-auto mode? This is your go-to option. Note that multi-stage quests may not be fully supported.
+`UseAutoMode` (_experimental_): want to rely on the in-game built-in auto mode or semi-auto mode? This is your go-to option. Note that multi-stage quests may not be fully supported.
 
 `LuaScript`: the relative path (relative to the location of the `ZooeyBot.exe` file) of the Lua script which will be executed for the [default mode](https://github.com/Masuzu/ZooeyBot/wiki/Basic-mode---story-quests,-free-quests-and-special-quests-automated-farming)
 
