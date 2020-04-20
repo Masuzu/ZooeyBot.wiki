@@ -20,6 +20,8 @@ Download the _Zooey Bot ZIP archive_ from the [ZooeyBot management page](https:/
 
 ## Installing the Zooey Bot Chrome Extension
 
+Before running the executable file `ZooeyBot.exe` from the archive you just extracted, you will need to install the Zooey Bot Chrome Extension.
+
 Navigate to [chrome://extensions/](chrome://extensions/) in your Chrome browser, then tick the _Developer mode_ checkbox:
 ![](https://i.imgur.com/0OKAWuq.png)
 
