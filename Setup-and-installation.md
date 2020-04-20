@@ -25,7 +25,7 @@ Before running the executable file `ZooeyBot.exe` from the archive you just extr
 Navigate to [chrome://extensions/](chrome://extensions/) in your Chrome browser, then tick the _Developer mode_ checkbox:
 ![](https://i.imgur.com/0OKAWuq.png)
 
-Then click on the _Load unpacked extension_ button and select the folder `zooey-bot-extension`.
+Then click on the _Load unpacked extension_ button and select the folder `zooey-bot-extension` from the archive you previously extracted.
 
 To use the [slime-blasting mode](https://github.com/Masuzu/ZooeyBot/wiki/Slave-mode-(slime-basting)) (co-op farming using two different accounts on the same computer), please also install the `zooey-bot-slave-extension`, using a different Chrome user profile. Here is how to do so:
 
