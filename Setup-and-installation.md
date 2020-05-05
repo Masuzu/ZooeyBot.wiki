@@ -48,10 +48,10 @@ For people worried about the use of Chrome extensions, please [read this](https:
 ## Additional configuration settings
 
 Set your [Browser Version Settings](http://game.granbluefantasy.jp/#setting/pc) as follows:
-![](https://poker-bot.azurewebsites.net/Content/Requirements/BrowserSettings.png)
+![](https://gbtools.azurewebsites.net/Content/Requirements/BrowserSettings.png)
 
 Set your [Gameplay Settings](http://game.granbluefantasy.jp/#setting/game) as following:
-![](https://poker-bot.azurewebsites.net/Content/Requirements/GameplaySettings.png)
+![](https://gbtools.azurewebsites.net/Content/Requirements/GameplaySettings.png)
 
 Set your [Graphics Settings](http://game.granbluefantasy.jp/#setting/graphics) as follows:
 ![](https://i.imgur.com/QIdfNA4.png)
@@ -64,11 +64,11 @@ If you have a low screen resolution, you are also advised to hide the chat butto
 
 ## First run
 
-When you run `ZooeyBot.exe` for the first time, you will be asked to download your `key.txt` file. You can also get a direct download link to your key file [here](https://poker-bot.azurewebsites.net/en/Manage/DownloadKey). Please note that to download your key file, you will need to be [logged in](https://poker-bot.azurewebsites.net/en/Account/Login).
+When you run `ZooeyBot.exe` for the first time, you will be asked to download your `key.txt` file. You can also get a direct download link to your key file [here](https://gbtools.azurewebsites.net/en/Manage/DownloadKey). Please note that to download your key file, you will need to be [logged in](https://gbtools.azurewebsites.net/en/Account/Login).
 
 Zooey will start with the [Basic mode](https://github.com/Masuzu/ZooeyBot/wiki/Basic-mode---story-quests,-free-quests-and-special-quests-automated-farming).
 
 The messages displayed in the console should guide you through the rest of the setup. Make sure that your Chrome DevTools console does not cover the game screen: here is an example of a [good screen layout](https://i.imgur.com/t0OXw6c.png). _The Network tab has to be selected in the Chrome Devtools console_.
 
-If you run into registration error messages (you should not even with the trial version!), look for a file named `serial_number.txt` located in the same folder as `ZooeyBot.exe`. This file is created as soon as you start Zooey Bot. The contents of this file has to match the one on [this page](https://poker-bot.azurewebsites.net/en/Manage/ChangeSerialNumber) and you will be fine to go!
+If you run into registration error messages (you should not even with the trial version!), look for a file named `serial_number.txt` located in the same folder as `ZooeyBot.exe`. This file is created as soon as you start Zooey Bot. The contents of this file has to match the one on [this page](https://gbtools.azurewebsites.net/en/Manage/ChangeSerialNumber) and you will be fine to go!
 **You never have to modify the contents of your `key.txt` file unless you update your password.**
